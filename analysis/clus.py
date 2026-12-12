@@ -12,6 +12,8 @@ from sklearn.preprocessing import normalize
 from sklearn.cluster import AgglomerativeClustering, KMeans
 from sklearn.metrics import adjusted_rand_score as ARI
 from scipy.cluster.hierarchy import linkage, fcluster
+from geography import coherence, distances, neighbours
+
 out = sys.argv[1]
 X = np.load(f'{out}/X.npy').astype(float)
 G = pd.read_csv(f'{out}/groups.csv'); M = pd.read_csv(f'{out}/motifs.csv', keep_default_na=False)
@@ -33,11 +35,7 @@ print('explained var first 10:', np.round(svd.explained_variance_ratio_[:10],3),
 rs = Xk.sum(1)
 print('corr of richness (log) with first 5 LSA dims (after norm):', [round(np.corrcoef(np.log(rs), Z[:,i])[0,1],2) for i in range(5)])
 # geographic helpers
-lat = np.radians(G.latitude.values[keep_g]); lon = np.radians(G.longitude.values[keep_g])
-def gc(lat, lon):
-    s = np.sin(lat)[:,None]*np.sin(lat)[None,:] + np.cos(lat)[:,None]*np.cos(lat)[None,:]*np.cos(lon[:,None]-lon[None,:])
-    return 6371*np.arccos(np.clip(s,-1,1))
-D = gc(lat, lon)
+D = distances(G.latitude.values[keep_g], G.longitude.values[keep_g])
 np.save(f'{out}/D.npy', D)
 # One Ward tree on all motifs. It is kept for comparison only: such a tree changes noticeably when the sample of motifs
 # changes (see the figures printed below), so the page is built on a consensus of many trees.
@@ -71,10 +69,10 @@ print('ARI of a single resampled tree with the single tree on all motifs:', sing
 print('ARI of the consensus with the single tree on all motifs:', {k: round(float(ARI(lab[k], lab1[k])), 2) for k in range(2, 13)})
 json.dump({'n': B, 'halves': halves, 'single': single}, open(f'{out}/boot.json', 'w'))   # read by export.py
 # geographic coherence: share of 10 geographic nearest neighbours in the same cluster vs chance
-nn = np.argsort(D, 1)[:, 1:11]
+nn = neighbours(D)
 for k in range(2, 16):
-    l = lab[k]; same = (l[nn] == l[:,None]).mean()
-    p = np.bincount(l)[1:]/N; chance = (p**2).sum()
+    l = lab[k]
+    same, chance = coherence(l, nn)
     print(f'k={k:2d} sizes={sorted(np.bincount(l)[1:].tolist(), reverse=True)} geo-same={same:.2f} chance={chance:.2f}')
 # compare with kmeans and average linkage (cosine) on the LSA coordinates
 for k in [4,6,8,10,12]:

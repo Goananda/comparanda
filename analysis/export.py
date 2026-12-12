@@ -9,6 +9,8 @@ import sys, json, warnings
 warnings.filterwarnings('ignore')
 import numpy as np, pandas as pd
 from sklearn.preprocessing import normalize
+from geography import DISTANCE_EDGES, coherence, distances, motif_similarity, neighbours
+
 out = sys.argv[1]
 X = np.load(f'{out}/X.npy').astype(float)
 G = pd.read_csv(f'{out}/groups.csv'); M = pd.read_csv(f'{out}/motifs.csv', keep_default_na=False)
@@ -148,11 +150,8 @@ D['labels'] = labels; D['splits'] = splits
 E = np.load(f'{out}/umap_g_25.npy'); E = (E - E.min(0)) / (E.max(0) - E.min(0))
 D['umapG'] = np.round(E, 4).tolist()
 # geo coherence stats
-Dm = np.load(f'{out}/D.npy'); nn = np.argsort(Dm, 1)[:, 1:11]
-coh = {}
-for k in range(2, 13):
-    l = np.array(labels[k]); p = np.bincount(l) / N
-    coh[k] = [round(float((l[nn] == l[:, None]).mean()), 3), round(float((p**2).sum()), 3)]
+nn = neighbours(np.load(f'{out}/D.npy'))
+coh = {k: list(coherence(labels[k], nn)) for k in range(2, 13)}
 D['coh'] = coh
 print('coherence', coh)
 for nd in D['nodes'][1:]:
@@ -218,16 +217,12 @@ for name, ms in [('A', isA), ('B', ~isA)]:
     axes[name] = {'g': gi.tolist(), 'nm': int(m_ok.sum()), 'ax': lst}
 D['axes'] = axes
 # ---------- distance decay with the JS-replicable similarity
-lat = np.radians(G.latitude.values); lon = np.radians(G.longitude.values)
-s_ = np.sin(lat)[:, None] * np.sin(lat)[None, :] + np.cos(lat)[:, None] * np.cos(lat)[None, :] * np.cos(lon[:, None] - lon[None, :])
-DD = 6371 * np.arccos(np.clip(s_, -1, 1))
-bins = [0, 250, 500, 1000, 1500, 2000, 3000, 4000, 5000, 6000, 8000, 10000, 12000, 14000, 16000, 20100]
+DD = distances(G.latitude.values, G.longitude.values)
+bins = DISTANCE_EDGES
 decay = {'bins': bins}; ref = {}; rng = np.random.default_rng(0)
 def simset(ms):
     el = X[:, ms].sum(1) >= 10
-    Xs = X[el][:, ms]; df = Xs.sum(0); ok = df > 0
-    idf = np.zeros(Xs.shape[1]); idf[ok] = np.log(el.sum() / df[ok])
-    W = normalize(Xs * idf); return el, W @ W.T
+    return el, motif_similarity(X[el][:, ms])
 for name, ms in [('all', np.ones(len(M), bool)), ('A', isA), ('B', ~isA)]:
     el, S = simset(ms); ei = np.where(el)[0]; Dk = DD[el][:, el]; iu = np.triu_indices(len(ei), 1)
     d = Dk[iu]; sv = S[iu]; b = np.digitize(d, bins) - 1

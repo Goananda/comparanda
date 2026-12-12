@@ -161,10 +161,10 @@ details summary{cursor:pointer;color:var(--accent)}
 details .names{margin-top:6px;line-height:1.5;max-height:220px;overflow:auto}
 
 /* ---------- NMF cards */
-.grid3{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,310px),1fr));gap:16px}
 .ncard{background:var(--surface);border:1px solid var(--hair);border-radius:10px;padding:12px;display:flex;flex-direction:column;gap:8px;min-width:0}
-.ncard h3{font-size:15px;font-weight:600;display:flex;justify-content:space-between;gap:10px;align-items:flex-start;min-height:2.7em;line-height:1.3}
-.ncard h3 .ct{font-family:var(--f-mono);font-size:12px;font-weight:400;color:var(--ink-3);white-space:nowrap}
+.ncard h3{font-size:15px;font-weight:600;min-height:2.6em;line-height:1.3}
+.ncard .nmf-counts{font-variant-numeric:tabular-nums}
 
 /* ---------- axes poles */
 .poles{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;margin-top:16px}

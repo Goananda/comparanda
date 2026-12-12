@@ -36,6 +36,7 @@ const TX = {
     motifOther: 'No English text for this motif. In Russian:', motifNoDesc: 'The catalogue gives this motif no description.',
     navLabel: 'Sections', langLabel: 'Language', kLess: 'One cluster fewer', kMore: 'One cluster more',
     clMapLabel: 'World map: traditions coloured by cluster of motif similarity', clUmapLabel: 'Traditions in similarity space, UMAP projection',
+    mapCoverage: (n, k) => `The map shows ${nTrad(n)}. The ${nf(k)} coloured dots show cluster membership. The ${nf(n - k)} hollow circles have fewer than 15 recorded motifs and are excluded from clustering.`,
     lowData: 'Fewer than 15 motifs; left out of the analysis',
     motifsRecorded: n => (n === 1 ? 'motif recorded' : 'motifs recorded'),
     clHint: 'Hover over a cluster in the list to highlight it on the map and see its characteristic motifs. Click to pin it.',
@@ -45,7 +46,7 @@ const TX = {
     step: (a, b) => `Step ${a} → ${b}. `, splitAll: 'All traditions split', splitOne: name => `The cluster “${name}” splits`, splitInto: (a, b) => ` into “${a}” and “${b}”.`,
     coh1: 'Of the ten geographically nearest neighbours of each tradition, ', coh2: ' fall into its own cluster. A random partition into clusters of the same sizes would give ', coh3: '.',
     play: '▶ Play the splits', stop: '■ Stop',
-    nmfTop: '90% and above', nmfStrong: 'Strongest in: ', nmfTip: 'of the maximum weight of this set',
+    nmfCounts: (n, active) => `${nTrad(n)} on the map · ${nf(active)} with weight ≥ 15`, nmfStrong: 'Strongest in: ', nmfTip: 'weight on a scale of 0–100',
     nmfLabel: name => `Map of the “${name}” complex: traditions where the motif set is present`,
     axMapLabel: 'World map: position of traditions on the principal axis', axTip: 'position on the axis, from −100 to +100',
     axis: (i, neg, pos) => `Axis ${i}: ${neg} ↔ ${pos}. `,
@@ -70,6 +71,7 @@ const TX = {
     motifOther: 'Русского текста у этого мотива нет. По-английски:', motifNoDesc: 'В каталоге у этого мотива нет описания.',
     navLabel: 'Разделы', langLabel: 'Язык', kLess: 'На один кластер меньше', kMore: 'На один кластер больше',
     clMapLabel: 'Карта мира: традиции окрашены по кластерам сходства мотивов', clUmapLabel: 'Традиции в пространстве сходства, проекция UMAP',
+    mapCoverage: (n, k) => `На карте ${nTrad(n)}. В кластеры вошли ${nTrad(k)}, они отмечены цветом. Пустыми кружками отмечены остальные ${nf(n - k)}. У каждой из них записано меньше 15 мотивов.`,
     lowData: 'Меньше 15 мотивов, в расчёт не входила',
     motifsRecorded: n => ruPl(n, 'мотив записан', 'мотива записано', 'мотивов записано'),
     clHint: 'Наведите на кластер в списке, чтобы выделить его на карте и увидеть характерные мотивы. Щелчок закрепляет выбор.',
@@ -79,7 +81,7 @@ const TX = {
     step: (a, b) => `Шаг ${a} → ${b}. `, splitAll: 'Все традиции делятся', splitOne: name => `Кластер «${name}» делится`, splitInto: (a, b) => ` на «${a}» и «${b}».`,
     coh1: 'Из десяти географически ближайших соседей каждой традиции ', coh2: ' попадают в её же кластер. При случайном разбиении на кластеры таких же размеров было бы ', coh3: '.',
     play: '▶ Показать по шагам', stop: '■ Остановить',
-    nmfTop: '90% и выше', nmfStrong: 'Сильнее всего: ', nmfTip: 'от максимального веса набора',
+    nmfCounts: (n, active) => `${nTrad(n)} на карте · ${nf(active)} с весом ≥ 15`, nmfStrong: 'Сильнее всего: ', nmfTip: 'вес по шкале от 0 до 100',
     nmfLabel: name => `Карта комплекса «${name}»: традиции, где набор мотивов выражен`,
     axMapLabel: 'Карта мира: положение традиций на главной оси', axTip: 'положение на оси, от −100 до +100',
     axis: (i, neg, pos) => `Ось ${i}: ${neg} ↔ ${pos}. `,
@@ -326,6 +328,8 @@ function picker(inp, o) {
   });
 }
 const MALL = MIDX.slice().sort((x, y) => x.id.localeCompare(y.id, 'en', { numeric: true }));     // catalogue order: a1, a2, ... a10
+const atlasIndex = new Map(MIDX.map(o => [o.id, o.m]));
+const firstMotif = atlasIndex.has('a36') ? 'a36' : MALL[0].id;
 const motifItems = q => (q.trim() ? motifSearch(q, 400) : MALL);
 const motifRow = o => { const r = h('div', { class: 'mref' }, h('span', { class: 'code', text: o.id }), h('span', { text: mT(o.m) }), h('span', { class: 'val', text: nf(mDf[o.m]) })); r.dataset.m = o.m; return r; };
 
@@ -409,7 +413,7 @@ function initClusters(saved) {
       b.addEventListener('click', () => { st.pin = st.pin === n.id ? null : n.id; for (const x of ul.querySelectorAll('.lg')) x.setAttribute('aria-pressed', String(+x.dataset.node === st.pin)); soft(); });
       ul.append(h('li', null, b));
     }
-    $('#clLegSub').textContent = '· ' + st.k;
+    $('#clLegSub').textContent = '· ' + st.k + ' · ' + nTrad(D.kept.length);
   }
   let infoFor = -2;
   function drawInfo() {
@@ -454,20 +458,23 @@ function initClusters(saved) {
 
 // ============================================================ 2. NMF complexes
 function initNmf() {
-  const cls = w => (w >= 90 ? 7 : w >= 75 ? 6 : w >= 60 ? 5 : w >= 45 ? 4 : w >= 30 ? 3 : w >= 15 ? 2 : 1);
+  const bounds = [5, 15, 30, 45, 60, 75, 90];
+  const cls = w => d3.bisectRight(bounds, w);
   const grid = $('#nmfGrid'); let plots = [];
   function build() {
     for (const p of plots) p.destroy(); plots = []; grid.textContent = '';
-    steps($('#nmfScale'), ['s1', 's2', 's3', 's4', 's5', 's6', 's7'], ['5–15%', '15–30%', '30–45%', '45–60%', '60–75%', '75–90%', t('nmfTop')]);
+    steps($('#nmfScale'), bounds.map((_, i) => 's' + (i + 1)),
+      bounds.map((lo, i) => `${lo}–${(bounds[i + 1] ?? 101) - 1}`));
     for (const c of D.nmf) {
       const host = h('div'), list = h('ol', { class: 'mlist' });
       for (const m of c.motifs.slice(0, 6)) list.append(h('li', null, motifBtn(m)));
+      const pts = []; D.kept.forEach((g, j) => { const w = c.w[j]; if (w >= bounds[0]) pts.push({ id: g, g, w, x: GXY[g][0], y: GXY[g][1] }); });
       grid.append(h('article', { class: 'ncard' },
-        h('h3', null, h('span', { text: nm(c) }), h('span', { class: 'ct', text: nTrad(c.active) })),
+        h('h3', { text: nm(c) }),
+        h('p', { class: 'fine nmf-counts', text: t('nmfCounts', pts.length, c.active) }),
         host, list, h('p', { class: 'fine', text: t('nmfStrong') + c.trad.slice(0, 5).map(g => G.name[g]).join('; ') })));
-      const pts = []; D.kept.forEach((g, j) => { const w = c.w[j]; if (w >= 5) pts.push({ id: g, g, w, x: GXY[g][0], y: GXY[g][1] }); });
       const p = new Plot(host, Object.assign({}, MAPO, { rPx: 2.5, hitPx: 12, sorted: true, bg: mapBg(false),
-        hover: (d, e, mv) => { if (!d) return Tip.hide(); if (mv) return Tip.move(e); Tip.show(e, [tipTitle(G.name[d.g]), tipLine(d.w + '%', t('nmfTip'))]); } }));
+        hover: (d, e, mv) => { if (!d) return Tip.hide(); if (mv) return Tip.move(e); Tip.show(e, [tipTitle(G.name[d.g]), tipLine(String(d.w), t('nmfTip'))]); } }));
       p.label(t('nmfLabel', nm(c))).setPoints(pts).restyle(d => ({ cls: 's' + cls(d.w), f: 0.75 + 0.95 * d.w / 100, z: d.w }));
       plots.push(p);
     }
@@ -541,8 +548,7 @@ function initAxes(saved) {
 function initMotifs(saved) {
   const A = D.atlas, REGN = A.regs.map(i => nodes[i]);
   const atlasPos = new Int32Array(NM).fill(-1); A.m.forEach((m, j) => { atlasPos[m] = j; });
-  const mById = new Map(M.id.map((id, m) => [id, m]));
-  const st = { m: mById.has(saved.motif) ? mById.get(saved.motif) : mById.get('a36') };
+  const st = { m: atlasIndex.get(saved.motif) };
   const l3 = D.labels[3], regSize = REGN.map(n => n.n), regIdx = new Map(A.regs.map((id, i) => [id, i]));
   const umPts = A.m.map((m, j) => ({ id: m, m, nx: A.xy[j][0], ny: A.xy[j][1], home: A.home[j], x: 0, y: 0 }));
   const PAD = 16;
@@ -550,7 +556,7 @@ function initMotifs(saved) {
   const homeName = i => (i < 3 ? sh(REGN[i]) : t('wide'));
   const um = new Plot($('#moUmap'), { W: 600, H: 480, pixel: w => Math.max(320, Math.min(560, w * 0.86)), rPx: 2.5, hitPx: 12,
     hover: (d, e, mv) => { if (!d) return Tip.hide(); if (mv) return Tip.move(e); Tip.show(e, [...motifTip(d.m), h('div', { class: 'dh', text: nTrad(mDf[d.m]) + ' · ' + (d.home < 3 ? t('moMostIn', homeName(d.home)) : t('wide')) })], 'wide'); },
-    click: d => selectMotif(d.m, false), resize: p => { place(p); p.applyScale(); ring(); } });
+    click: d => openMotif(d.m), resize: p => { place(p); p.applyScale(); ring(); } });
   const selRing = um.over.append('circle').attr('class', 'sel-ring').attr('display', 'none');
   const ring = () => { const j = atlasPos[st.m]; if (j < 0) return selRing.attr('display', 'none'); const d = umPts[j]; selRing.attr('display', null).attr('cx', d.x).attr('cy', d.y).attr('r', 8); };
   place(um); um.setPoints(umPts).restyle(d => ({ cls: d.home < 3 ? 'k' + REGN[d.home].col : 'nul', f: d.home < 3 ? 1 : 0.85 }));
@@ -596,10 +602,10 @@ function initMotifs(saved) {
     const names = D.inc[m].map(g => G.name[g]).sort((a, b) => a.localeCompare(b));
     side.append(h('details', null, h('summary', { text: t('moAll', names.length) }), h('div', { class: 'names', text: names.join('; ') })));
   }
-  selectMotif = (m, scroll) => {
-    st.m = m; render();
+  selectMotif = m => {
+    if (m !== st.m) { st.m = m; render(); }
   };
-  picker($('#moSearch'), { items: motifItems, row: motifRow, pick: o => selectMotif(o.m, false) });
+  picker($('#moSearch'), { items: motifItems, row: motifRow, pick: o => openMotif(o.m) });
   RERENDER.push(render);
   render();
 }
@@ -610,8 +616,12 @@ function initMotifs(saved) {
 const VIEWS = { home: initHome, clusters: initClusters, tree: initTree, axes: initAxes, complexes: initNmf, motifs: initMotifs, correlations: initCorrelations, method: null };
 const inited = {};
 let currentView = null;
-function show(id) {
-  if (!(id in VIEWS)) id = 'home';
+function show(id, motif) {
+  if (!Object.hasOwn(VIEWS, id)) id = 'home';
+  if (id === 'motifs') {
+    STATE.motif = atlasIndex.has(motif) ? motif : firstMotif;
+    if (inited.motifs) selectMotif(atlasIndex.get(STATE.motif));
+  }
   if (id === currentView) return;
   const first = currentView === null; currentView = id; STATE.tab = id; Tip.hide();
   for (const s of document.querySelectorAll('main > section')) s.hidden = s.id !== id;
@@ -624,15 +634,24 @@ function show(id) {
   if (!first) window.scrollTo(0, 0);
   if (!inited[id] && VIEWS[id]) { inited[id] = true; VIEWS[id](STATE); }
 }
-function go(id) {
-  if (!(id in VIEWS)) id = 'home';
-  if (location.hash.slice(1) !== id) { try { history.pushState(null, '', '#' + id); } catch (e) { /* a sandboxed frame may refuse */ } }
-  show(id);
+function go(id, motif = STATE.motif) {
+  if (!Object.hasOwn(VIEWS, id)) id = 'home';
+  const hash = id === 'motifs' && atlasIndex.has(motif) ? '#motifs/' + encodeURIComponent(motif) : '#' + id;
+  if (location.hash !== hash) { try { history.pushState(null, '', hash); } catch (e) { /* a sandboxed frame may refuse */ } }
+  show(id, motif);
 }
-openMotif = m => { STATE.motif = M.id[m]; if (inited.motifs) selectMotif(m); go('motifs'); };
+openMotif = m => go('motifs', M.id[m]);
 openCor = (mode, a, b) => { STATE.corMode = mode; STATE.corA = a; STATE.corB = b || null; if (corSet) corSet(mode, a, b || null); go('correlations'); };
-const fromHash = () => { try { return decodeURIComponent(location.hash.slice(1)); } catch (e) { return ''; } };
-function facts() { $('#fG').textContent = nf(D.meta.nG); $('#fM').textContent = nf(D.meta.nM); $('#fP').textContent = nf(D.meta.nPairs); $('#fMed').textContent = nf(D.meta.medianM); }
+function fromHash() {
+  try {
+    const [id, code] = decodeURIComponent(location.hash.slice(1)).split('/');
+    return [id, code?.toLowerCase()];
+  } catch (e) { return ['home']; }
+}
+function facts() {
+  for (const el of document.querySelectorAll('.map-coverage')) el.textContent = t('mapCoverage', NG, D.kept.length);
+  $('#fG').textContent = nf(D.meta.nG); $('#fM').textContent = nf(D.meta.nM); $('#fP').textContent = nf(D.meta.nPairs); $('#fMed').textContent = nf(D.meta.medianM);
+}
 function setLang(l) {
   LANG = l === 'ru' ? 'ru' : 'en'; STATE.lang = LANG; document.documentElement.lang = LANG;
   try { localStorage.setItem('comparanda-lang', LANG); } catch (e) { /* storage is optional */ }
@@ -648,14 +667,14 @@ function start(saved) {
   $('#langSeg').addEventListener('click', e => { const b = e.target.closest('button'); if (b && b.dataset.v !== LANG) setLang(b.dataset.v); });
   document.addEventListener('click', e => {
     const a = e.target.closest ? e.target.closest('a[href^="#"]') : null; if (!a) return;
-    const id = a.getAttribute('href').slice(1); if (!(id in VIEWS)) return;
+    const id = a.getAttribute('href').slice(1); if (!Object.hasOwn(VIEWS, id)) return;
     e.preventDefault(); go(id);
   });
-  window.addEventListener('popstate', () => show(fromHash()));
-  window.addEventListener('hashchange', () => show(fromHash()));
+  window.addEventListener('popstate', () => show(...fromHash()));
+  window.addEventListener('hashchange', () => show(...fromHash()));
   applyAttrs(); facts(); RERENDER.push(facts);
-  const h0 = fromHash();
-  show(h0 in VIEWS ? h0 : (STATE.tab in VIEWS ? STATE.tab : 'home'));
+  if (!location.hash && STATE.tab) show(STATE.tab, STATE.motif);
+  else show(...fromHash());
   window.__ready = true;
 }
 const hot = window.claude && window.claude.hot;
