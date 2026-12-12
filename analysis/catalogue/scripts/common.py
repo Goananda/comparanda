@@ -2,6 +2,24 @@
 import csv
 import re
 from collections import defaultdict
+from pathlib import Path
+
+
+def motif_index(pages):
+    """Return unique page codes and their first labels in catalogue order."""
+    html = (Path(pages) / 'index-left.html').read_text(encoding='cp1251', errors='replace')
+    index = {}
+    links = r"""<li\b[^>]*>\s*<a\b[^>]*\bhref\s*=\s*["']([a-z0-9_]+)\.html["'][^>]*>(.*?)</a>"""
+    for code, label in re.findall(links, html, re.I | re.S):
+        index.setdefault(code.lower(), label)
+    if not index:
+        raise ValueError('No motif links found in index-left.html. Check the download and index format.')
+    return index
+
+
+def page_present(pages, code):
+    path = Path(pages) / (code + '.html')
+    return path.is_file() and path.stat().st_size > 500
 
 
 def old_motif_id(code):

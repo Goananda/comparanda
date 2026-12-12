@@ -16,19 +16,26 @@ P, M, T = rd('pairs.csv'), rd('motifs.csv'), rd('traditions.csv')
 os.makedirs(dst, exist_ok=True)
 disp = lambda t: t.replace(' + ', ', ')
 
-pairs = sorted({(disp(r['tradition']), r['motif_id']) for r in P if r['motif_in_digital_db'] == '1'})
+pairs = sorted((disp(r['tradition']), r['motif_id']) for r in P if r['motif_in_digital_db'] == '1')
+if not pairs or len(set(pairs)) != len(pairs):
+    raise SystemExit('Expected a non-empty table of unique tradition–motif pairs')
 coords = {}
 for t in T:
     if t['longitude'] != '' and t['latitude'] != '':
-        coords[disp(t['tradition'])] = (float(t['longitude']), float(t['latitude']))
+        name = disp(t['tradition'])
+        lon, lat = float(t['longitude']), float(t['latitude'])
+        if name in coords or not (-180 <= lon <= 180 and -90 <= lat <= 90):
+            raise SystemExit(f'Duplicate tradition or invalid coordinates: {name}')
+        coords[name] = (lon, lat)
 no_xy = sorted({g for g, _ in pairs if g not in coords})
 if no_xy:
-    print('! traditions without coordinates (dropped):', no_xy)
-pairs = [(g, m) for g, m in pairs if g in coords]
+    raise SystemExit(f'Traditions without coordinates: {no_xy}')
 used_m = {m for _, m in pairs}
 used_g = sorted({g for g, _ in pairs})
 
 mrows = [m for m in M if m['motif_id'] in used_m]
+if len(mrows) != len(used_m) or {m['motif_id'] for m in mrows if m['in_digital_db'] == '1'} != used_m:
+    raise SystemExit('Missing, duplicate or non-digital motif in the analytical input')
 no_title = [m['motif_id'] for m in mrows if not m['title_en']]
 if no_title:
     print('! motifs without an English title (Russian title used):', len(no_title), no_title[:20])

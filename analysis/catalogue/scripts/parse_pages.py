@@ -14,7 +14,7 @@ A text normally opens with an underlined name.  Three things the site does not d
 import csv, html, os, re, sys
 from collections import Counter
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from common import heading_key, REGION_CODES, area_codes, codes_text
+from common import heading_key, REGION_CODES, area_codes, codes_text, motif_index, page_present
 
 pages, letter, out = sys.argv[1], sys.argv[2].lower(), sys.argv[3]
 os.makedirs(out, exist_ok=True)
@@ -61,13 +61,13 @@ def clean(s):
     return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', s))).strip()
 
 
-idx = open(os.path.join(pages, 'index-left.html'), 'rb').read().decode('cp1251', 'replace')
-index = {}
-for code, label in re.findall(r'<li><a[^>]*href="([a-z0-9_]+)\.html"[^>]*>(.*?)</a>', idx, re.I | re.S):
-    index.setdefault(code.lower(), clean(label))
-codes = [c for c in index if (letter == 'all' or c[0] in letter)
-         and os.path.exists(os.path.join(pages, c + '.html')) and os.path.getsize(os.path.join(pages, c + '.html')) > 500]
-print('pages listed for', letter, ':', sum(1 for c in index if letter == 'all' or c[0] in letter), '| on disk:', len(codes))
+idx = motif_index(pages)
+index = {c: clean(label) for c, label in idx.items() if letter == 'all' or c[0] in letter}
+codes = list(index)
+missing = [c for c in codes if not page_present(pages, c)]
+if not codes or missing:
+    raise SystemExit(f'Incomplete catalogue for {letter}: {len(codes)} listed, {len(missing)} missing {missing[:20]}')
+print('pages listed for', letter, ':', len(codes))
 
 AREA_RE = re.compile(r'(?<![A-Za-z0-9])\(?\s*\.\d\d\.(?:[\d.\-() ]|–)*')
 

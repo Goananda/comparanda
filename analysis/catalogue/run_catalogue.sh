@@ -7,8 +7,15 @@ ROOT="$(cd "$(dirname "$0")/../.." && pwd)"
 S="$ROOT/analysis/catalogue/scripts"; MAN="$ROOT/analysis/catalogue/manual"; OLD="$ROOT/data/source_2021"
 W="${1:-$ROOT/build_catalogue}"; mkdir -p "$W/pages" "$W/out" "$W/result"
 BASE=https://www.ruthenia.ru/folklore/berezkin
+rm -f "$W/pages/DONE"
 for f in index-left eng areas1 intro; do
-  [ -s "$W/pages/$f.html" ] || { curl -sS -m 120 -o "$W/pages/$f.html" "$BASE/$f.html"; sleep 1; }
+  page="$W/pages/$f.html"
+  if [ ! -s "$page" ]; then
+    curl -fsSL --retry 3 -m 120 -o "$page.part" "$BASE/$f.html"
+    [ -s "$page.part" ] || { echo "Empty page: $f" >&2; exit 1; }
+    mv "$page.part" "$page"
+    sleep 1
+  fi
 done
 python3 -I "$S/fetch_all.py"   "$W/pages" 2 1.0                    # every motif page, about one request per second
 python3 -I "$S/parse_areas.py" "$W/pages" "$W/out" --extra "$MAN/extra_units.tsv"   # units of 'Этносы и ареалы' and six traditions named only on motif pages
@@ -18,6 +25,8 @@ python3 -I "$S/match_old.py"   "$W/out" "$OLD/groups_motifs.csv" "$MAN/unit_old.
 python3 -I "$S/assemble.py"    "$W/out" "$W/pages" "$OLD/groups_motifs.csv" "$OLD/motifs.csv" \
         "$ROOT/analysis/reference/traditions_2021.csv" "$MAN" "$W/result" --prefix "" --cv
 python3 -I "$S/motif_texts.py" "$W/pages" "$OLD/motifs.csv" "$MAN" "$W/result" ""   # English and Russian text of every motif
+python3 -I "$S/make_source.py" "$W/result" "" "$W/source"
+# Keep both published datasets untouched if download, parsing or validation fails.
 cp "$W/result/"{pairs,motifs,traditions,units,open_names,learned_rules,entries}.csv "$ROOT/data/catalogue/"
-python3 -I "$S/make_source.py" "$W/result" "" "$ROOT/data/source"  # the layout analysis/run_all.sh reads
+cp "$W/source/"{groups_motifs.csv,motifs.csv,coords_clean.json} "$ROOT/data/source/"
 echo "done: data/catalogue and data/source are up to date; now run analysis/run_all.sh"
