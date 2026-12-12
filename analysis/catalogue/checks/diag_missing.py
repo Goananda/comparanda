@@ -1,10 +1,14 @@
 """For a tradition with low recall: which names stand on the pages of its missing motifs (in its areas)?
 usage: python3 -I diag_missing.py <entries_units.tsv> <pairs.csv> <traditions.csv> <old_groups_motifs.csv> <tradition> [...]"""
 import sys, csv, collections
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+from common import old_repertoires
+
 csv.field_size_limit(10**9)
 f_ent, f_pairs, f_trad, f_old = sys.argv[1:5]; targets = sys.argv[5:]
-old = collections.defaultdict(set)
-for r in csv.DictReader(open(f_old, encoding='utf-8-sig')): old[r['group']].add(r['motif_id'].lower())
+old = old_repertoires(f_old)
 new = collections.defaultdict(set)
 for r in csv.DictReader(open(f_pairs, encoding='utf-8-sig')):
     for o in r['tradition'].split(' + '): new[o].add(r['motif_id'])

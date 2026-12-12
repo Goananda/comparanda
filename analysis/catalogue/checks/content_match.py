@@ -1,10 +1,14 @@
 """Does each old tradition resemble, by content, the new tradition that carries its name?
 usage: python3 -I content_match.py <pairs.csv> <old_groups_motifs.csv> <traditions.csv>"""
 import sys, csv, collections
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+from common import old_repertoires
+
 csv.field_size_limit(10**9)
 f_pairs, f_old, f_trad = sys.argv[1:4]
-old = collections.defaultdict(set)
-for r in csv.DictReader(open(f_old, encoding='utf-8-sig')): old[r['group']].add(r['motif_id'].lower())
+old = old_repertoires(f_old)
 new = collections.defaultdict(set)
 for r in csv.DictReader(open(f_pairs, encoding='utf-8-sig')): new[r['tradition']].add(r['motif_id'])
 area = {r['tradition']: r['areas'] for r in csv.DictReader(open(f_trad, encoding='utf-8-sig'))}

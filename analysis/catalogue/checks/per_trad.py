@@ -1,14 +1,21 @@
 import sys, csv, collections
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+from common import old_repertoires
+
 csv.field_size_limit(10**9)
 pairs, oldgm = sys.argv[1], sys.argv[2]
-old = collections.defaultdict(set)
-for r in csv.DictReader(open(oldgm, encoding='utf-8-sig')):
-    old[r['group']].add(r['motif_id'])
+old = old_repertoires(oldgm)
 oldm = set().union(*old.values())
 new = collections.defaultdict(set); status = {}
 for r in csv.DictReader(open(pairs, encoding='utf-8-sig')):
     if r['motif_in_digital_db'] not in ('1', 'True', 'true', 'yes'): continue
     new[r['tradition']].add(r['motif_id']); status[r['tradition']] = r['tradition_status']
+# Use the same unit of comparison as assemble.py for merged traditions.
+for name in new:
+    if status[name] == 'old-merged':
+        old[name] = set().union(*(old.pop(part) for part in name.split(' + ')))
 newm = set().union(*new.values()); common = oldm & newm
 print('old motifs', len(oldm), 'new motifs', len(newm), 'common', len(common))
 rows = []

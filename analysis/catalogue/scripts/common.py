@@ -1,5 +1,21 @@
 """Helpers shared by the catalogue scripts (names, area keys)."""
+import csv
 import re
+from collections import defaultdict
+
+
+def old_motif_id(code):
+    """Eight 2021 pair codes have a trailing underscore absent from the motif key."""
+    return code.strip().lower().removesuffix('_')
+
+
+def old_repertoires(path):
+    """Read the unmodified 2021 pairs using the codes from its motifs.csv."""
+    groups = defaultdict(set)
+    with open(path, encoding='utf-8-sig', newline='') as f:
+        for row in csv.DictReader(f):
+            groups[row['group']].add(old_motif_id(row['motif_id']))
+    return groups
 
 
 def norm(s):
@@ -40,7 +56,7 @@ def heading_key(region):
     canonical heading (manual/regions.tsv next to the scripts directory)"""
     global _FIX
     if _FIX is None:
-        import csv, os
+        import os
         _FIX = {}
         p = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'manual', 'regions.tsv')
         if os.path.exists(p):

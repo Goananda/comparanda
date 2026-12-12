@@ -1,10 +1,14 @@
 """Within one area: which names on the pages explain which old traditions?
 usage: python3 -I area_matrix.py <entries_units.tsv> <old_groups_motifs.csv> <unit_map.tsv> <area_key> [min_pages]"""
 import sys, csv, collections
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+from common import old_repertoires
+
 csv.field_size_limit(10**9)
 f_ent, f_old, f_map, area = sys.argv[1:5]; mn = int(sys.argv[5]) if len(sys.argv) > 5 else 8
-old = collections.defaultdict(set)
-for r in csv.DictReader(open(f_old, encoding='utf-8-sig')): old[r['group']].add(r['motif_id'].lower())
+old = old_repertoires(f_old)
 um = list(csv.DictReader(open(f_map, encoding='utf-8'), delimiter='\t'))
 print(um[0].keys())
 links = {}

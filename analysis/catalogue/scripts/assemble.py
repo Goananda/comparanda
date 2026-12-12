@@ -14,7 +14,7 @@ import csv, html, os, re, sys, zlib
 from collections import Counter, defaultdict
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from common import norm, area_key, heading_key, REGION_CODES
+from common import norm, area_key, heading_key, REGION_CODES, old_motif_id
 
 out, pages, f_old, f_oldm, f_oldt, manual_dir, res_dir = sys.argv[1:8]
 opts = sys.argv[8:]
@@ -30,10 +30,10 @@ def rd(path, delim='\t'):
 
 umap = {r['unit_id']: r for r in rd(os.path.join(out, 'unit_map.tsv'))}
 motifs = rd(os.path.join(out, 'motifs_raw.tsv'))
-old_titles = {r['motif_id'].lower(): r for r in rd(f_oldm, ',')}
+old_titles = {old_motif_id(r['motif_id']): r for r in rd(f_oldm, ',')}
 old_raw = defaultdict(set)
 for r in rd(f_old, ','):
-    old_raw[r['motif_id'].lower()].add(r['group'])
+    old_raw[old_motif_id(r['motif_id'])].add(r['group'])
 old_trads = set().union(*old_raw.values())
 old_coords = {r['tradition']: (r['longitude'], r['latitude']) for r in rd(f_oldt, ',')}
 

@@ -2,6 +2,10 @@
 usage: python3 -I confusions.py <result_dir> <prefix> <old_groups_motifs.csv> [min_count]"""
 import csv, os, sys
 from collections import Counter, defaultdict
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from common import old_motif_id
+
 csv.field_size_limit(10 ** 9)
 res, prefix, f_old = sys.argv[1:4]
 mn = int(sys.argv[4]) if len(sys.argv) > 4 else 5
@@ -9,7 +13,7 @@ rd = lambda p: list(csv.DictReader(open(p, encoding='utf-8-sig')))
 P = rd(os.path.join(res, prefix + 'pairs.csv')); T = rd(os.path.join(res, prefix + 'traditions.csv'))
 old = defaultdict(set)
 for r in rd(f_old):
-    old[r['motif_id'].lower()].add(r['group'])
+    old[old_motif_id(r['motif_id'])].add(r['group'])
 areas = {}
 for t in T:
     for o in t['tradition'].split(' + '):
