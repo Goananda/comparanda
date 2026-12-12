@@ -12,8 +12,9 @@ Run everything with `bash analysis/run_all.sh` from the repository root (about f
 | 4 | `embed.py` | UMAP projections of traditions and motifs, and a stability check for NMF. |
 | 5 | `export.py` | Gathers everything the page needs into `data.json`: the cluster hierarchy with names and characteristic motifs, the complexes, the principal axes, the decay of similarity with distance, the motif atlas. |
 | 6 | `make_tables.py` | Writes the tables in `data/derived/`. |
-| 7 | `build_geo.mjs` | Projects the land outline and the coordinates of traditions (Equal Earth projection centred on 153° E). |
-| 8 | `site/build.py` | Assembles `index.html` from `site/src/` and the data. |
+| 7 | `validate_distance.py` | Checks the long-distance contrast on four geographic grids using genre-specific and matched samples. |
+| 8 | `build_geo.mjs` | Projects the land outline and the coordinates of traditions (Equal Earth projection centred on 153° E). |
+| 9 | `site/build.py` | Assembles `index.html` from `site/src/` and the data. |
 
 Things to know:
 
@@ -24,6 +25,19 @@ Things to know:
 - Pointing at a motif shows its description; the Atlas shows it in full. Titles and descriptions travel in `data/source/motifs.csv` in both languages (`title`, `description`, `title_ru`, `description_ru`) and are shown in the language of the page. [`data/README.md`](../data/README.md) explains how the two versions were put together. The texts add about 1.6 MB to `index.html`.
 - The Correlations tab computes its coefficients in the browser from the tradition–motif pairs embedded in the page.
 - `exploratory/` holds the trials and checks behind statements on the page: a comparison of methods for the axes, cluster membership, similarity between clusters, the contribution of pairs of regions to the far distance bands, the reproducibility of the complexes from other random starting points (`nmf_runs.py`). They do not affect the build.
+
+## Checks
+
+`geography.py` defines distances and similarity across scripts. Each tradition is excluded from its own neighbours. Under a random partition the chance of two distinct traditions sharing a cluster is the sum of `nᵢ(nᵢ − 1)` across clusters divided by `N(N − 1)`. The [data dictionary](../data/README.md) explains the genre comparison.
+
+Run the table and page checks from the repository root. The interface tests require LinkeDOM in addition to the build dependencies. The tests themselves run offline.
+
+```bash
+python3 -m unittest discover -s analysis/tests -v
+cd analysis
+npm install --no-save --ignore-scripts linkedom@0.18.15
+node --test tests/site.mjs
+```
 
 ## Languages of the page
 
@@ -46,7 +60,7 @@ Each of the twelve clusters has its own colour, and all clusters are drawn as ci
 
 | Step | File | What it does |
 |---|---|---|
-| 1 | `scripts/fetch_all.py` | Downloads the motif pages listed in the index of the site; pages already on disk are skipped. |
+| 1 | `scripts/fetch_all.py` | Downloads the motif pages listed in the index of the site; pages already on disk are skipped. Incomplete downloads stop the build without a `DONE` marker. Rerun in the same directory to resume. |
 | 2 | `scripts/parse_areas.py` | Reads the page «Этносы и ареалы»: the numbered units of the authors' list, by area. `manual/extra_units.tsv` adds six traditions that are named on many motif pages but are absent from that list. |
 | 3 | `scripts/parse_pages.py` | Reads every motif page: title, definition, area codes, the authors' list of groups, and every name that opens a text, with its region, remark in brackets and cited publications. The name is normally underlined; a text without underlining is taken when it opens with a name that is underlined elsewhere in the same region. Area codes are read in any of the spellings found in the headings. Names inside comparisons («Ср.») and inside abstracts are marked and not counted; names in other brackets count. |
 | 4 | `scripts/match_units.py` | Matches each name to a unit of the authors' list, first inside its own area. `manual/names.tsv` holds the rules written by hand; `manual/regions.tsv` the variants of region headings. |

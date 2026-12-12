@@ -10,6 +10,10 @@ import csv, os, re, sys
 from collections import Counter, defaultdict
 from difflib import SequenceMatcher
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from common import old_repertoires
+
+
 out, f_old = sys.argv[1], sys.argv[2]
 manual_path = sys.argv[3] if len(sys.argv) > 3 else None
 
@@ -79,9 +83,7 @@ def name_sim(tk, ak, ek):
 
 units = list(csv.DictReader(open(os.path.join(out, 'units_raw.tsv'), encoding='utf-8'), delimiter='\t'))
 entries = list(csv.DictReader(open(os.path.join(out, 'entries_units.tsv'), encoding='utf-8'), delimiter='\t'))
-old = defaultdict(set)
-for r in csv.DictReader(open(f_old, encoding='utf-8')):
-    old[r['group']].add(r['motif_id'].lower())
+old = old_repertoires(f_old)
 old_motifs = set().union(*old.values())
 section = {e['motif_id'][0] for e in entries}
 

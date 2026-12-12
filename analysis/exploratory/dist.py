@@ -4,21 +4,20 @@ Usage: python3 dist.py <work_dir>
 import sys, warnings
 warnings.filterwarnings('ignore')
 import numpy as np, pandas as pd
-from sklearn.preprocessing import normalize
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from geography import DISTANCE_EDGES, distances, motif_similarity
+
 out = sys.argv[1]
 X = np.load(f'{out}/X.npy').astype(float)
 G = pd.read_csv(f'{out}/groups.csv'); M = pd.read_csv(f'{out}/motifs.csv', keep_default_na=False)
 letters = M.letter.values
 A = np.isin(letters, list('abcdefghi')); B = ~A
-lat = np.radians(G.latitude.values); lon = np.radians(G.longitude.values)
-s = np.sin(lat)[:,None]*np.sin(lat)[None,:] + np.cos(lat)[:,None]*np.cos(lat)[None,:]*np.cos(lon[:,None]-lon[None,:])
-D = 6371*np.arccos(np.clip(s,-1,1))
+D = distances(G.latitude.values, G.longitude.values)
 def cosmat(ms, min_m=10):
     kg = X[:, ms].sum(1) >= min_m
-    Xs = X[kg][:, ms]; df = Xs.sum(0); ok = df >= 3
-    Xs = Xs[:, ok]; idf = np.log(Xs.shape[0]/df[ok])
-    W = normalize(Xs*idf); return kg, W @ W.T
-bins = [0,250,500,1000,1500,2000,3000,4000,5000,6000,8000,10000,12000,14000,16000,20100]
+    return kg, motif_similarity(X[kg][:, ms])
+bins = DISTANCE_EDGES
 for name, ms in [('all', A|B), ('A', A), ('B', B)]:
     kg, S = cosmat(ms)
     Dk = D[kg][:, kg]; iu = np.triu_indices(kg.sum(), 1)

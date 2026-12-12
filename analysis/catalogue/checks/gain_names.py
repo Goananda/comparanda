@@ -1,10 +1,14 @@
 """Which names on the pages feed the pairs that a tradition gained relative to the old table?
 usage: python3 -I gain_names.py <pairs.csv> <old_groups_motifs.csv> <tradition> [...]"""
 import sys, csv, collections
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+from common import old_repertoires
+
 csv.field_size_limit(10**9)
 f_pairs, f_old = sys.argv[1:3]; targets = set(sys.argv[3:])
-old = collections.defaultdict(set)
-for r in csv.DictReader(open(f_old, encoding='utf-8-sig')): old[r['group']].add(r['motif_id'].lower())
+old = old_repertoires(f_old)
 oldm = set().union(*old.values())
 add = collections.defaultdict(collections.Counter); kept = collections.defaultdict(collections.Counter); how = collections.defaultdict(collections.Counter)
 for r in csv.DictReader(open(f_pairs, encoding='utf-8-sig')):

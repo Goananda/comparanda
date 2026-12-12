@@ -68,7 +68,8 @@ S.to_csv(f'{out}/motif_summary.csv', index=False)
 # ---- NMF components
 rows = []
 for i, c in enumerate(D['nmf'], 1):
-    rows.append({'component': f'nmf_{i:02d}', 'name_ru': c['name'], 'name_en': c['name_en'], 'n_traditions_weight_ge_15': c['active'],
+    rows.append({'component': f'nmf_{i:02d}', 'name_ru': c['name'], 'name_en': c['name_en'],
+                 'n_traditions_weight_ge_5': sum(w >= 5 for w in c['w']), 'n_traditions_weight_ge_15': c['active'],
                  'top_motifs': '; '.join(f"{mid(j)} {M.title[j]}" for j in c['motifs']), 'top_traditions': '; '.join(gname(g) for g in c['trad'])})
 pd.DataFrame(rows).to_csv(f'{out}/nmf_components.csv', index=False)
 
@@ -83,7 +84,7 @@ pd.DataFrame(rows).to_csv(f'{out}/axes.csv', index=False)
 
 # ---- distance decay
 dec = D['decay']; b = dec['bins']
-pd.DataFrame({'km_from': b[:-1], 'km_to': [min(20000, v) for v in b[1:]],
+pd.DataFrame({'km_from': b[:-1], 'km_to': b[1:],
               'mean_similarity_all': dec['all']['mean'], 'mean_similarity_cosmology': dec['A']['mean'], 'mean_similarity_adventure': dec['B']['mean'],
               'n_pairs_all': dec['all']['n'], 'n_pairs_cosmology': dec['A']['n'], 'n_pairs_adventure': dec['B']['n']}).to_csv(f'{out}/distance_decay.csv', index=False)
 tr = D['tree']; kn = [D['g']['name'][g] for g in D['kept']]; size = [1] * len(kn); rows = []     # the whole cluster tree, one row per merge

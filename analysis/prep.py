@@ -1,20 +1,30 @@
 """Build the 0/1 matrix of traditions x motifs from the source files.
 
 Usage: python3 prep.py <source_dir> <work_dir>
-Writes X.npy, groups.csv, motifs.csv. Eight motif ids in groups_motifs.csv end with an underscore; they are mapped to the ids in motifs.csv.
+Writes X.npy, groups.csv, motifs.csv. The legacy 2021 table uses eight codes with a trailing underscore.
 """
 import sys, json
+from pathlib import Path
 import numpy as np, pandas as pd
+sys.path.insert(0, str(Path(__file__).resolve().parent / 'catalogue' / 'scripts'))
+from common import old_motif_id
 dl, out = sys.argv[1], sys.argv[2]
 m = pd.read_csv(f'{dl}/motifs.csv', keep_default_na=False)
 g = pd.read_csv(f'{dl}/groups_motifs.csv', index_col=0, keep_default_na=False)
-g['motif_id'] = g.motif_id.str.rstrip('_')
+known = set(m.motif_id)
+g['motif_id'] = g.motif_id.map(lambda code: code if code in known else old_motif_id(code))
 c = pd.DataFrame(json.load(open(f'{dl}/coords_clean.json')))
 print('motifs', m.shape, 'pairs', g.shape, 'coords', c.shape)
 print('dup pairs', g.duplicated(['group','motif_id']).sum())
 print('motif ids in pairs not in motifs.csv:', len(set(g.motif_id)-set(m.motif_id)), '| motifs never used:', len(set(m.motif_id)-set(g.motif_id)))
 print('groups in pairs not in coords:', len(set(g.group)-set(c.group)), '| coords not in pairs:', len(set(c.group)-set(g.group)))
 print('dup group names in coords', c.group.duplicated().sum())
+if g.empty or g.duplicated(['group','motif_id']).any() or c.group.duplicated().any() or m.motif_id.duplicated().any():
+    raise ValueError('Expected non-empty pairs and unique pair, tradition and motif keys')
+if set(g.motif_id) - known or set(g.group) - set(c.group):
+    raise ValueError('Unknown motif or tradition in the pair table')
+if not (c.latitude.between(-90, 90) & c.longitude.between(-180, 180)).all():
+    raise ValueError('Coordinates must be finite and in range')
 groups = sorted(c.group)
 motifs = list(m.motif_id)
 gi = {x:i for i,x in enumerate(groups)}; mi = {x:i for i,x in enumerate(motifs)}

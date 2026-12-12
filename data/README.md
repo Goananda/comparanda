@@ -21,7 +21,8 @@ The catalogue of Yu. E. Berezkin and E. N. Duvakin is published as one web page 
 Things to know:
 
 - **How a pair is established** (`how`): `area`, `area-weak`, `global`, `global-weak`: the name matches one unit in its own area or elsewhere, exactly or loosely; `manual`: a rule in `analysis/catalogue/manual/names.tsv`; `group`: all candidate units belong to one tradition; `summary`, `source`, `default`, `old-table`: an ambiguous name settled by the authors' list on the same page, by the cited publication, by its usual meaning, or by the 2021 table; `learned`: a rule from `learned_rules.csv`; `summary-list`: the tradition stands only in the authors' list; `included-from-…`: added by a rule in the motif definition.
-- **Check against the 2021 tables.** The two sources share 2,548 motifs with 81,659 pairs in the 2021 table. Matching by the site alone finds 88.8% of them; with rules learned from the 2021 table and tested on motifs not used for learning (five-fold), 93.0%; the final tables, where remaining ambiguity is settled by the 2021 table, 94.3%. Half of the traditions with 15 or more old pairs recover at least 95% of them. The new tables add 14,237 pairs on shared motifs and 21,009 pairs on motifs that the 2021 table lacks.
+- **Comparison with 2021.** Aligning eight codes with the motif key gives 2,556 shared motifs, of which 2,552 belong to the digital database. After merging traditions, the published tables agree on 77,194 of 81,826 old pairs across all shared motifs (94.3%). There are 14,252 additional pairs on shared motifs and 20,834 pairs on other motifs. The 2021 data helped resolve ambiguous names, so this measures agreement between the final tables.
+- **Original validation.** The first build used 2,548 shared motifs (81,659 old pairs). Site evidence alone recovered 88.8%, and five-fold cross-validation of the rules by motif recovered 93.0%. The code correction updates comparison fields in `motifs.csv` and `pairs.csv` while keeping the published assignments and rules fixed. A new cross-validation requires the catalogue pages and `bash analysis/catalogue/run_catalogue.sh`.
 - **Which motifs belong to the digital database.** The heading of a motif page lists the codes of the areas where the authors' database has the motif; codes in brackets, or no codes at all, mean that the motif is not used in the authors' counts. The index of the site has 3,489 entries for 3,488 pages (K37B stands there twice, once under a general title that has no page of its own). 3,334 pages carry codes outside brackets, while the introduction of the site gives 3,328 motifs. Six headings write the codes without the leading dot (B6A, B47A, E30A, K27ZZ2, K99A2, N25); they are read as codes here, which may account for the difference.
 - **Which texts count.** Names in paragraphs or brackets marked «Ср.» (compare) are not counted. The headings support this reading: of the areas that have only such texts, 960 stand in brackets in the heading, 353 are absent from it and 42 are listed as ordinary areas. Names in other brackets do count («включая …», «то же у …»).
 - **Headings against texts.** Of the 34,813 area codes in the headings of database motifs, 770 (2.2%) have no counted text on the page: 503 leave no trace there, 195 are named only in the authors' list and 55 have compared texts only. Another 843 areas have texts but are missing from the heading; in 28 of these cases the texts stand under «Боливия – Гуапоре» while the heading lists Montaña – Juruá (66), and in 33 the heading still carries the former code 58 for texts that now stand under Guiana. The tables follow the texts.
@@ -123,7 +124,9 @@ The same cluster membership in long format: `tradition`, `k`, `cluster_id`, `clu
 
 ### `nmf_components.csv` (12 rows)
 
-Motif complexes: `component` (matches the columns `nmf_01` … `nmf_12`), `name_ru`, `name_en`, `n_traditions_weight_ge_15`, `top_motifs`, `top_traditions`.
+Motif complexes: `component` (matches the columns `nmf_01` … `nmf_12`), `name_ru`, `name_en`, `n_traditions_weight_ge_5`, `n_traditions_weight_ge_15`, `top_motifs`, `top_traditions`.
+
+Each weight column in `traditions.csv` is scaled separately with the 99th percentile set to 100. Values are rounded to integers and capped at 100. The map draws `n_traditions_weight_ge_5` points. Of those traditions, `n_traditions_weight_ge_15` have weights of at least 15. For example, Europe has 134 points, of which 84 meet the higher threshold.
 
 ### `axes.csv` (16 rows)
 
@@ -133,9 +136,17 @@ Two rows per axis (the negative and the positive pole): `axis`, `motif_set`, `va
 
 Mean similarity of pairs of traditions by distance band: `km_from`, `km_to`, `mean_similarity_all`, `mean_similarity_cosmology`, `mean_similarity_adventure`, and the number of pairs in each band (`n_pairs_all`, `n_pairs_cosmology`, `n_pairs_adventure`).
 
-### `cluster_tree.csv` (865 rows)
+Bands include the lower bound and exclude the upper bound. The last band ends at 20,100 km so it covers pairs slightly over 20,000 km apart.
 
-The whole consensus hierarchy behind the clusters, one row per merge: `merge` (`#1` … `#865`, in the order of merging), `child_a`, `child_b` (a tradition name or an earlier merge), `height`, `n_traditions`.
+### `distance_sensitivity.csv` (20 rows)
+
+For each genre, `far_minus_mid` is mean cosine similarity at distances of at least 16,000 km minus the mean at 10,000–14,000 km. The `genre` sample includes traditions with at least 10 motifs of the relevant genre. The `both` sample requires that minimum in both genres and uses the same pairs and resamples for both. In that sample, `contrast=cosmology_minus_adventure` gives the paired difference between the two estimates. `n_traditions` records sample size.
+
+The bootstrap resamples occupied geographic cells with replacement. Columns give the cell width and grid offset in degrees (`grid_deg`, `shift_deg`), occupied cells (`n_cells`), repetitions (`n_resamples`) and 2.5th and 97.5th percentiles (`lower_95`, `upper_95`). IDF weights are fixed within each sample and genre. Cell area varies with latitude and adjacent cells may be dependent. These intervals help assess sensitivity to the spatial grid.
+
+### `cluster_tree.csv` (873 rows)
+
+The whole consensus hierarchy behind the clusters, one row per merge: `merge` (`#1` … `#873`, in the order of merging), `child_a`, `child_b` (a tradition name or an earlier merge), `height`, `n_traditions`.
 
 ## Similarity
 

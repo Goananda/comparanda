@@ -2807,7 +2807,7 @@ Algeria Arabs,b98,old,1,1,1,2,Арабы; арабы; арабы Алжира,с
 Algeria Arabs,b98a,old,0,1,1,2,Арабы; арабы; арабы Алжира,северная африка#8,summary:2; summary-list:1
 Algeria Arabs,c31b,old,,0,1,1,Алжира,северная африка#8,area:1; summary-list:1
 Algeria Arabs,c32c,old,,0,0,1,Арабы,,source:1
-Algeria Arabs,d4aa,old,,0,1,1,Арабы; Арабы Алжира,северная африка#8,summary:1; summary-list:1
+Algeria Arabs,d4aa,old,1,1,1,1,Арабы; Арабы Алжира,северная африка#8,summary:1; summary-list:1
 Algeria Arabs,e1,old,,0,0,1,арабы; арабы Алжира,северная африка#8,summary:1; summary-list:1
 Algeria Arabs,e31a,old,1,1,1,1,Алжира,северная африка#8,area:1; summary-list:1
 Algeria Arabs,e31a1,old,1,1,1,1,Алжира; арабы Алжира,северная африка#8,area:1; summary-list:1
@@ -3121,7 +3121,7 @@ Algeria Arabs,m62a,old,,0,0,1,Алжира,северная африка#8,area:
 Algeria Arabs,m74a,old,1,1,1,1,Алжир; Алжира,северная африка#8,area:1; summary-list:1
 Algeria Arabs,m75b,old,0,1,1,1,Алжира,северная африка#8,area:1
 Algeria Arabs,m75c,old,0,1,1,1,Алжира,северная африка#8,area:1
-Algeria Arabs,m81,old,,0,1,1,Алжира,северная африка#8,area:1
+Algeria Arabs,m81,old,1,1,1,1,Алжира,северная африка#8,area:1
 Algeria Arabs,m81e,old,1,1,1,1,Алжира; Арабы Алжира,северная африка#8,area:1; summary-list:1
 Algeria Arabs,m81f,old,1,1,1,2,Алжира,северная африка#8,area:2; summary-list:1
 Algeria Arabs,m83,old,0,1,1,1,Алжира,северная африка#8,area:1
@@ -3635,7 +3635,7 @@ Alsea,m8a,old,1,1,1,1,алсеа,плато | побережье#25,area:1; summ
 "Altai-Kiji, Telengit",m78,old,0,1,1,1,Алтайцы; алтайцы,,source:1; summary-list:1
 "Altai-Kiji, Telengit",m78e,old,,0,1,1,Алтайцы; алтайцы,,source:1; summary-list:1
 "Altai-Kiji, Telengit",m78f,old,,0,1,1,алтайцы,,source:1; summary-list:1
-"Altai-Kiji, Telengit",m81,old,,0,1,1,Алтайцы,,source:1
+"Altai-Kiji, Telengit",m81,old,1,1,1,1,Алтайцы,,source:1
 "Altai-Kiji, Telengit",m90a1,old,0,1,1,1,алтайцы,,source:1; summary-list:1
 "Altai-Kiji, Telengit",m91,old,1,1,1,1,Алтайцы; алтайцы,,source:1; summary-list:1
 "Altai-Kiji, Telengit",m91c1,old,1,1,1,1,Алтайцы; алтайцы,,source+old-table:1; summary-list:1
@@ -5816,7 +5816,7 @@ Arabs: Iraq,m74d,old,,0,1,1,Ирака; арабы Ирака,передняя �
 Arabs: Iraq,m75b1,old,1,1,1,1,Ирак; Ирака,передняя азия#7,area:1; summary-list:1
 Arabs: Iraq,m75b1a,old,1,1,1,1,Ирак; Ирака,передняя азия#7,area:1; summary-list:1
 Arabs: Iraq,m78,old,1,1,1,1,Ирак,передняя азия#7,area:1; summary-list:1
-Arabs: Iraq,m81,old,,0,1,2,Ирака,передняя азия#7,area:1; global:1
+Arabs: Iraq,m81,old,1,1,1,2,Ирака,передняя азия#7,area:1; global:1
 Arabs: Iraq,m81f,old,1,1,1,1,Ирак,передняя азия#7,area:1; summary-list:1
 Arabs: Iraq,m83,old,0,1,1,1,Ирака; арабы Ирака,передняя азия#7,area:1; summary-list:1
 Arabs: Iraq,m90,old,1,1,1,1,Ирака,передняя азия#7,area:1; summary-list:1
@@ -7005,7 +7005,7 @@ Arikara,m66,old,1,1,1,1,арикара,великие равнины#20,area:1
 Arikara,m67,old,0,1,1,1,арикара,великие равнины#20,area:1; summary-list:1
 Arikara,m69,old,1,1,1,1,арикара,великие равнины#20,area:1; summary-list:1
 Arikara,m70a,old,1,1,1,1,Арикара; арикара,великие равнины#20,area:1; summary-list:1
-Arikara,m81,old,,0,1,1,арикара,великие равнины#20,area:1
+Arikara,m81,old,1,1,1,1,арикара,великие равнины#20,area:1
 Arikara,m86,old,1,1,1,1,арикара,великие равнины#20,area:1
 Armenians,a12,old,1,1,1,1,армяне,кавказ | передняя азия#28,area:1
 Armenians,a12c,old,1,1,1,1,армяне,кавказ | передняя азия#28,area:1; summary-list:1
@@ -7065,7 +7065,7 @@ Armenians,c33a,old,1,1,1,1,армяне,кавказ | передняя азия
 Armenians,c36,old,1,1,1,1,армяне,кавказ | передняя азия#28,area:1
 Armenians,c5a,old,0,1,1,1,армяне,кавказ | передняя азия#28,area:1
 Armenians,d1,old,1,1,1,1,армяне,кавказ | передняя азия#28,area:1; summary-list:1
-Armenians,d4aa,old,,0,1,1,армяне,кавказ | передняя азия#28,area:1; summary-list:1
+Armenians,d4aa,old,1,1,1,1,армяне,кавказ | передняя азия#28,area:1; summary-list:1
 Armenians,e1,old,,0,0,1,армяне,кавказ | передняя азия#28,area:1; summary-list:1
 Armenians,e11,old,1,1,1,1,армяне,кавказ | передняя азия#28,area:1
 Armenians,e31a,old,1,1,1,1,армяне,кавказ | передняя азия#28,area:1; summary-list:1
@@ -7562,7 +7562,7 @@ Armenians,m75b1a,old,1,1,1,1,армяне,кавказ | передняя ази
 Armenians,m75b4,old,,0,1,1,армяне,кавказ | передняя азия#28,area:1; summary-list:1
 Armenians,m75c,old,1,1,1,1,армяне,кавказ | передняя азия#28,area:1; summary-list:1
 Armenians,m78,old,1,1,1,1,армяне,кавказ | передняя азия#28,area:1; summary-list:1
-Armenians,m81,old,,0,1,1,Армяне,кавказ | передняя азия#28,area:1
+Armenians,m81,old,0,1,1,1,Армяне,кавказ | передняя азия#28,area:1
 Armenians,m81e,old,1,1,1,1,армяне,кавказ | передняя азия#28,area:1; summary-list:1
 Armenians,m81e1,old,1,1,1,1,армяне,кавказ | передняя азия#28,area:1; summary-list:1
 Armenians,m83,old,1,1,1,1,армяне,кавказ | передняя азия#28,area:1; summary-list:1
@@ -7679,7 +7679,7 @@ Ashaninca,a36,old,0,1,1,1,Ашанинка; ашанинка,журуа | мон
 Ashaninca,a5,old,1,1,1,1,ашанинка,журуа | монтанья#4,area:1
 Ashaninca,b28,old,1,1,1,2,ашанинка,журуа | монтанья#4,area:2; summary-list:1
 Ashaninca,b28a,old,1,1,1,4,Ашанинка; ашанинка,журуа | монтанья#4,area:4; summary-list:1
-Ashaninca,b28e,old,,0,1,1,Ашанинка; ашанинка,журуа | монтанья#4,area:1; summary-list:1
+Ashaninca,b28e,old,1,1,1,1,Ашанинка; ашанинка,журуа | монтанья#4,area:1; summary-list:1
 Ashaninca,b36,old,1,1,1,1,ашанинка,журуа | монтанья#4,area:1; summary-list:1
 Ashaninca,b3b,old,1,1,1,1,ашанинка,журуа | монтанья#4,area:1; summary-list:1
 Ashaninca,b42n,old,1,1,1,1,ашанинка,журуа | монтанья#4,area:1; summary-list:1
@@ -10274,7 +10274,7 @@ Baluch,m39a6,old,0,1,1,1,белуджи,иран | средняя азия#13,ar
 Baluch,m39a6d,old,1,1,1,1,белуджи,иран | средняя азия#13,area:1; summary-list:1
 Baluch,m39a8b,old,,0,1,1,Белуджи; белуджи,иран | средняя азия#13,area:1; summary-list:1
 Baluch,m39h,old,1,1,1,1,белуджи,иран | средняя азия#13,area:1; summary-list:1
-Baluch,m81,old,,0,1,1,Белуджи,иран | средняя азия#13,area:1
+Baluch,m81,old,1,1,1,1,Белуджи,иран | средняя азия#13,area:1
 Baluch,n20,old,1,1,1,1,белуджи,иран | средняя азия#13,area:1; summary-list:1
 Baluch,n23,old,0,1,1,1,белуджи,иран | средняя азия#13,area:1; summary-list:1
 Baluch,n24,old,1,1,1,1,белуджи,иран | средняя азия#13,area:1; summary-list:1
@@ -10373,7 +10373,7 @@ Baluch,n24,old,1,1,1,1,белуджи,иран | средняя азия#13,area
 "Baniwa, Bare, Piapoco",d5,old,1,1,1,1,Банива; банива,сз амазония#11,area:1; summary-list:1
 "Baniwa, Bare, Piapoco",d6a,old,1,1,1,4,Пиапоко; банива; баре; вакуэнаи,сз амазония#11,area:3; area-weak:1
 "Baniwa, Bare, Piapoco",d7,old,1,1,1,1,Банива,сз амазония#11,area:1
-"Baniwa, Bare, Piapoco",e15,old,,0,1,1,Баре,сз амазония#11,area:1
+"Baniwa, Bare, Piapoco",e15,old,1,1,1,1,Баре,сз амазония#11,area:1
 "Baniwa, Bare, Piapoco",e21,old,1,1,1,1,Банива,сз амазония#11,area:1
 "Baniwa, Bare, Piapoco",e26,old,1,1,1,1,Банива; банива,сз амазония#11,area:1; summary-list:1
 "Baniwa, Bare, Piapoco",e34,old,1,1,1,3,Баре; банива; гуарикена,сз амазония#11,area:3
@@ -12052,7 +12052,7 @@ Bella Coola,m59a,old,1,1,1,1,Беллакула,сз побережье#7,area:1
 Bella Coola,m60a,old,1,1,1,1,беллакула,сз побережье#7,area:1; summary-list:1
 Bella Coola,m62a,old,,0,0,1,Беллакула; беллакула,сз побережье#7,area:1; summary-list:1
 Bella Coola,m76,old,1,1,1,1,Беллакула,сз побережье#7,area:1
-Bella Coola,m81,old,,0,1,1,беллакула,сз побережье#7,area:1
+Bella Coola,m81,old,1,1,1,1,беллакула,сз побережье#7,area:1
 Bella Coola,m81b,old,1,1,1,1,Беллакула; беллакула,сз побережье#7,area:1; summary-list:1
 Bella Coola,m81d,old,1,1,1,1,беллакула,сз побережье#7,area:1; summary-list:1
 Bella Coola,m83,old,1,1,1,1,беллакула,сз побережье#7,area:1; summary-list:1
@@ -13488,7 +13488,7 @@ Bobo,m57d,old,1,1,1,1,Бобо; бобо,западная африка#11,area:1
 "Bondo,Didayi,Gutob",h34c,old,1,1,1,1,Бондо,южная азия#28~2,area:1; summary-list:1
 "Bondo,Didayi,Gutob",h36,old,1,1,1,1,бондо,южная азия#28~2,area:1; summary-list:1
 "Bondo,Didayi,Gutob",h36g,old,1,1,1,1,бондо,южная азия#28~2,area:1; summary-list:1
-"Bondo,Didayi,Gutob",h36g1,old,,0,1,1,бондо,южная азия#28~2,area:1; summary-list:1
+"Bondo,Didayi,Gutob",h36g1,old,1,1,1,1,бондо,южная азия#28~2,area:1; summary-list:1
 "Bondo,Didayi,Gutob",h5,old,1,1,1,1,бондо,южная азия#28~2,area:1; summary-list:2
 "Bondo,Didayi,Gutob",i104,old,0,1,1,1,бондо,южная азия#28~2,area:1; summary-list:1
 "Bondo,Didayi,Gutob",i110,old,,0,1,1,гутоб,южная азия#28~2,area-weak:1; summary-list:1
@@ -15321,7 +15321,7 @@ Bulgarians,m75c,old,1,1,1,1,болгары,балканы#2,area:1; summary-list
 Bulgarians,m78,old,0,1,1,1,Болгары; болгары,балканы#2,area:1; summary-list:1
 Bulgarians,m78b,old,,0,1,1,болгары,балканы#2,area:1; summary-list:1
 Bulgarians,m78d,old,,0,1,1,Болгары; болгары,балканы#2,area:1; summary-list:1
-Bulgarians,m81,old,,0,1,1,болгары,балканы#2,area:1
+Bulgarians,m81,old,1,1,1,1,болгары,балканы#2,area:1
 Bulgarians,m81e,old,1,1,1,1,болгары,балканы#2,area:1; summary-list:1
 Bulgarians,m81e1,old,1,1,1,1,болгары,балканы#2,area:1; summary-list:1
 Bulgarians,m81f,old,1,1,1,1,Болгары; болгары,балканы#2,area:1; summary-list:1
@@ -15755,7 +15755,7 @@ Buryat,d13,old,,0,0,1,буряты,,group:1
 Buryat,d1b,old,1,1,1,1,буряты,,group:1; summary-list:1
 Buryat,d3,old,,0,0,1,буряты; забайкальские буряты,монголия | южная сибирь#12,area:1; summary-list:1
 Buryat,d4a,old,1,1,1,1,буряты,,group:1
-Buryat,d4aa,old,,0,1,1,буряты,,group:1; summary-list:1
+Buryat,d4aa,old,1,1,1,1,буряты,,group:1; summary-list:1
 Buryat,d4h,old,1,1,1,2,буряты,,group:2
 Buryat,d4l,old,1,1,1,1,буряты; прибайкальские буряты,монголия | южная сибирь#11,area:1; summary-list:1
 Buryat,e1,old,,0,0,1,балаганские буряты; буряты,монголия | южная сибирь#11,group:1; summary-list:1
@@ -16873,7 +16873,7 @@ Byelorussians,m75b1a,old,1,1,1,1,белорусы,средняя европа#7,
 Byelorussians,m75c,old,1,1,1,1,белорусы,средняя европа#7,area:1; summary-list:1
 Byelorussians,m77,old,1,1,1,1,белорусы,средняя европа#7,area:1; summary-list:1
 Byelorussians,m78,old,1,1,1,2,белорусы,средняя европа#7,area:2; summary-list:1
-Byelorussians,m81,old,,0,1,1,белорусы,средняя европа#7,area:1
+Byelorussians,m81,old,1,1,1,1,белорусы,средняя европа#7,area:1
 Byelorussians,m81e,old,1,1,1,2,белорусы,средняя европа#7,area:2; summary-list:1
 Byelorussians,m81e1,old,1,1,1,2,белорусы,средняя европа#7,area:2; summary-list:1
 Byelorussians,m83b,old,1,1,1,1,белорусы,средняя европа#7,area:1; summary-list:1
@@ -17535,7 +17535,7 @@ Carrier,m59a,old,1,1,1,1,Карьер,плато | побережье#1,area:1
 Carrier,m60a,old,1,1,1,1,Карьер; карьер,плато | побережье#1,area:1; summary-list:1
 Carrier,m62b,old,1,1,1,1,Карьер; карьер,плато | побережье#1,area:1; summary-list:1
 Carrier,m74,old,1,1,1,1,Карьер; карьер,плато | побережье#1,area:1; summary-list:1
-Carrier,m81,old,,0,1,1,Карьер,плато | побережье#1,area:1
+Carrier,m81,old,1,1,1,1,Карьер,плато | побережье#1,area:1
 Carrier,m81a,old,1,1,1,1,Карьер; карьер,плато | побережье#1,area:1; summary-list:1
 Carrier,m81b,old,1,1,1,1,Карьер; карьер,плато | побережье#1,area:1; summary-list:1
 Carrier,m81c,old,1,1,1,1,Карьер; карьер,плато | побережье#1,area:1; summary-list:1
@@ -18123,7 +18123,7 @@ Catalonia,m75b1a,old,1,1,1,1,Каталонцы; каталонцы,южная �
 Catalonia,m77,old,1,1,1,1,Каталонцы; каталонцы,южная европа#4,area:1; summary-list:1
 Catalonia,m78,old,1,1,1,1,каталонцы,южная европа#4,area:1; summary-list:1
 Catalonia,m78d,old,,0,1,1,каталонцы,южная европа#4,area:1; summary-list:1
-Catalonia,m81,old,,0,1,1,каталонцы,южная европа#4,area:1
+Catalonia,m81,old,1,1,1,1,каталонцы,южная европа#4,area:1
 Catalonia,m83b,old,1,1,1,1,Каталонцы; каталонцы,южная европа#4,area:1; summary-list:1
 Catalonia,m85,old,1,1,1,1,каталонцы,южная европа#4,area:1; summary-list:1
 Catalonia,m90,old,1,1,1,0,каталонцы,южная европа#4,summary-list:1
@@ -18599,7 +18599,7 @@ Central Vanuatu,m11,old,,0,0,1,Аоба,меланезия#16,area-weak:1; summa
 Central Vanuatu,m44c,old,1,1,1,1,Маэво,меланезия#16,area:1; summary-list:1
 Central Vanuatu,m5a,old,0,1,1,1,Араки,меланезия#16,area:1; summary-list:1
 Central Vanuatu,m5b,old,,0,1,1,Араки,меланезия#16,area:1; summary-list:1
-Central Vanuatu,m81,old,,0,1,1,Эфате,меланезия#16,area:1
+Central Vanuatu,m81,old,1,1,1,1,Эфате,меланезия#16,area:1
 Central Vanuatu,m81c,old,1,1,1,1,Эфате,меланезия#16,area:1; summary-list:1
 Central Yupiq,a13a1,old,1,1,1,1,юпик,,source:1
 Central Yupiq,a14,old,0,1,1,1,центральные юпик; юпик,эскоалеуты#4,summary:1; summary-list:1
@@ -19290,7 +19290,7 @@ Chechen,n33,old,,0,1,1,чеченцы,кавказ | передняя азия#1
 "Chehalis, Cowlitz",b28b,old,1,1,1,1,Верхние чехалис; чехалис,плато | побережье#19,area:1; summary-list:1
 "Chehalis, Cowlitz",b28d,old,1,1,1,1,верхние чехалис; чехалис,плато | побережье#19,area:1; summary-list:1
 "Chehalis, Cowlitz",b28d1,old,1,1,1,1,верхние чехалис; чехалис,плато | побережье#19,area:1; summary-list:1
-"Chehalis, Cowlitz",b28e,old,,0,1,1,верхние чехалис; чехалис,плато | побережье#19,area:1; summary-list:1
+"Chehalis, Cowlitz",b28e,old,1,1,1,1,верхние чехалис; чехалис,плато | побережье#19,area:1; summary-list:1
 "Chehalis, Cowlitz",b29,old,1,1,1,1,Коулиц; коулиц,плато | побережье#19,area:1; summary-list:1
 "Chehalis, Cowlitz",b37,old,1,1,1,1,коулиц,плато | побережье#19,area:1; summary-list:1
 "Chehalis, Cowlitz",b3a,old,1,1,1,1,верхние чехалис; чехалис,плато | побережье#19,area:1; summary-list:1
@@ -19484,7 +19484,7 @@ Chechen,n33,old,,0,1,1,чеченцы,кавказ | передняя азия#1
 "Chehalis, Cowlitz",m63,old,1,1,1,1,верхние чехалис; чехалис,плато | побережье#19,area:1; summary-list:1
 "Chehalis, Cowlitz",m71,old,1,1,1,1,коулиц,плато | побережье#19,area:1
 "Chehalis, Cowlitz",m8,old,0,1,1,0,,,included-from-m8a:1
-"Chehalis, Cowlitz",m81,old,,0,1,1,чехалис,плато | побережье#19,area:1
+"Chehalis, Cowlitz",m81,old,0,1,1,1,чехалис,плато | побережье#19,area:1
 "Chehalis, Cowlitz",m81d,old,1,1,1,1,верхние чехалис; чехалис,плато | побережье#19,area:1; summary-list:1
 "Chehalis, Cowlitz",m84,old,1,1,1,1,верхние чехалис; чехалис,плато | побережье#19,area:1; summary-list:1
 "Chehalis, Cowlitz",m84b1,old,,0,1,1,верхние чехалис; чехалис,плато | побережье#19,area:1; summary-list:1
@@ -20088,7 +20088,7 @@ Chimila,m24a,old,1,1,1,1,Чимила,северные анды#4,area:1
 "Chin,Kuki,Lakher,Mizo,Lushei",h24f,old,0,1,1,1,Куки-чины,северо-восток индии | тибет#20,area-weak:1
 "Chin,Kuki,Lakher,Mizo,Lushei",h3,old,0,1,1,1,мейтеи,северо-восток индии | тибет#20,area-weak:1; summary-list:1
 "Chin,Kuki,Lakher,Mizo,Lushei",h36,old,1,1,1,1,мру,северо-восток индии | тибет#20,area:1; summary-list:1
-"Chin,Kuki,Lakher,Mizo,Lushei",h36g1,old,,0,1,1,мру,северо-восток индии | тибет#20,area:1; summary-list:1
+"Chin,Kuki,Lakher,Mizo,Lushei",h36g1,old,1,1,1,1,мру,северо-восток индии | тибет#20,area:1; summary-list:1
 "Chin,Kuki,Lakher,Mizo,Lushei",h40,old,1,1,1,1,Лушеи; лушеи,северо-восток индии | тибет#20,area-weak:1; summary-list:1
 "Chin,Kuki,Lakher,Mizo,Lushei",h42,old,1,1,1,1,Лушеи; лушеи,северо-восток индии | тибет#20,area-weak:1; summary-list:1
 "Chin,Kuki,Lakher,Mizo,Lushei",h43,old,0,1,1,2,Лушеи; лушеи; мейтеи,северо-восток индии | тибет#20,area-weak:2; summary-list:2
@@ -20737,7 +20737,7 @@ Chinese folklore,h34g,old,0,1,1,1,китайцы,китай | корея#2g,area
 Chinese folklore,h36,old,1,1,1,5,китайцы,китай | корея#2; китай | корея#2b; китай | корея#2d; китай | корея#2f,area:2; manual:3; summary-list:1
 Chinese folklore,h36a,old,0,1,1,2,Китайцы; китайцы,китай | корея#2; китай | корея#2d,area:1; manual:1; summary-list:1
 Chinese folklore,h36g,old,1,1,1,2,Китайцы; китайцы,китай | корея#2; китай | корея#2f,area:1; manual:1; summary-list:1
-Chinese folklore,h36g1,old,,0,1,3,Китайцы; китайцы,китай | корея#2; китай | корея#2b; китай | корея#2f,area:1; manual:2; summary-list:1
+Chinese folklore,h36g1,old,1,1,1,3,Китайцы; китайцы,китай | корея#2; китай | корея#2b; китай | корея#2f,area:1; manual:2; summary-list:1
 Chinese folklore,h4,old,1,1,1,10,китайцы; тутзя,китай | корея#2; китай | корея#2b; китай | корея#2c; китай | корея#2d; китай | корея#2e; китай | корея#2i,area:7; area-weak:1; group:1; manual:1; summary-list:1
 Chinese folklore,h44,old,0,1,1,1,китайцы,китай | корея#2b,manual:1; summary-list:1
 Chinese folklore,h45,old,0,1,1,1,Китайцы; китайцы,китай | корея#2g,area:1; summary-list:1
@@ -22171,7 +22171,7 @@ Chukchi,m75,old,,0,1,0,чукчи,северо-восточная азия#1,sum
 Chukchi,m7a,old,1,1,1,1,чукчи,северо-восточная азия#1,area:1; summary-list:1
 Chukchi,m7b,old,1,1,1,1,чукчи,северо-восточная азия#1,area:1; summary-list:1
 Chukchi,m8,old,1,1,1,1,Чукчи,северо-восточная азия#1,area:1
-Chukchi,m81,old,,0,1,1,Чукчи,северо-восточная азия#1,area:1
+Chukchi,m81,old,1,1,1,1,Чукчи,северо-восточная азия#1,area:1
 Chukchi,m81c,old,1,1,1,1,Чукчи; чукчи,северо-восточная азия#1,area:1; summary-list:1
 Chukchi,m81d,old,1,1,1,1,Чукчи; чукчи,северо-восточная азия#1,area:1; summary-list:1
 Chukchi,m82a,old,1,1,1,1,чукчи,северо-восточная азия#1,area:1; summary-list:1
@@ -23240,7 +23240,7 @@ Comoros Islands,m91c2,old,1,1,1,1,коморцы,бантуязычная афр
 "Comox,Pentlatch",m57a2,old,,0,1,1,Комокс; комокс,плато | побережье#14,area:1; summary-list:1
 "Comox,Pentlatch",m57a3,old,,0,1,1,Комокс,плато | побережье#14,area:1
 "Comox,Pentlatch",m60a,old,1,1,1,1,комокс,плато | побережье#14,area:1; summary-list:1
-"Comox,Pentlatch",m81,old,,0,1,2,комокс; пентлатч,плато | побережье#14,area:2
+"Comox,Pentlatch",m81,old,1,1,1,2,комокс; пентлатч,плато | побережье#14,area:2
 "Comox,Pentlatch",m81a,old,1,1,1,2,комокс; пентлатч,плато | побережье#14,area:2; summary-list:2
 "Comox,Pentlatch",m81c,old,1,1,1,2,комокс; пентлатч,плато | побережье#14,area:2; summary-list:2
 "Comox,Pentlatch",m81d,old,1,1,1,2,комокс; пентлатч,плато | побережье#14,area:2; summary-list:2
@@ -23258,7 +23258,7 @@ Cook Islands northern,i72,old,0,1,1,1,Тонгарева,микронезия | 
 Cook Islands northern,k32,old,1,1,1,1,Манихики,микронезия | полинезия#25,area:1; summary-list:1
 Cook Islands northern,k32n,old,,0,0,1,Манихики,микронезия | полинезия#25,area:1
 Cook Islands northern,k61b,old,0,1,1,1,Манихики,микронезия | полинезия#25,area:1
-Cook Islands northern,m81,old,,0,1,1,Манихики,микронезия | полинезия#25,area:1
+Cook Islands northern,m81,old,1,1,1,1,Манихики,микронезия | полинезия#25,area:1
 Cook Islands northern,m81c,old,1,1,1,1,Манихики,микронезия | полинезия#25,area:1; summary-list:1
 Cook Islands northern,m81d,old,1,1,1,1,Манихики,микронезия | полинезия#25,area:1; summary-list:1
 Cook Islands southern,a12,old,1,1,1,2,Мангайя; Раротонга,микронезия | полинезия#26,area:1; source:1
@@ -23324,7 +23324,7 @@ Cook Islands southern,l85,old,1,1,1,1,Аитутаки; о-ва Кука,мик�
 Cook Islands southern,m44b,old,1,1,1,1,Раротонга,микронезия | полинезия#26,area:1; summary-list:1
 Cook Islands southern,m5a,old,1,1,1,1,Пукапука,микронезия | полинезия#26,area:1; summary-list:1
 Cook Islands southern,m5b,old,,0,1,1,Пукапука,микронезия | полинезия#26,area:1; summary-list:1
-Cook Islands southern,m81,old,,0,1,2,Мангайя; Раротонга,микронезия | полинезия#26,area:2
+Cook Islands southern,m81,old,1,1,1,2,Мангайя; Раротонга,микронезия | полинезия#26,area:2
 Cook Islands southern,m81c,old,1,1,1,2,Мангайя; Раротонга,микронезия | полинезия#26,area:2; summary-list:2
 Cook Islands southern,m81d,old,1,1,1,2,Мангайя; Раротонга,микронезия | полинезия#26,area:2; summary-list:2
 Coos,a12,old,1,1,1,1,кус,плато | побережье#24,area:1
@@ -23722,7 +23722,7 @@ Crimea Tatars,b51a,old,1,1,1,1,Крымские; крымские татары,�
 Crimea Tatars,c29,old,1,1,1,1,крымские татары; татары,кавказ | передняя азия#3,area:1; summary-list:1
 Crimea Tatars,c30c,old,0,1,1,1,крымские татары; татары,кавказ | передняя азия#3,area:1; summary-list:1
 Crimea Tatars,c31,old,0,1,1,1,крымские татары; татары,кавказ | передняя азия#3,area:1; summary-list:1
-Crimea Tatars,d4aa,old,,0,1,1,крымские татары; татары,кавказ | передняя азия#3,area:1; summary-list:1
+Crimea Tatars,d4aa,old,0,1,1,1,крымские татары; татары,кавказ | передняя азия#3,area:1; summary-list:1
 Crimea Tatars,e31c,old,0,1,1,1,крымские татары; татары,кавказ | передняя азия#3,area:1; summary-list:1
 Crimea Tatars,e9,old,0,1,1,1,крымские татары; татары,кавказ | передняя азия#3,area:1; summary-list:1
 Crimea Tatars,f7,old,0,1,1,1,крымские татары; татары,кавказ | передняя азия#3,area:1; summary-list:1
@@ -24506,7 +24506,7 @@ Cuiva,d12,old,1,1,1,1,куива,льяносы#4,area:1; summary-list:1
 Cuiva,d1b,old,1,1,1,1,куива,льяносы#4,area:1; summary-list:1
 Cuiva,d3,old,,0,0,1,куива,льяносы#4,area:1; summary-list:1
 Cuiva,d4a,old,1,1,1,1,куива,льяносы#4,area:1
-Cuiva,e15,old,,0,1,1,куива,льяносы#4,area:1
+Cuiva,e15,old,1,1,1,1,куива,льяносы#4,area:1
 Cuiva,e5a,old,1,1,1,1,куива,льяносы#4,area:1; summary-list:1
 Cuiva,f18d,old,1,1,1,1,Куива; куива,льяносы#4,area:1; summary-list:1
 Cuiva,f33,old,1,1,1,1,куива,льяносы#4,area:1; summary-list:1
@@ -26074,7 +26074,7 @@ Darkhad,b46,old,1,1,1,2,дархаты,монголия | южная сибир�
 Darkhad,b46c,old,1,1,1,2,дархаты,монголия | южная сибирь#14,area:2; summary-list:1
 Darkhad,b46d,old,1,1,1,1,дархаты,монголия | южная сибирь#14,area:1; summary-list:1
 Darkhad,b47,old,1,1,1,1,дархаты,монголия | южная сибирь#14,area:1
-Darkhad,d4aa,old,,0,1,1,дархаты,монголия | южная сибирь#14,area:1; summary-list:1
+Darkhad,d4aa,old,1,1,1,1,дархаты,монголия | южная сибирь#14,area:1; summary-list:1
 Darkhad,f35a,old,,0,1,1,дархаты,монголия | южная сибирь#14,area:1; summary-list:1
 Darkhad,f53a,old,1,1,1,1,Дархаты; дархаты,монголия | южная сибирь#14,area:1; summary-list:1
 Darkhad,h7,old,1,1,1,1,дархаты,монголия | южная сибирь#14,area:1; summary-list:1
@@ -26164,8 +26164,8 @@ Dena'ina,b97a,old,0,1,1,1,танайна,субарктика#5,area:1; summary-
 Dena'ina,c19,old,1,1,1,1,танайна,субарктика#5,area:1
 Dena'ina,d9,old,1,1,1,1,танайна,субарктика#5,area:1; summary-list:1
 Dena'ina,e12,old,0,1,1,1,Танайна; танайна,субарктика#5,area:1; summary-list:1
-Dena'ina,e15,old,,0,1,2,танайна,субарктика#5,area:2
-Dena'ina,e15b,old,,0,1,2,танайна,субарктика#5,area:2
+Dena'ina,e15,old,1,1,1,2,танайна,субарктика#5,area:2
+Dena'ina,e15b,old,1,1,1,2,танайна,субарктика#5,area:2
 Dena'ina,f20,old,1,1,1,1,Танайна,субарктика#5,area:1
 Dena'ina,f46,old,1,1,1,1,танайна,субарктика#5,area:1; summary-list:1
 Dena'ina,f49,old,1,1,1,1,танайна,субарктика#5,area:1; summary-list:1
@@ -27423,7 +27423,7 @@ Durango Nahua,m38a,old,0,1,1,1,науатль; науатль Зап. Мекси
 "Dutch, Flemish, Frisians",m74d,old,,0,1,0,фламандцы; фризы,западная европа#10; западная европа#9,summary-list:2
 "Dutch, Flemish, Frisians",m75b1,old,1,1,1,2,фламандцы; фризы,западная европа#10; западная европа#9,area:2; summary-list:2
 "Dutch, Flemish, Frisians",m78,old,0,1,1,2,голландцы; фризы,западная европа#10; западная европа#9,area:2; summary-list:1
-"Dutch, Flemish, Frisians",m81,old,,0,1,2,Голландцы; фламандцы,западная европа#10,area:2
+"Dutch, Flemish, Frisians",m81,old,1,1,1,2,Голландцы; фламандцы,западная европа#10,area:2
 "Dutch, Flemish, Frisians",m81e,old,0,1,1,1,голландцы,западная европа#10,area:1; summary-list:1
 "Dutch, Flemish, Frisians",m83b,old,1,1,1,2,голландцы; фламандцы,западная европа#10,area:2; summary-list:2
 "Dutch, Flemish, Frisians",m85,old,0,1,1,1,фризы,западная европа#9,area:1; summary-list:1
@@ -27848,7 +27848,7 @@ Eastern Shohone,m38a,old,1,1,1,3,восточные и северные шошо
 Eastern Shohone,m41,old,1,1,1,2,восточные шошони; шошони,большой бассейн#5,summary:2; summary-list:1
 Eastern Shohone,m42,old,1,1,1,2,восточные шошони; шошони,большой бассейн#5,summary:2; summary-list:1
 Eastern Shohone,m62b,old,1,1,1,1,восточные шошони; шошони,большой бассейн#5,summary:1; summary-list:1
-Eastern Shohone,m81,old,,0,1,1,шошони,,source:1
+Eastern Shohone,m81,old,1,1,1,1,шошони,,source:1
 Eastern Shohone,m86,old,1,1,1,3,шошони,,old-table:3
 Eest Greenland Eskimo,a14a,old,,0,1,1,ангмассалик,эскоалеуты#19,area-weak:1; summary-list:1
 Eest Greenland Eskimo,a20,old,0,1,1,2,Гренландия; ангмассалик,эскоалеуты#19,area-weak:1; summary:1; summary-list:1
@@ -29343,7 +29343,7 @@ Ewe,m29v,old,1,1,1,1,эве,западная африка#18,area:1
 Ewe,m45,old,1,1,1,1,эве,западная африка#18,area:1; summary-list:1
 Ewe,m62c,old,1,1,1,1,эве,западная африка#18,area:1; summary-list:1
 Ewe,m62f,old,1,1,1,1,эве,западная африка#18,area:1; summary-list:1
-Ewe,m81,old,,0,1,1,Эве,западная африка#18,area:1
+Ewe,m81,old,1,1,1,1,Эве,западная африка#18,area:1
 Ewe,m90a,old,1,1,1,1,Эве,западная африка#18,area:1; summary-list:1
 Ewe,m91,old,1,1,1,1,эве,западная африка#18,area:1; summary-list:1
 Ewe,n3,old,1,1,1,1,эве,западная африка#18,area:1; summary-list:1
@@ -30326,7 +30326,7 @@ Finns,m75b1,old,1,1,1,1,финны,балтоскандия#9,area:1; summary-li
 Finns,m75b1a,old,1,1,1,1,Финны; финны,балтоскандия#9,area:1; summary-list:1
 Finns,m75b4,old,,0,1,1,финны,балтоскандия#9,area:1; summary-list:1
 Finns,m75c,old,1,1,1,1,Финны; финны,балтоскандия#9,area:1; summary-list:1
-Finns,m81,old,,0,1,1,Финны,балтоскандия#9,area:1
+Finns,m81,old,1,1,1,1,Финны,балтоскандия#9,area:1
 Finns,m83,old,1,1,1,1,Калевала,балтоскандия#9,manual:1; summary-list:1
 Finns,m83b,old,1,1,1,1,Финны; финны,балтоскандия#9,area:1; summary-list:1
 Finns,m84c,old,1,1,1,1,Финны; финны,балтоскандия#9,area:1; summary-list:1
@@ -30594,7 +30594,7 @@ Five Nations Iroquois,m57a2,old,,0,1,2,Сенека; сенека,северо-�
 Five Nations Iroquois,m57a3,old,,0,1,2,Сенека; сенека,северо-восток#4,area:2
 Five Nations Iroquois,m62a,old,,0,0,1,Сенека; сенека,северо-восток#4,area:1; summary-list:1
 Five Nations Iroquois,m70,old,1,1,1,1,Сенека,северо-восток#4,area:1; summary-list:1
-Five Nations Iroquois,m81,old,,0,1,1,Сенека,северо-восток#4,area:1
+Five Nations Iroquois,m81,old,1,1,1,1,Сенека,северо-восток#4,area:1
 Five Nations Iroquois,m83,old,1,1,1,1,Мохавки; мохавки,северо-восток#4,area:1; summary-list:1
 Five Nations Iroquois,m97,old,1,1,1,1,Сенека; сенека,северо-восток#4,area:1; summary-list:1
 Five Nations Iroquois,m97a2,old,,0,1,1,Сенека; сенека,северо-восток#4,area:1; summary-list:1
@@ -30987,7 +30987,7 @@ Forest Nenets,n29,old,1,1,1,2,ненцы; тундровые и лесные н�
 "Fox,Sauk,Kikapoo",m66a,old,,0,1,1,фокс,средний запад#16,area:1; summary-list:1
 "Fox,Sauk,Kikapoo",m75a,old,1,1,1,3,кикапу; саук; саук и фокс; фокс,средний запад#16,area:3; summary-list:2
 "Fox,Sauk,Kikapoo",m80,old,1,1,1,2,саук; фокс,средний запад#16,area:2; summary-list:2
-"Fox,Sauk,Kikapoo",m81,old,,0,1,2,кикапу; саук,средний запад#16,area:2
+"Fox,Sauk,Kikapoo",m81,old,1,1,1,2,кикапу; саук,средний запад#16,area:2
 "Fox,Sauk,Kikapoo",m84,old,1,1,1,2,кикапу; фокс,средний запад#16,area:2; summary-list:2
 "Fox,Sauk,Kikapoo",m84b,old,1,1,1,2,кикапу; фокс,средний запад#16,area:2; summary-list:2
 "Fox,Sauk,Kikapoo",m93,old,1,1,1,2,кикапу; фокс,средний запад#16,area:2; summary-list:2
@@ -33796,7 +33796,7 @@ Germans,m74d,old,,0,1,3,немцы,западная европа#11; запад�
 Germans,m75b1,old,1,1,1,4,немцы,западная европа#11,area:4; summary-list:1
 Germans,m75b4,old,,0,1,3,немцы,западная европа#11; западная европа#12,area:2; group:1; summary-list:1
 Germans,m78,old,1,1,1,3,немцы,западная европа#11; западная европа#12,area:3; summary-list:1
-Germans,m81,old,,0,1,1,немцы,,group:1
+Germans,m81,old,1,1,1,1,немцы,,group:1
 Germans,m81e,old,0,1,1,4,немцы,,group:4; summary-list:1
 Germans,m83b,old,1,1,1,1,немцы,западная европа#12,area:1; summary-list:1
 Germans,m84,old,1,1,1,3,немцы,западная европа#12,group:3; summary-list:1
@@ -33915,7 +33915,7 @@ Germans,n8,old,1,1,1,1,Немцы,западная европа#11,area:1; summa
 "Gilbert,Nauru,Banaba",m5b,old,,0,1,1,Науру,микронезия | полинезия#10,area:1; summary-list:1
 "Gilbert,Nauru,Banaba",m5c,old,,0,1,1,Науру,микронезия | полинезия#10,area:1
 "Gilbert,Nauru,Banaba",m7,old,1,1,1,1,Гилберта; о-ва Гилберта,микронезия | полинезия#10,area:1; summary-list:1
-"Gilbert,Nauru,Banaba",m81,old,,0,1,2,Гилберта; Науру,микронезия | полинезия#10,area:2
+"Gilbert,Nauru,Banaba",m81,old,1,1,1,2,Гилберта; Науру,микронезия | полинезия#10,area:2
 "Gilbert,Nauru,Banaba",m81c,old,1,1,1,2,Гилберта; Науру,микронезия | полинезия#10,area:2; summary-list:2
 "Gilbert,Nauru,Banaba",m81d,old,1,1,1,1,Науру,микронезия | полинезия#10,area:1; summary-list:1
 "Gogo,Zaramo,Kaguru",a3,old,1,1,1,1,тавета,бантуязычная африка#31,area:1
@@ -34273,7 +34273,7 @@ Greeks (modern),b87d,old,,0,1,1,греки,,source:1; summary-list:1
 Greeks (modern),b90,old,1,1,1,1,греки,,source:1; summary-list:1
 Greeks (modern),c24,old,1,1,1,1,Греки; греки,,source:1; summary-list:1
 Greeks (modern),c30a,old,1,1,1,1,греки,,source:1; summary-list:1
-Greeks (modern),d4aa,old,,0,1,1,Греки; греки,,default:1; summary-list:1
+Greeks (modern),d4aa,old,0,1,1,1,Греки; греки,,default:1; summary-list:1
 Greeks (modern),e1,old,,0,0,1,греки,,source:1; summary-list:1
 Greeks (modern),e11,old,1,1,1,1,греки,,source:1
 Greeks (modern),e31,old,1,1,1,1,греки,,default:1
@@ -34866,7 +34866,7 @@ Greeks (modern),m75b1a,old,1,1,1,1,греки,,source:1; summary-list:1
 Greeks (modern),m75b4,old,,0,1,1,греки,,default:1; summary-list:1
 Greeks (modern),m75c,old,1,1,1,1,греки,,source:1; summary-list:1
 Greeks (modern),m78,old,1,1,1,1,греки,,source:1; summary-list:1
-Greeks (modern),m81,old,,0,1,1,греки,,source:1
+Greeks (modern),m81,old,1,1,1,1,греки,,source:1
 Greeks (modern),m81e,old,1,1,1,1,греки,,source:1; summary-list:1
 Greeks (modern),m81e1,old,1,1,1,1,греки,,default:1; summary-list:1
 Greeks (modern),m81f,old,1,1,1,1,греки,,source:1; summary-list:1
@@ -35327,7 +35327,7 @@ Gujarati,e8a,old,0,1,1,1,Гуджаратцы; гуджаратцы,южная �
 Gujarati,f70e,old,1,1,1,1,Гуджарати; гуджарати,южная азия#12,area:1; summary-list:2
 Gujarati,h36,old,0,1,1,1,Гуджарати; гуджарати,южная азия#12,area:1; summary-list:1
 Gujarati,h36g,old,0,1,1,1,Гуджарати; гуджарати,южная азия#12,area:1; summary-list:1
-Gujarati,h36g1,old,,0,1,1,Гуджарати; гуджарати,южная азия#12,area:1; summary-list:1
+Gujarati,h36g1,old,0,1,1,1,Гуджарати; гуджарати,южная азия#12,area:1; summary-list:1
 Gujarati,h49b,old,1,1,1,1,гуджарати; гуджаратцы,южная азия#12,area:1; summary-list:1
 Gujarati,h5,old,0,1,1,1,гуджаратцы,южная азия#12,area:1; summary-list:1
 Gujarati,i11,old,1,1,1,1,гуджарати,южная азия#12,area:1
@@ -35619,7 +35619,7 @@ Haida,m61a,old,1,1,1,1,хайда,сз побережье#3,area:1; summary-list
 Haida,m61a1,old,1,1,1,1,хайда,сз побережье#3,area:1; summary-list:1
 Haida,m64,old,1,1,1,2,хайда,сз побережье#3,area:2; summary-list:1
 Haida,m77,old,1,1,1,1,хайда,сз побережье#3,area:1; summary-list:1
-Haida,m81,old,,0,1,1,хайда,сз побережье#3,area:1
+Haida,m81,old,1,1,1,1,хайда,сз побережье#3,area:1
 Haida,m81a,old,1,1,1,1,хайда,сз побережье#3,area:1; summary-list:1
 Haida,m81c,old,1,1,1,1,хайда,сз побережье#3,area:1; summary-list:1
 Haida,m81d,old,1,1,1,1,хайда,сз побережье#3,area:1; summary-list:1
@@ -35761,7 +35761,7 @@ Haida,m89,old,1,1,1,1,Хайда; хайда,сз побережье#3,area:1; s
 "Halcomelem,Sechelt,Squamish",m57a2,old,,0,1,1,халкомелем; халкомелен,плато | побережье#15,area:1; summary-list:1
 "Halcomelem,Sechelt,Squamish",m57a3,old,,0,1,1,халкомелем,плато | побережье#15,area:1
 "Halcomelem,Sechelt,Squamish",m71,old,1,1,1,1,сечелт,плато | побережье#15,area:1
-"Halcomelem,Sechelt,Squamish",m81,old,,0,1,2,сечелт; халкомелем,плато | побережье#15,area:2
+"Halcomelem,Sechelt,Squamish",m81,old,1,1,1,2,сечелт; халкомелем,плато | побережье#15,area:2
 "Halcomelem,Sechelt,Squamish",m81c,old,1,1,1,2,сечелт; халкомелем,плато | побережье#15,area:2; summary-list:2
 "Halcomelem,Sechelt,Squamish",m81d,old,1,1,1,2,сечелт; халкомелем,плато | побережье#15,area:2; summary-list:2
 "Halcomelem,Sechelt,Squamish",m84,old,1,1,1,2,сквамиш; халкомелем,плато | побережье#15,area:2; summary-list:2
@@ -36264,7 +36264,7 @@ Hanty,m42,old,1,1,1,1,восточные ханты; ханты,западная
 Hanty,m49,old,1,1,1,1,северные ханты; ханты,западная сибирь#2,area:1; summary-list:1
 Hanty,m74a,old,1,1,1,2,северные и восточные ханты; ханты,,group:2; summary-list:1
 Hanty,m74ab,old,1,1,1,1,восточные ханты; ханты,западная сибирь#3,group:1; summary-list:1
-Hanty,m81,old,,0,1,3,ханты,западная сибирь#5,area:1; group:2
+Hanty,m81,old,1,1,1,3,ханты,западная сибирь#5,area:1; group:2
 Hanty,m81d,old,1,1,1,1,ханты; южные ханты,западная сибирь#5,area:1; summary-list:1
 Hanty,m81e,old,1,1,1,1,ханты; южные ханты,западная сибирь#5,area:1; summary-list:1
 Hanty,m81e1,old,1,1,1,1,ханты; южные ханты,западная сибирь#5,area:1; summary-list:1
@@ -36644,7 +36644,7 @@ Hawaii,k176,old,,0,1,1,Гавайи,микронезия | полинезия#22
 Hawaii,k25,old,0,1,1,1,Гавайи,микронезия | полинезия#22,area:1; summary-list:1
 Hawaii,k30,old,1,1,1,1,Гавайи,микронезия | полинезия#22,area:1; summary-list:1
 Hawaii,m63,old,1,1,1,1,Гавайи,микронезия | полинезия#22,area:1; summary-list:1
-Hawaii,m81,old,,0,1,1,Гавайи,микронезия | полинезия#22,area:1
+Hawaii,m81,old,1,1,1,1,Гавайи,микронезия | полинезия#22,area:1
 "Heiltsuk,Oowekeeno",a21,old,0,1,1,2,увикино; хейлцук,сз побережье#5,area:2
 "Heiltsuk,Oowekeeno",a24,old,1,1,1,1,хейлцук,сз побережье#5,area:1
 "Heiltsuk,Oowekeeno",a32,old,1,1,1,0,,,included-from-a32d:1
@@ -36739,7 +36739,7 @@ Hawaii,m81,old,,0,1,1,Гавайи,микронезия | полинезия#22,
 "Heiltsuk,Oowekeeno",m46e,old,,0,1,2,увикино; хейлцук,сз побережье#5,area:2; summary-list:2
 "Heiltsuk,Oowekeeno",m53d,old,1,1,1,2,увикино; хейлцук,сз побережье#5,area:2; summary-list:2
 "Heiltsuk,Oowekeeno",m60a,old,1,1,1,1,хейлцук,сз побережье#5,area:1; summary-list:1
-"Heiltsuk,Oowekeeno",m81,old,,0,1,1,хейлцук,сз побережье#5,area:1
+"Heiltsuk,Oowekeeno",m81,old,1,1,1,1,хейлцук,сз побережье#5,area:1
 "Heiltsuk,Oowekeeno",m81a,old,1,1,1,1,хейлцук,сз побережье#5,area:1; summary-list:1
 "Heiltsuk,Oowekeeno",m81d,old,1,1,1,1,хейлцук,сз побережье#5,area:1; summary-list:1
 "Heiltsuk,Oowekeeno",m84,old,1,1,1,1,увикино,сз побережье#5,area:1; summary-list:1
@@ -36839,7 +36839,7 @@ Hidatsa,m29b,old,1,1,1,1,хидатса,великие равнины#6,area:1
 Hidatsa,m44c,old,1,1,1,1,хидатса,великие равнины#6,area:1; summary-list:1
 Hidatsa,m62a,old,,0,0,1,Хидатса; хидатса,великие равнины#6,area:1; summary-list:1
 Hidatsa,m75,old,,0,1,1,хидатса,великие равнины#6,area:1; summary-list:1
-Hidatsa,m81,old,,0,1,1,Хидатса,великие равнины#6,area:1
+Hidatsa,m81,old,1,1,1,1,Хидатса,великие равнины#6,area:1
 Hidatsa,m83,old,1,1,1,2,хидатса,великие равнины#6,area:2; summary-list:1
 Hidatsa,m86,old,1,1,1,1,хидатса,великие равнины#6,area:1
 Highland Ecuador,a12,old,1,1,1,1,каньяри,эквадор#3,area:1
@@ -38458,7 +38458,7 @@ Hungarians,m75b1,old,1,1,1,1,венгры,балканы#10,area:1; summary-list
 Hungarians,m75b4,old,,0,1,1,Венгры; венгры,балканы#10,area:1; summary-list:1
 Hungarians,m78,old,1,1,1,1,венгры,балканы#10,area:1; summary-list:1
 Hungarians,m78b,old,,0,1,1,венгры,балканы#10,area:1; summary-list:1
-Hungarians,m81,old,,0,1,1,венгры,балканы#10,area:1
+Hungarians,m81,old,1,1,1,1,венгры,балканы#10,area:1
 Hungarians,m81e,old,1,1,1,1,Венгры; венгры,балканы#10,area:1; summary-list:1
 Hungarians,m81e1,old,1,1,1,1,Венгры,балканы#10,area:1; summary-list:1
 Hungarians,m83b,old,1,1,1,1,венгры,балканы#10,area:1; summary-list:1
@@ -41173,7 +41173,7 @@ Italians (continental),m75b4,old,,0,1,5,Итальянцы; итальянцы,�
 Italians (continental),m78,old,1,1,1,2,итальянцы,,group:2; summary-list:1
 Italians (continental),m78b,old,,0,1,1,Итальянцы,южная европа#7,group:1; summary-list:1
 Italians (continental),m78d,old,,0,1,1,итальянцы,южная европа#7,group:1; summary-list:1
-Italians (continental),m81,old,,0,1,1,итальянцы,,group:1
+Italians (continental),m81,old,1,1,1,1,итальянцы,,group:1
 Italians (continental),m81e,old,1,1,1,3,итальянцы,южная европа#6; южная европа#8,area:3; summary-list:1
 Italians (continental),m81f,old,1,1,1,1,Итальянцы; итальянцы,,group:1; summary-list:1
 Italians (continental),m83b,old,1,1,1,1,итальянцы,южная европа#7,area:1; summary-list:1
@@ -41558,7 +41558,7 @@ Japan,m62a,old,,0,0,1,Японцы; японцы,курилы | рюкю#3,area:
 Japan,m75b1,old,0,1,1,0,японцы,курилы | рюкю#3,summary-list:1
 Japan,m75b1a,old,1,1,1,1,Японцы; японцы,курилы | рюкю#3,area:1; summary-list:1
 Japan,m78,old,1,1,1,0,японцы,курилы | рюкю#3,summary-list:1
-Japan,m81,old,,0,1,1,Японцы,курилы | рюкю#3,area:1
+Japan,m81,old,1,1,1,1,Японцы,курилы | рюкю#3,area:1
 Japan,m84d,old,1,1,1,1,Японцы; японцы,курилы | рюкю#3,area:1; summary-list:1
 Japan,m91,old,1,1,1,1,Японцы; японцы,курилы | рюкю#3,manual:1; summary-list:1
 Japan,m91c1,old,1,1,1,1,Японцы; японцы,курилы | рюкю#3,area:1; summary-list:1
@@ -41756,7 +41756,7 @@ Jicarilla Apache,m62a,old,,0,0,1,Хикарилья; хикарилья,боль
 Jicarilla Apache,m63,old,1,1,1,1,Хикарилья; хикарилья,большой юго-запад#8,area:1; summary-list:1
 Jicarilla Apache,m73,old,1,1,1,1,Хикарилья; хикарилья,большой юго-запад#8,area:1; summary-list:1
 Jicarilla Apache,m74,old,1,1,1,1,Хикарилья; хикарилья,большой юго-запад#8,area:1; summary-list:1
-Jicarilla Apache,m81,old,,0,1,1,Хикарилья,большой юго-запад#8,area:1
+Jicarilla Apache,m81,old,1,1,1,1,Хикарилья,большой юго-запад#8,area:1
 Jicarilla Apache,m89,old,1,1,1,1,Хикарилья; хикарилья,большой юго-запад#8,area:1; summary-list:1
 Juang,a21,old,1,1,1,1,джуанг,южная азия#27,manual:1
 Juang,a3,old,1,1,1,1,джуанг,южная азия#27,manual:1
@@ -42541,7 +42541,7 @@ Kafirs,m84a,old,1,1,1,1,кафиры,иран | средняя азия#14,area:
 "Kalapalo, Kuikuro",d7,old,1,1,1,1,Куйкуро,южная амазония#3,area:1
 "Kalapalo, Kuikuro",d9,old,1,1,1,2,калапало; куйкуро,южная амазония#3,area:2; summary-list:2
 "Kalapalo, Kuikuro",e12,old,1,1,1,1,Куйкуро; куйкуро,южная амазония#3,area:1; summary-list:1
-"Kalapalo, Kuikuro",e15,old,,0,1,1,куйкуро,южная амазония#3,global:1
+"Kalapalo, Kuikuro",e15,old,0,1,1,1,куйкуро,южная амазония#3,global:1
 "Kalapalo, Kuikuro",e1d,old,1,1,1,2,Калапало; калапало; куйкуро,южная амазония#3,global:1; old-table:1; summary-list:2
 "Kalapalo, Kuikuro",e8,old,1,1,1,2,калапало; куйкуро,южная амазония#3,area:2; summary-list:2
 "Kalapalo, Kuikuro",f24,old,1,1,1,1,калапало,южная амазония#3,area:1; summary-list:1
@@ -42782,7 +42782,7 @@ Kalapuya,m8a,old,1,1,1,1,калапуя,плато | побережье#28,area:
 "Kalispel,Coeur d'Alene",a5,old,1,1,1,1,кёрдален,плато | побережье#7,area:1
 "Kalispel,Coeur d'Alene",b28,old,1,1,1,1,кёрдален,плато | побережье#7,area:1; summary-list:1
 "Kalispel,Coeur d'Alene",b28b,old,1,1,1,1,кёрдален,плато | побережье#7,area:1; summary-list:1
-"Kalispel,Coeur d'Alene",b28e,old,,0,1,1,кердален; кёрдален,плато | побережье#7,area:1; summary-list:1
+"Kalispel,Coeur d'Alene",b28e,old,1,1,1,1,кердален; кёрдален,плато | побережье#7,area:1; summary-list:1
 "Kalispel,Coeur d'Alene",b2a,old,1,1,1,1,кëрдален; кёрдален,плато | побережье#7,area:1; summary-list:1
 "Kalispel,Coeur d'Alene",b2d,old,1,1,1,1,кёрдален,плато | побережье#7,area:1
 "Kalispel,Coeur d'Alene",b42,old,1,1,1,1,кёрдален,плато | побережье#7,area:1; summary-list:1
@@ -42898,7 +42898,7 @@ Kalapuya,m8a,old,1,1,1,1,калапуя,плато | побережье#28,area:
 "Kalispel,Coeur d'Alene",m65,old,1,1,1,1,калиспель,плато | побережье#7,area:1; summary-list:1
 "Kalispel,Coeur d'Alene",m73,old,1,1,1,1,кёрдален,плато | побережье#7,area:1; summary-list:1
 "Kalispel,Coeur d'Alene",m80,old,1,1,1,2,калиспель; кёрдален,плато | побережье#7,area:2; summary-list:2
-"Kalispel,Coeur d'Alene",m81,old,,0,1,1,кёрдален,плато | побережье#7,area:1
+"Kalispel,Coeur d'Alene",m81,old,1,1,1,1,кёрдален,плато | побережье#7,area:1
 "Kalispel,Coeur d'Alene",m81c,old,1,1,1,1,кёрдален,плато | побережье#7,area:1; summary-list:1
 "Kalispel,Coeur d'Alene",m81d,old,1,1,1,1,кёрдален,плато | побережье#7,area:1; summary-list:1
 "Kalispel,Coeur d'Alene",m86,old,1,1,1,1,кёрдален,плато | побережье#7,area:1
@@ -43812,7 +43812,7 @@ Kapingamarangi,m187a,old,,0,1,1,Капингамаранги,микронези�
 Kapingamarangi,m29g2,old,,0,1,1,Капингамаранги,микронезия | полинезия#11,area:1; summary-list:1
 Kapingamarangi,m29m,old,1,1,1,1,Капингамаранги,микронезия | полинезия#11,area:1
 Kapingamarangi,m5a,old,1,1,1,2,Капингамаранги; Нукуоро,микронезия | полинезия#11,area:2; summary-list:2
-Kapingamarangi,m81,old,,0,1,1,Капингамаранги,микронезия | полинезия#11,area:1
+Kapingamarangi,m81,old,1,1,1,1,Капингамаранги,микронезия | полинезия#11,area:1
 Kapingamarangi,m81d,old,1,1,1,1,Капингамаранги,микронезия | полинезия#11,area:1; summary-list:1
 Kara Kalpak,a14a,old,,0,1,2,каракалпаки,туркестан#2,area:2; summary-list:1
 Kara Kalpak,a35,old,0,1,1,2,каракалпаки,туркестан#2,area:2; summary-list:1
@@ -44448,7 +44448,7 @@ Karaja,c2,old,1,1,1,1,Каража; каража,восточная бразил
 Karaja,d4a,old,1,1,1,1,Каража,восточная бразилия#1,global:1
 Karaja,d7,old,1,1,1,1,каража,восточная бразилия#1,global:1
 Karaja,d9,old,1,1,1,1,каража,восточная бразилия#1,global:1; summary-list:1
-Karaja,e15,old,,0,1,1,Каража,восточная бразилия#1,global:1
+Karaja,e15,old,1,1,1,1,Каража,восточная бразилия#1,global:1
 Karaja,e16,old,1,1,1,1,Каража; каража,восточная бразилия#1,global:1; summary-list:1
 Karaja,e5a,old,1,1,1,1,Каража; каража,восточная бразилия#1,global:1; summary-list:1
 Karaja,e7,old,1,1,1,1,Каража; каража,восточная бразилия#1,global:1; summary-list:1
@@ -45175,7 +45175,7 @@ Karen,m61,old,,0,1,1,Карены,бирма | индокитай#3,area:1
 "Karina, Galibi",d1b,old,1,1,1,1,каринья,,default:1; summary-list:1
 "Karina, Galibi",e11,old,1,1,1,2,галиби; калинья,гвиана#6,area:2
 "Karina, Galibi",e17,old,0,1,1,2,калинья; каринья,гвиана#6,area:1; source:1; summary-list:2
-"Karina, Galibi",e18,old,,0,1,2,Каринья; калинья,гвиана#6,area:1; source:1
+"Karina, Galibi",e18,old,1,1,1,2,Каринья; калинья,гвиана#6,area:1; source:1
 "Karina, Galibi",e20,old,1,1,1,1,калинья,гвиана#6,area:1; summary-list:1
 "Karina, Galibi",e5c,old,1,1,1,1,каринья,,source:1; summary-list:1
 "Karina, Galibi",e6,old,1,1,1,1,каринья,,source:1; summary-list:1
@@ -45439,7 +45439,7 @@ Karok,m64,old,1,1,1,1,карок,калифорния#3,area:1; summary-list:1
 Karok,m71,old,1,1,1,1,карок,калифорния#3,area:1
 Karok,m72,old,1,1,1,1,Карок; карок,калифорния#3,area:1; summary-list:1
 Karok,m8,old,0,1,1,0,,,included-from-m8a:1
-Karok,m81,old,,0,1,1,карок,калифорния#3,area:1
+Karok,m81,old,1,1,1,1,карок,калифорния#3,area:1
 Karok,m81c,old,1,1,1,1,Карок; карок,калифорния#3,area:1; summary-list:1
 Karok,m81d,old,1,1,1,1,Карок; карок,калифорния#3,area:1; summary-list:1
 Karok,m88,old,1,1,1,1,карок,калифорния#3,area:1
@@ -45843,7 +45843,7 @@ Kaska,m94a1,old,,0,1,1,каска,субарктика#15,area:1
 "Katawishi,Manao etc.",d7,old,1,1,1,1,Манао,центральная амазония#1,area:1
 "Katawishi,Manao etc.",e11,old,1,1,1,1,место записи не известно,,learned:1
 "Katawishi,Manao etc.",e17,old,1,1,1,1,катавиши,центральная амазония#1,area:1
-"Katawishi,Manao etc.",e18,old,,0,1,1,катавиши,центральная амазония#1,area:1
+"Katawishi,Manao etc.",e18,old,1,1,1,1,катавиши,центральная амазония#1,area:1
 "Katawishi,Manao etc.",e21,old,1,1,1,1,манао,центральная амазония#1,area:1
 "Katawishi,Manao etc.",e9,old,1,1,1,1,место записи не известно,,learned:1
 "Katawishi,Manao etc.",f27,old,1,1,1,1,манао,центральная амазония#1,area:1
@@ -46035,7 +46035,7 @@ Kaxuyana,b2d,old,1,1,1,1,Кашуяна,гвиана#14,area:1
 Kaxuyana,c2,old,1,1,1,1,кашуяна,гвиана#14,area:1; summary-list:1
 Kaxuyana,e1,old,,0,0,1,кашуяна,гвиана#14,area:1; summary-list:1
 Kaxuyana,e17,old,1,1,1,1,кашуяна,гвиана#14,area:1
-Kaxuyana,e18,old,,0,1,1,кашуяна,гвиана#14,area:1
+Kaxuyana,e18,old,1,1,1,1,кашуяна,гвиана#14,area:1
 Kaxuyana,e5d,old,1,1,1,1,Кашуяна; кашуяна,гвиана#14,area:1; summary-list:1
 Kaxuyana,e8,old,0,1,1,1,кашуяна,гвиана#14,area:1; summary-list:1
 Kaxuyana,e9,old,1,1,1,1,кашуяна,гвиана#14,area:1; summary-list:1
@@ -46260,7 +46260,7 @@ Kazakh,c31,old,1,1,1,4,Казахи; казахи,туркестан#1,area:4; s
 Kazakh,c31a,old,1,1,1,1,Казахи; казахи,туркестан#1,area:1; summary-list:1
 Kazakh,c35a,old,1,1,1,1,Казахи; казахи,туркестан#1,area:1; summary-list:1
 Kazakh,d1,old,1,1,1,1,Казахи; казахи,туркестан#1,area:1; summary-list:1
-Kazakh,d4aa,old,,0,1,1,Казахи; казахи,туркестан#1,area:1; summary-list:1
+Kazakh,d4aa,old,1,1,1,1,Казахи; казахи,туркестан#1,area:1; summary-list:1
 Kazakh,e1,old,,0,0,1,Казахи; казахи,туркестан#1,area:1; summary-list:1
 Kazakh,e11,old,1,1,1,2,Казахи; казахи,туркестан#1,area:2
 Kazakh,e31a,old,1,1,1,1,Казахи; казахи,туркестан#1,area:1; summary-list:1
@@ -46905,7 +46905,7 @@ Kazakh,n4,old,1,1,1,1,Казахи; казахи,туркестан#1,area:1; su
 "Kechua: South Peru, Bolivia",m57b,old,1,1,1,1,Инки; инки,центральные анды#7,manual:1; summary-list:1
 "Kechua: South Peru, Bolivia",m71,old,0,1,1,1,Кечуа,центральные анды#7,area:1
 "Kechua: South Peru, Bolivia",m75,old,,0,1,2,Куско; кечуа,центральные анды#7,area:2; summary-list:1
-"Kechua: South Peru, Bolivia",m81,old,,0,1,1,Кечуа,центральные анды#7,area:1
+"Kechua: South Peru, Bolivia",m81,old,0,1,1,1,Кечуа,центральные анды#7,area:1
 "Kei,Tanimbar,Babar,Watubela",a14,old,1,1,1,1,Ару; о-ва Ару,индонезия и соседние острова | малайзия#37,area:1; summary-list:1
 "Kei,Tanimbar,Babar,Watubela",a14a,old,,0,1,1,Ару; о-ва Ару,индонезия и соседние острова | малайзия#37,area:1; summary-list:1
 "Kei,Tanimbar,Babar,Watubela",a3,old,1,1,1,1,Кай,индонезия и соседние острова | малайзия#37,area:1
@@ -47640,7 +47640,7 @@ Khakas,m50,old,1,1,1,1,Хакасы,монголия | южная сибирь#1
 Khakas,m57d,old,1,1,1,1,Хакасы; хакасы,монголия | южная сибирь#10,area:1; summary-list:1
 Khakas,m78,old,1,1,1,1,хакасы,монголия | южная сибирь#10,area:1; summary-list:1
 Khakas,m78a,old,1,1,1,1,хакасы,монголия | южная сибирь#10,area:1; summary-list:1
-Khakas,m81,old,,0,1,1,хакасы,монголия | южная сибирь#10,area:1
+Khakas,m81,old,1,1,1,1,хакасы,монголия | южная сибирь#10,area:1
 Khakas,m81e,old,0,1,1,1,Хакасы; хакасы,монголия | южная сибирь#10,area:1; summary-list:1
 Khakas,m81e1,old,0,1,1,1,Хакасы; хакасы,монголия | южная сибирь#10,area:1; summary-list:1
 Khakas,m81e2,old,1,1,1,1,Хакасы,монголия | южная сибирь#10,area:1; summary-list:1
@@ -47732,7 +47732,7 @@ Khasi,g8,old,1,1,1,1,кхаси,северо-восток индии | тибе�
 Khasi,g8d,old,1,1,1,1,кхаси,северо-восток индии | тибет#14,area:1; summary-list:1
 Khasi,h24,old,1,1,1,1,кхаси,северо-восток индии | тибет#14,area:1
 Khasi,h36,old,1,1,1,1,кхаси,северо-восток индии | тибет#14,area:1; summary-list:1
-Khasi,h36g1,old,,0,1,1,кхаси,северо-восток индии | тибет#14,area:1; summary-list:1
+Khasi,h36g1,old,1,1,1,1,кхаси,северо-восток индии | тибет#14,area:1; summary-list:1
 Khasi,h40,old,1,1,1,1,кхаси,северо-восток индии | тибет#14,area:1; summary-list:1
 Khasi,h43a,old,1,1,1,1,кхаси,северо-восток индии | тибет#14,area:1; summary-list:1
 Khasi,i3,old,1,1,1,1,кхаси,северо-восток индии | тибет#14,area:1
@@ -49022,7 +49022,7 @@ Kitanemuk,m50,old,1,1,1,1,китанемук,калифорния#26,area:1
 "Klallam,Lkungen",m30,old,1,1,1,1,Клаллам,плато | побережье#16,area:1
 "Klallam,Lkungen",m38,old,1,1,1,1,клаллам,плато | побережье#16,area:1; summary-list:1
 "Klallam,Lkungen",m38a,old,1,1,1,1,клаллам,плато | побережье#16,area:1; summary-list:1
-"Klallam,Lkungen",m81,old,,0,1,1,клаллам,плато | побережье#16,area:1
+"Klallam,Lkungen",m81,old,1,1,1,1,клаллам,плато | побережье#16,area:1
 "Klallam,Lkungen",m81c,old,1,1,1,1,клаллам,плато | побережье#16,area:1; summary-list:1
 "Klallam,Lkungen",m81d,old,1,1,1,1,клаллам,плато | побережье#16,area:1; summary-list:1
 "Klamath, Modoc",a12,old,1,1,1,2,кламат; модок,плато | побережье#13,area:2
@@ -49169,7 +49169,7 @@ Kitanemuk,m50,old,1,1,1,1,китанемук,калифорния#26,area:1
 "Klamath, Modoc",m57a3,old,,0,1,2,кламат; модок,плато | побережье#13,area:2; summary-list:2
 "Klamath, Modoc",m59,old,1,1,1,2,кламат; модок,плато | побережье#13,area:2
 "Klamath, Modoc",m59a,old,1,1,1,2,кламат; модок,плато | побережье#13,area:2
-"Klamath, Modoc",m81,old,,0,1,1,кламат,плато | побережье#13,area:1
+"Klamath, Modoc",m81,old,1,1,1,1,кламат,плато | побережье#13,area:1
 Kodiak,a13a1,old,1,1,1,1,Кадьяк,эскоалеуты#6,area:1
 Kodiak,a21,old,0,1,1,1,Кадьяк,эскоалеуты#6,area:1
 Kodiak,a39b,old,,0,0,1,Кадьяк,эскоалеуты#6,area:1
@@ -49400,9 +49400,9 @@ Kolchan,b57a,old,1,1,1,1,Верхние кускоквим,субарктика#
 Kolchan,c6,old,1,1,1,1,верхние кускоквим,субарктика#2,manual:1
 Kolchan,c6b,old,1,1,1,1,верхние кускоквим,субарктика#2,manual:1; summary-list:1
 Kolchan,c6d,old,1,1,1,1,кускоквим,,learned:1
-Kolchan,e15,old,,0,1,1,верхние кускоквим,субарктика#2,manual:1
-Kolchan,e15a,old,,0,1,1,верхние кускоквим,субарктика#2,manual:1; summary-list:1
-Kolchan,e15b,old,,0,1,1,верхние кускоквим,субарктика#2,manual:1
+Kolchan,e15,old,0,1,1,1,верхние кускоквим,субарктика#2,manual:1
+Kolchan,e15a,old,1,1,1,1,верхние кускоквим,субарктика#2,manual:1; summary-list:1
+Kolchan,e15b,old,1,1,1,1,верхние кускоквим,субарктика#2,manual:1
 Kolchan,f9,old,1,1,1,1,верхние кускоквим,субарктика#2,manual:1; summary-list:1
 Kolchan,h20,old,1,1,1,1,верхние кускоквим,субарктика#2,manual:1
 Kolchan,i133,old,1,1,1,1,верхние кускоквим; кускоквим,субарктика#2,learned:1; summary-list:1
@@ -49485,8 +49485,8 @@ Komi,d1,old,1,1,1,1,коми,волга | пермь#1,area:1; summary-list:1
 Komi,d1b,old,1,1,1,1,коми,волга | пермь#1,area:1; summary-list:1
 Komi,e1,old,,0,0,1,Коми; коми,волга | пермь#1,area:1; summary-list:1
 Komi,e11,old,1,1,1,1,коми,волга | пермь#1,area:1
-Komi,e15,old,,0,1,3,Коми; коми,волга | пермь#1,area:3
-Komi,e15a,old,,0,1,3,Коми; коми,волга | пермь#1,area:3; summary-list:1
+Komi,e15,old,1,1,1,3,Коми; коми,волга | пермь#1,area:3
+Komi,e15a,old,1,1,1,3,Коми; коми,волга | пермь#1,area:3; summary-list:1
 Komi,e36,old,1,1,1,1,Коми,волга | пермь#1,area:1
 Komi,e5aa,old,1,1,1,1,Коми; коми,волга | пермь#1,area:1; summary-list:1
 Komi,e5b,old,1,1,1,1,Коми; коми,волга | пермь#1,area:1; summary-list:1
@@ -49817,7 +49817,7 @@ Komi,m77,old,1,1,1,1,Коми; коми,волга | пермь#1,area:1; summar
 Komi,m78,old,1,1,1,1,Коми; коми-зыряне,волга | пермь#1,area:1; summary-list:1
 Komi,m78c,old,,0,1,1,Коми; коми,волга | пермь#1,area:1; summary-list:1
 Komi,m78f,old,,0,1,1,Коми; коми-зыряне,волга | пермь#1,area:1; summary-list:1
-Komi,m81,old,,0,1,1,Коми,волга | пермь#1,area:1
+Komi,m81,old,1,1,1,1,Коми,волга | пермь#1,area:1
 Komi,m84c,old,1,1,1,1,Коми; коми,волга | пермь#1,area:1; summary-list:1
 Komi,m84d,old,1,1,1,1,Коми; коми,волга | пермь#1,area:1; summary-list:1
 Komi,m85,old,1,1,1,2,коми,волга | пермь#1,area:2; summary-list:1
@@ -50489,7 +50489,7 @@ Korea,m60,old,0,1,1,1,Корейцы; корейцы,китай | корея#13,
 Korea,m75b1,old,1,1,1,1,корейцы,китай | корея#13,area:1; summary-list:1
 Korea,m77,old,1,1,1,1,корейцы,китай | корея#13,area:1; summary-list:1
 Korea,m78,old,1,1,1,1,корейцы,китай | корея#13,area:1; summary-list:1
-Korea,m81,old,,0,1,1,корейцы,китай | корея#13,area:1
+Korea,m81,old,1,1,1,1,корейцы,китай | корея#13,area:1
 Korea,m83,old,1,1,1,1,корейцы,китай | корея#13,area:1; summary-list:1
 Korea,m83a,old,1,1,1,1,Корейцы; корейцы,китай | корея#13,area:1; summary-list:1
 Korea,m91,old,1,1,1,1,Корейцы; корейцы,китай | корея#13,area:1; summary-list:1
@@ -50570,9 +50570,9 @@ Koyukon,d1b,old,1,1,1,1,Коюкон; коюкон,субарктика#3,area:1
 Koyukon,d4a,old,1,1,1,1,коюкон,субарктика#3,area:1
 Koyukon,d9,old,1,1,1,1,Коюкон; коюкон,субарктика#3,area:1; summary-list:1
 Koyukon,e1,old,,0,0,1,коюкон,субарктика#3,area:1; summary-list:1
-Koyukon,e15,old,,0,1,2,Коюкон; коюкон,субарктика#3,area:2
-Koyukon,e15a,old,,0,1,1,Коюкон; коюкон,субарктика#3,area:1; summary-list:1
-Koyukon,e15b,old,,0,1,1,Коюкон,субарктика#3,area:1
+Koyukon,e15,old,1,1,1,2,Коюкон; коюкон,субарктика#3,area:2
+Koyukon,e15a,old,1,1,1,1,Коюкон; коюкон,субарктика#3,area:1; summary-list:1
+Koyukon,e15b,old,1,1,1,1,Коюкон,субарктика#3,area:1
 Koyukon,e2,old,1,1,1,1,Коюкон; коюкон,субарктика#3,area:1; summary-list:1
 Koyukon,e9a,old,0,1,1,3,Коюкон; коюкон,субарктика#3,area:3; summary-list:1
 Koyukon,e9aa,old,1,1,1,2,Коюкон; коюкон,субарктика#3,area:2; summary-list:1
@@ -50690,7 +50690,7 @@ Koyukon,m64,old,1,1,1,1,Коюкон; коюкон,субарктика#3,area:1
 Koyukon,m75,old,,0,1,1,Коюкон; коюкон,субарктика#3,area:1; summary-list:1
 Koyukon,m75d,old,1,1,1,1,Коюкон; коюкон,субарктика#3,area:1; summary-list:1
 Koyukon,m7c,old,,0,1,1,Коюкон; коюкон,субарктика#3,area:1; summary-list:1
-Koyukon,m81,old,,0,1,1,Коюкон,субарктика#3,area:1
+Koyukon,m81,old,1,1,1,1,Коюкон,субарктика#3,area:1
 "Kpelle, Kono",a3,old,0,1,1,1,коно,,source:1
 "Kpelle, Kono",b17,old,0,1,1,1,Коно; коно,,default+old-table:1; summary-list:1
 "Kpelle, Kono",b3,old,1,1,1,1,Коно; коно,,source:1; summary-list:1
@@ -51974,9 +51974,9 @@ Kutchin,c6b,old,1,1,1,2,кучин,субарктика#7,area:2; summary-list:1
 Kutchin,c6d,old,1,1,1,2,кучин,субарктика#7,area:2
 Kutchin,d13,old,,0,0,1,Кучин,субарктика#7,area:1
 Kutchin,d9,old,1,1,1,1,кучин,субарктика#7,area:1; summary-list:1
-Kutchin,e15,old,,0,1,1,кучин,субарктика#7,area:1
-Kutchin,e15a,old,,0,1,1,кучин,субарктика#7,area:1; summary-list:1
-Kutchin,e15b,old,,0,1,2,кучин,субарктика#7,area:2
+Kutchin,e15,old,1,1,1,1,кучин,субарктика#7,area:1
+Kutchin,e15a,old,1,1,1,1,кучин,субарктика#7,area:1; summary-list:1
+Kutchin,e15b,old,1,1,1,2,кучин,субарктика#7,area:2
 Kutchin,e1b,old,1,1,1,1,Кучин; кучин,субарктика#7,area:1; summary-list:1
 Kutchin,e1d,old,1,1,1,1,Кучин; кучин,субарктика#7,area:1; summary-list:1
 Kutchin,f1,old,1,1,1,1,Кучин; кучин,субарктика#7,area:1; summary-list:1
@@ -52440,7 +52440,7 @@ Kwakiutl,m60a,old,1,1,1,1,квакиутль,сз побережье#6,area:1; s
 Kwakiutl,m63,old,1,1,1,1,Квакиутль; квакиутль,сз побережье#6,area:1; summary-list:1
 Kwakiutl,m71,old,1,1,1,1,Квакиутль,сз побережье#6,area:1
 Kwakiutl,m77,old,1,1,1,1,квакиутль,сз побережье#6,area:1; summary-list:1
-Kwakiutl,m81,old,,0,1,1,квакиутль,сз побережье#6,area:1
+Kwakiutl,m81,old,1,1,1,1,квакиутль,сз побережье#6,area:1
 Kwakiutl,m81a,old,1,1,1,1,квакиутль,сз побережье#6,area:1; summary-list:1
 Kwakiutl,m81d,old,1,1,1,1,квакиутль,сз побережье#6,area:1; summary-list:1
 Kwakiutl,m83,old,1,1,1,1,квакиутль,сз побережье#6,area:1; summary-list:1
@@ -53087,7 +53087,7 @@ Lao,m45a,old,1,1,1,1,лао,бирма | индокитай#6,area:1; summary-li
 "Lassik,Catho,Mattole",m42,old,1,1,1,1,вайлаки,калифорния#6,area:1; summary-list:1
 "Lassik,Catho,Mattole",m46,old,,0,1,1,Като; като,калифорния#6,area:1; summary-list:1
 "Lassik,Catho,Mattole",m46a,old,1,1,1,1,Като; като,калифорния#6,area:1; summary-list:1
-"Lassik,Catho,Mattole",m81,old,,0,1,1,вайлаки,калифорния#6,area:1
+"Lassik,Catho,Mattole",m81,old,1,1,1,1,вайлаки,калифорния#6,area:1
 Latvians,a18,old,1,1,1,2,Латыши; латыши,балтоскандия#18,area:2; summary-list:1
 Latvians,a19c,old,,0,1,1,латыши,балтоскандия#18,area:1; summary-list:1
 Latvians,a19c1,old,,0,1,1,латыши,балтоскандия#18,area:1; summary-list:1
@@ -53777,7 +53777,7 @@ Latvians,m75b4,old,,0,1,1,латыши,балтоскандия#18,area:1; summa
 Latvians,m75c,old,1,1,1,1,латыши,балтоскандия#18,area:1; summary-list:1
 Latvians,m78,old,1,1,1,1,латыши,балтоскандия#18,area:1; summary-list:1
 Latvians,m78c,old,,0,1,1,латыши,балтоскандия#18,area:1; summary-list:1
-Latvians,m81,old,,0,1,1,латыши,балтоскандия#18,area:1
+Latvians,m81,old,1,1,1,1,латыши,балтоскандия#18,area:1
 Latvians,m81e,old,1,1,1,1,Латыши; латыши,балтоскандия#18,area:1; summary-list:1
 Latvians,m81e1,old,1,1,1,1,Латыши; латыши,балтоскандия#18,area:1; summary-list:1
 Latvians,m81f,old,1,1,1,1,Латыши; латыши,балтоскандия#18,area:1; summary-list:1
@@ -54651,7 +54651,7 @@ Lillooet,m63,old,1,1,1,1,лиллуэт,плато | побережье#4,area:1
 Lillooet,m71,old,1,1,1,1,лиллуэт,плато | побережье#4,area:1
 Lillooet,m73,old,1,1,1,1,лиллуэт,плато | побережье#4,area:1; summary-list:1
 Lillooet,m74,old,1,1,1,1,лиллуэт,плато | побережье#4,area:1; summary-list:1
-Lillooet,m81,old,,0,1,1,лиллуэт,плато | побережье#4,area:1
+Lillooet,m81,old,1,1,1,1,лиллуэт,плато | побережье#4,area:1
 Lillooet,m81a,old,1,1,1,1,лиллуэт,плато | побережье#4,area:1; summary-list:1
 Lillooet,m81c,old,1,1,1,1,лиллуэт,плато | побережье#4,area:1; summary-list:1
 Lillooet,m84,old,1,1,1,1,лиллуэт,плато | побережье#4,area:1; summary-list:1
@@ -55114,7 +55114,7 @@ Lipan Apache,n33a,old,,0,0,1,Липан; липан,большой юго-зап
 "Lisu, Lolo,Yi,Achang",m39c,old,0,1,1,1,лису,китай | корея#4,area:1; summary-list:1
 "Lisu, Lolo,Yi,Achang",m40,old,0,1,1,1,Лису; лису,китай | корея#4,area:1; summary-list:1
 "Lisu, Lolo,Yi,Achang",m45a,old,0,1,1,1,Лису; лису,китай | корея#4,area:1; summary-list:1
-"Lisu, Lolo,Yi,Achang",m81,old,,0,1,1,Лису,китай | корея#4,area:1
+"Lisu, Lolo,Yi,Achang",m81,old,0,1,1,1,Лису,китай | корея#4,area:1
 Lithuanians,a12,old,1,1,1,1,литовцы,балтоскандия#19,area:1
 Lithuanians,a14,old,1,1,1,1,Литовцы; литовцы,балтоскандия#19,area:1; summary-list:1
 Lithuanians,a18,old,0,1,1,1,литовцы,балтоскандия#19,area:1; summary-list:1
@@ -55824,7 +55824,7 @@ Lithuanians,m75b1a,old,1,1,1,1,литовцы,балтоскандия#19,area:1
 Lithuanians,m75b4,old,,0,1,1,литовцы,балтоскандия#19,area:1; summary-list:1
 Lithuanians,m78,old,1,1,1,1,литовцы,балтоскандия#19,area:1; summary-list:1
 Lithuanians,m78c,old,,0,1,1,литовцы,балтоскандия#19,area:1; summary-list:1
-Lithuanians,m81,old,,0,1,1,литовцы,балтоскандия#19,area:1
+Lithuanians,m81,old,1,1,1,1,литовцы,балтоскандия#19,area:1
 Lithuanians,m81e,old,1,1,1,1,литовцы,балтоскандия#19,area:1; summary-list:1
 Lithuanians,m81e1,old,1,1,1,1,литовцы,балтоскандия#19,area:1; summary-list:1
 Lithuanians,m83b,old,1,1,1,1,литовцы,балтоскандия#19,area:1; summary-list:1
@@ -56167,7 +56167,7 @@ Locono,c5b,old,1,1,1,1,Локоно,гвиана#4,area:1
 Locono,d13,old,,0,0,2,локоно,гвиана#4,area:2
 Locono,d13a,old,,0,0,1,Локоно,гвиана#4,area:1
 Locono,e11,old,1,1,1,1,локоно,гвиана#4,area:1
-Locono,e15,old,,0,1,1,локоно,гвиана#4,area:1
+Locono,e15,old,1,1,1,1,локоно,гвиана#4,area:1
 Locono,e16,old,1,1,1,1,локоно,гвиана#4,area:1; summary-list:1
 Locono,e17,old,0,1,1,1,Локоно; локоно,гвиана#4,area:1; summary-list:1
 Locono,e5c,old,1,1,1,1,локоно,гвиана#4,area:1; summary-list:1
@@ -56762,7 +56762,7 @@ Lushootseed,b27,old,1,1,1,1,Снукуалли; снукуалли,плато | 
 Lushootseed,b28,old,1,1,1,1,Пьюджит-Саунд,плато | побережье#17,area:1; summary-list:1
 Lushootseed,b28d,old,1,1,1,2,Пьюджит-Саунд; снукуалли,плато | побережье#17,area:2; summary-list:2
 Lushootseed,b28d1,old,1,1,1,2,Пьюджит-Саунд; снукуалли,плато | побережье#17,area:2; summary-list:2
-Lushootseed,b28e,old,,0,1,2,Пьюджит-Саунд; пуяллуп,плато | побережье#17,area:2; summary-list:2
+Lushootseed,b28e,old,1,1,1,2,Пьюджит-Саунд; пуяллуп,плато | побережье#17,area:2; summary-list:2
 Lushootseed,b3a,old,1,1,1,1,Пьюджит-Саунд,плато | побережье#17,area:1; summary-list:1
 Lushootseed,b3b,old,1,1,1,1,Пьюджит-Саунд,плато | побережье#17,area:1; summary-list:1
 Lushootseed,b42,old,1,1,1,2,пуяллуп-нискуалли; пуяллуп-нискуалми; снохомиш,плато | побережье#17,area:1; manual:1; summary-list:2
@@ -57597,7 +57597,7 @@ Mai Huna (Coto),a22b,old,1,1,1,1,Майхуна,западная амазони�
 Mai Huna (Coto),a40,old,1,1,1,1,Майхуна; майхуна#,западная амазония#2,area:1; summary-list:1
 Mai Huna (Coto),a5,old,1,1,1,1,майхуна,западная амазония#2,area:1
 Mai Huna (Coto),b28,old,1,1,1,1,майхуна,западная амазония#2,area:1; summary-list:1
-Mai Huna (Coto),b28e,old,,0,1,1,майхуна,западная амазония#2,area:1; summary-list:1
+Mai Huna (Coto),b28e,old,1,1,1,1,майхуна,западная амазония#2,area:1; summary-list:1
 Mai Huna (Coto),b77,old,1,1,1,1,Майхуна,западная амазония#2,area:1
 Mai Huna (Coto),b7b,old,1,1,1,1,Майхуна,западная амазония#2,area:1
 Mai Huna (Coto),b9,old,1,1,1,1,майхуна,западная амазония#2,area:1; summary-list:1
@@ -58028,7 +58028,7 @@ Makka,m44b,old,1,1,1,1,мака,чако#7,area:1; summary-list:1
 Makka,m62a,old,,0,0,1,мака,чако#7,area:1; summary-list:1
 Makka,m63,old,1,1,1,1,Мака; мака,чако#7,area:1; summary-list:1
 Makka,m8,old,1,1,1,0,,,included-from-m8c:1
-Makka,m81,old,,0,1,1,мака,чако#7,area:1
+Makka,m81,old,1,1,1,1,мака,чако#7,area:1
 Makka,m87,old,1,1,1,1,Мака,чако#7,area:1
 Makka,m89,old,0,1,1,1,мака,чако#7,area:1; summary-list:1
 Makka,m8c,old,1,1,1,1,мака,чако#7,area:1
@@ -58183,7 +58183,7 @@ Malagasy,h24,old,1,1,1,1,мальгаши,восточная африка | су
 Malagasy,h25,old,1,1,1,1,Мальгаши,восточная африка | судан#40,area:1
 Malagasy,h36,old,1,1,1,1,мальгаши,восточная африка | судан#40,area:1; summary-list:1
 Malagasy,h36a,old,1,1,1,1,мальгаши,восточная африка | судан#40,area:1; summary-list:1
-Malagasy,h36g1,old,,0,1,1,Мальгаши,восточная африка | судан#40,area:1; summary-list:1
+Malagasy,h36g1,old,1,1,1,1,Мальгаши,восточная африка | судан#40,area:1; summary-list:1
 Malagasy,h4,old,1,1,1,1,мальгаши,восточная африка | судан#40,area:1; summary-list:1
 Malagasy,h43,old,1,1,1,9,Мальгаши; мальгаши,восточная африка | судан#40,area:9; summary-list:1
 Malagasy,h44,old,1,1,1,0,Мальгаши,восточная африка | судан#40,summary-list:1
@@ -59507,7 +59507,7 @@ Mansi,m74a,old,1,1,1,1,Манси; манси,западная сибирь#1,ar
 Mansi,m74aa,old,1,1,1,1,Манси; манси,западная сибирь#1,area:1; summary-list:1
 Mansi,m74ab,old,1,1,1,1,Манси,западная сибирь#1,area:1; summary-list:1
 Mansi,m74b,old,1,1,1,1,Манси; манси,западная сибирь#1,area:1; summary-list:1
-Mansi,m81,old,,0,1,1,манси,западная сибирь#1,area:1
+Mansi,m81,old,1,1,1,1,манси,западная сибирь#1,area:1
 Mansi,m81e2,old,1,1,1,1,Манси; манси,западная сибирь#1,area:1; summary-list:1
 Mansi,m84,old,1,1,1,2,манси; северные манси,западная сибирь#1,area:2; summary-list:1
 Mansi,m84b,old,1,1,1,1,манси,западная сибирь#1,area:1; summary-list:1
@@ -59610,7 +59610,7 @@ Mansi,n29,old,1,1,1,1,манси,западная сибирь#1,area:1; summary
 "Maori,Moriori",m23,old,1,1,1,1,Маори; маори,микронезия | полинезия#20,area:1; summary-list:1
 "Maori,Moriori",m43,old,1,1,1,1,Маори,микронезия | полинезия#20,area:1
 "Maori,Moriori",m7,old,0,1,1,1,маори,микронезия | полинезия#20,area:1; summary-list:1
-"Maori,Moriori",m81,old,,0,1,1,маори,микронезия | полинезия#20,area:1
+"Maori,Moriori",m81,old,1,1,1,1,маори,микронезия | полинезия#20,area:1
 "Maori,Moriori",m81c,old,1,1,1,1,маори,микронезия | полинезия#20,area:1; summary-list:1
 "Maori,Moriori",m81d,old,1,1,1,1,маори,микронезия | полинезия#20,area:1; summary-list:1
 Mapuche,a3,old,1,1,1,1,Арауканы,южный конус#1,area:1
@@ -60424,7 +60424,7 @@ Marquesas,k8a,old,0,1,1,1,Маркизы,микронезия | полинези
 Marquesas,k9,old,1,1,1,1,Маркизы,микронезия | полинезия#23,area:1; summary-list:1
 Marquesas,l111,old,1,1,1,1,Маркизы,микронезия | полинезия#23,area:1; summary-list:1
 Marquesas,m63,old,1,1,1,1,Маркизы,микронезия | полинезия#23,area:1; summary-list:1
-Marquesas,m81,old,,0,1,1,Маркизы,микронезия | полинезия#23,area:1
+Marquesas,m81,old,1,1,1,1,Маркизы,микронезия | полинезия#23,area:1
 Marquesas,m81c,old,1,1,1,1,Маркизы,микронезия | полинезия#23,area:1; summary-list:1
 Marquesas,m81d,old,1,1,1,1,Маркизы,микронезия | полинезия#23,area:1; summary-list:1
 Marshal Islands,a32,old,1,1,1,0,,,included-from-a32d:1
@@ -60835,7 +60835,7 @@ Mawe,d1b,old,1,1,1,1,Мауэ; мауэ,центральная амазония#
 Mawe,d4a,old,1,1,1,1,Мауэ,центральная амазония#3,area:1
 Mawe,d6b,old,1,1,1,1,Мауэ,центральная амазония#3,area:1
 Mawe,e17,old,1,1,1,1,мауэ,центральная амазония#3,area:1
-Mawe,e18,old,,0,1,1,мауэ,центральная амазония#3,area:1
+Mawe,e18,old,1,1,1,1,мауэ,центральная амазония#3,area:1
 Mawe,e21,old,1,1,1,1,мауэ,центральная амазония#3,area:1
 Mawe,f27,old,1,1,1,1,мауэ,центральная амазония#3,area:1
 Mawe,f30,old,1,1,1,1,мауэ,центральная амазония#3,area:1
@@ -61475,7 +61475,7 @@ Menomini,m66a,old,,0,1,1,меномини,средний запад#2,area:1; su
 Menomini,m75a,old,1,1,1,1,меномини,средний запад#2,area:1; summary-list:1
 Menomini,m79,old,1,1,1,1,меномини,средний запад#2,area:1; summary-list:1
 Menomini,m80,old,1,1,1,1,Меномини; меномини,средний запад#2,area:1; summary-list:1
-Menomini,m81,old,,0,1,1,Меномини,средний запад#2,area:1
+Menomini,m81,old,1,1,1,1,Меномини,средний запад#2,area:1
 Menomini,m82,old,1,1,1,1,Меномини; меномини,средний запад#2,area:1; summary-list:1
 Menomini,m89,old,1,1,1,1,Меномини; меномини,средний запад#2,area:1; summary-list:1
 Menomini,m91a,old,1,1,1,1,Меномини; меномини,средний запад#2,area:1; summary-list:1
@@ -61984,8 +61984,8 @@ Micmac,b87,old,1,1,1,1,микмак,северо-восток#6,area:1; summary-
 Micmac,d4c,old,1,1,1,1,микмак,северо-восток#6,area:1; summary-list:1
 Micmac,d4c1,old,1,1,1,1,микмак,северо-восток#6,area:1; summary-list:1
 Micmac,d4n,old,1,1,1,1,микмак,северо-восток#6,area:1; summary-list:1
-Micmac,e15,old,,0,1,1,Микмак,северо-восток#6,area:1
-Micmac,e15a,old,,0,1,1,Микмак; микмак,северо-восток#6,area:1; summary-list:1
+Micmac,e15,old,1,1,1,1,Микмак,северо-восток#6,area:1
+Micmac,e15a,old,1,1,1,1,Микмак; микмак,северо-восток#6,area:1; summary-list:1
 Micmac,e5aa,old,1,1,1,1,Микмак; микмак,северо-восток#6,area:1; summary-list:1
 Micmac,f34,old,1,1,1,2,микмак,северо-восток#6,area:2; summary-list:1
 Micmac,f34b,old,,0,1,1,микмак,северо-восток#6,area:1; summary-list:1
@@ -63118,7 +63118,7 @@ Mongols (Inner Mongolia),m57d1,old,1,1,1,0,монголы Ордоса,,summary-
 Mongols (Inner Mongolia),m75b1a,old,1,1,1,1,монголы; монголы Ордоса,,source:1; summary-list:1
 Mongols (Inner Mongolia),m77,old,1,1,1,0,монголы Ордоса,,summary-list:1
 Mongols (Inner Mongolia),m78f,old,,0,1,2,монголы; монголы Внутренней Монголии,монголия | южная сибирь#17,summary:2; summary-list:1
-Mongols (Inner Mongolia),m81,old,,0,1,1,монголы,,source:1
+Mongols (Inner Mongolia),m81,old,1,1,1,1,монголы,,source:1
 Mongols (Inner Mongolia),m83c,old,1,1,1,2,Монголы; монголы; монголы Внутренней Монголии,монголия | южная сибирь#17,summary:2; summary-list:1
 Mongols (Inner Mongolia),m91,old,1,1,1,2,монголы; монголы Внутренней Монголии,монголия | южная сибирь#17,summary:2; summary-list:1
 Mongols (Inner Mongolia),m91b,old,1,1,1,2,монголы; монголы Внутренней Монголии,монголия | южная сибирь#17,summary:2; summary-list:1
@@ -63240,7 +63240,7 @@ Mongols (Khalkha),h36a,old,1,1,1,2,монголы; халха-монголы,м�
 Mongols (Khalkha),h36f,old,1,1,1,2,монголы; монголы Ордоса; халха-монголы,монголия | южная сибирь#16,summary:2; summary-list:2
 Mongols (Khalkha),h36ff,old,1,1,1,2,монголы; монголы Ордоса; халха-монголы,монголия | южная сибирь#16,summary:2; summary-list:2
 Mongols (Khalkha),h36g,old,0,1,1,1,Монголы,,source+old-table:1
-Mongols (Khalkha),h36g1,old,,0,1,1,Монголы,,source:1
+Mongols (Khalkha),h36g1,old,0,1,1,1,Монголы,,source:1
 Mongols (Khalkha),h40,old,1,1,1,3,монголы,монголия | южная сибирь#16,area:1; summary:2; summary-list:1
 Mongols (Khalkha),h41,old,1,1,1,3,монголы,монголия | южная сибирь#16,area:1; summary:2; summary-list:1
 Mongols (Khalkha),h42,old,1,1,1,1,монголы,монголия | южная сибирь#16,area:1; summary-list:1
@@ -67611,7 +67611,7 @@ Niue,m187c,old,,0,1,1,Ниуэ,микронезия | полинезия#16,area
 Niue,m29m,old,1,1,1,1,Ниуэ,микронезия | полинезия#16,area:1
 Niue,m5a,old,1,1,1,1,Ниуэ,микронезия | полинезия#16,area:1; summary-list:1
 Niue,m5b,old,,0,1,1,Ниуэ,микронезия | полинезия#16,area:1; summary-list:1
-Niue,m81,old,,0,1,1,Ниуэ,микронезия | полинезия#16,area:1
+Niue,m81,old,1,1,1,1,Ниуэ,микронезия | полинезия#16,area:1
 Niue,m81d,old,1,1,1,1,Ниуэ,микронезия | полинезия#16,area:1; summary-list:1
 Nivakle,a14,old,1,1,1,1,нивакле,чако#3,area:1; summary-list:1
 Nivakle,a15,old,1,1,1,1,Нивакле,чако#3,area:1
@@ -67742,7 +67742,7 @@ Nivakle,m62a,old,,0,0,1,нивакле,чако#3,area:1; summary-list:1
 Nivakle,m75,old,,0,1,1,нивакле,чако#3,area:1; summary-list:1
 Nivakle,m75d,old,1,1,1,1,Нивакле; нивакле,чако#3,area:1; summary-list:1
 Nivakle,m8,old,1,1,1,1,Нивакле,чако#3,area:1
-Nivakle,m81,old,,0,1,1,Нивакле,чако#3,area:1
+Nivakle,m81,old,1,1,1,1,Нивакле,чако#3,area:1
 Nivakle,m8d,old,1,1,1,1,Нивакле,чако#3,area:1
 Nivakle,m9,old,1,1,0,1,Нивакле,чако#3,area:1
 Nivkh,a12,old,1,1,1,1,нивхи,амур | сахалин#6,area:1
@@ -68197,7 +68197,7 @@ Nogai,n40,old,,0,1,1,Ногайцы,кавказ | передняя азия#6,a
 "Nootka,Makah",b28,old,1,1,1,2,маках; нутка,сз побережье#8,area:2; summary-list:2
 "Nootka,Makah",b28d,old,1,1,1,2,маках; нутка,сз побережье#8,area:2; summary-list:2
 "Nootka,Makah",b28d1,old,1,1,1,2,маках; нутка,сз побережье#8,area:2; summary-list:2
-"Nootka,Makah",b28e,old,,0,1,1,Маках,сз побережье#8,area:1; summary-list:1
+"Nootka,Makah",b28e,old,1,1,1,1,Маках,сз побережье#8,area:1; summary-list:1
 "Nootka,Makah",b72,old,1,1,1,2,Нутка; нутка,сз побережье#8,area:1; global:1; summary-list:1
 "Nootka,Makah",b77,old,1,1,1,1,Нутка,сз побережье#8,area:1
 "Nootka,Makah",b7a,old,1,1,1,1,нутка,сз побережье#8,area:1; summary-list:1
@@ -68311,7 +68311,7 @@ Nogai,n40,old,,0,1,1,Ногайцы,кавказ | передняя азия#6,a
 "Nootka,Makah",m60a,old,1,1,1,1,нутка,сз побережье#8,area:1; summary-list:1
 "Nootka,Makah",m62a,old,,0,0,1,нутка,сз побережье#8,area:1; summary-list:1
 "Nootka,Makah",m77,old,0,1,1,0,нутка,сз побережье#8,summary-list:1
-"Nootka,Makah",m81,old,,0,1,3,маках; нутка,сз побережье#8,area:3
+"Nootka,Makah",m81,old,1,1,1,3,маках; нутка,сз побережье#8,area:3
 "Nootka,Makah",m81a,old,1,1,1,1,нутка,сз побережье#8,area:1; summary-list:1
 "Nootka,Makah",m81c,old,1,1,1,3,маках; нутка,сз побережье#8,area:3; summary-list:1
 "Nootka,Makah",m81d,old,1,1,1,2,нутка,сз побережье#8,area:2; summary-list:1
@@ -68368,7 +68368,7 @@ North Alaskan Inupiat,c19,old,1,1,1,3,инупиат,,old-table:1; source+old-ta
 North Alaskan Inupiat,c25,old,,0,0,1,Инупиат,,source:1
 North Alaskan Inupiat,d4a,old,1,1,1,1,инупиат,,source:1
 North Alaskan Inupiat,d9,old,1,1,1,1,инупиат; инупиат северной Аляски,эскоалеуты#8,summary:1; summary-list:1
-North Alaskan Inupiat,e15b,old,,0,1,1,Инупиат северной Аляски,эскоалеуты#8,area:1
+North Alaskan Inupiat,e15b,old,1,1,1,1,Инупиат северной Аляски,эскоалеуты#8,area:1
 North Alaskan Inupiat,e5a,old,1,1,1,1,Инупиат; инупиат Северной Аляски,эскоалеуты#8,summary:1; summary-list:1
 North Alaskan Inupiat,e9a,old,1,1,1,1,инупиат; инупиат северной Аляски,эскоалеуты#8,summary:1; summary-list:1
 North Alaskan Inupiat,e9i3,old,,0,1,1,инупиат; инупиат Северной Аляски,эскоалеуты#8,summary:1; summary-list:1
@@ -69246,7 +69246,7 @@ Northern Ojibwa,m60a,old,1,1,1,3,оджибва; северные оджибва
 Northern Ojibwa,m62b,old,1,1,1,2,оджибва; северные оджибва,средний запад#8,area:1; summary:1; summary-list:1
 Northern Ojibwa,m66,old,0,1,1,1,оджибва,средний запад#8,area:1
 Northern Ojibwa,m68,old,1,1,1,1,оджибва,средний запад#8,area:1
-Northern Ojibwa,m81,old,,0,1,1,оджибва,средний запад#8,area:1
+Northern Ojibwa,m81,old,1,1,1,1,оджибва,средний запад#8,area:1
 Northern Ojibwa,m89,old,1,1,1,2,оджибва; северные оджибва,средний запад#8,area:1; summary:1; summary-list:1
 Northern Ojibwa,m93,old,1,1,1,4,западные и восточные оджибва; оджибва; северные оджибва,средний запад#8,area:1; summary:3; summary-list:2
 Northern Ojibwa,m93a,old,1,1,1,2,оджибва,средний запад#8,area:1; default+old-table:1
@@ -69413,7 +69413,7 @@ Northern Paiute,m49,old,1,1,1,2,Северные пайют; пайют; сев�
 Northern Paiute,m51,old,1,1,1,2,Северные пайют; пайют; северные пайют,большой бассейн#1,area:1; summary:1; summary-list:1
 Northern Paiute,m52,old,1,1,1,3,Северные пайют; пайют; северные пайют,большой бассейн#1,area:1; summary:2; summary-list:1
 Northern Paiute,m58,old,1,1,1,2,Северные пайют; пайют; северные пайют,большой бассейн#1,area:1; summary:1; summary-list:1
-Northern Paiute,m81,old,,0,1,1,Северные пайют,большой бассейн#1,area:1
+Northern Paiute,m81,old,1,1,1,1,Северные пайют,большой бассейн#1,area:1
 Northern Paiute,m81d,old,1,1,1,1,Северные пайют; северные пайют,большой бассейн#1,area:1; summary-list:1
 Northern Peru: Costa,a14,old,1,1,1,1,Пакасмайо,центральные анды#1,manual:1; summary-list:1
 Northern Peru: Costa,a14a,old,,0,1,1,Пакасмайо; культура мочика,центральные анды#1,manual:1; summary-list:2
@@ -71244,7 +71244,7 @@ Ojibwa (Eastern),m62b,old,1,1,1,1,восточные оджибва; оджиб�
 Ojibwa (Eastern),m65,old,1,1,1,0,западные и восточные оджибва,,summary-list:1
 Ojibwa (Eastern),m65b,old,1,1,1,2,оджибва,,default+old-table:2
 Ojibwa (Eastern),m80,old,1,1,1,1,западные и восточные оджибва; оджибва,средний запад#7,area:1; summary-list:1
-Ojibwa (Eastern),m81,old,,0,1,2,оджибва,средний запад#7,area:2
+Ojibwa (Eastern),m81,old,0,1,1,2,оджибва,средний запад#7,area:2
 Ojibwa (Eastern),m84,old,1,1,1,2,оджибва; тимагами оджибва,средний запад#7,area:1; summary:1; summary-list:1
 Ojibwa (Eastern),m84b,old,1,1,1,2,восточные оджибва; оджибва,средний запад#7,area:1; source:1; summary-list:1
 Ojibwa (Eastern),m89,old,1,1,1,1,оджибва; тимагами оджибва,средний запад#7,summary:1; summary-list:1
@@ -71505,7 +71505,7 @@ Ojibwa (Western),m75a,old,1,1,1,0,западные и восточные одж�
 Ojibwa (Western),m79,old,1,1,1,0,Западные оджибва,,summary-list:1
 Ojibwa (Western),m8,old,1,1,1,0,,,included-from-m8a:1
 Ojibwa (Western),m80,old,1,1,1,0,западные и восточные оджибва,,summary-list:1
-Ojibwa (Western),m81,old,,0,1,1,оджибва,,source:1
+Ojibwa (Western),m81,old,1,1,1,1,оджибва,,source:1
 Ojibwa (Western),m82,old,1,1,1,1,западные оджибва; оджибва,средний запад#6,area:1; summary-list:1
 Ojibwa (Western),m8a,old,1,1,1,1,Оджибва; оджибва,,source:1; summary-list:1
 Ojibwa (Western),m91a,old,1,1,1,1,западные и восточные оджибва; оджибва,,source+old-table:1; summary-list:1
@@ -71971,7 +71971,7 @@ Omotic,m157a4,old,1,1,1,1,Ари,восточная африка | судан#36
 "Ontong Java,Takuu,Nukumanu,Nukuria",m5a,old,0,1,1,1,Нукурия,микронезия | полинезия#12,area:1; summary-list:1
 "Ontong Java,Takuu,Nukumanu,Nukuria",m5b,old,,0,1,1,Нукурия,микронезия | полинезия#12,area:1; summary-list:1
 "Ontong Java,Takuu,Nukumanu,Nukuria",m5c,old,,0,1,1,Нукурия,микронезия | полинезия#12,area:1; summary-list:1
-"Ontong Java,Takuu,Nukumanu,Nukuria",m81,old,,0,1,1,Нукуману,микронезия | полинезия#12,area:1
+"Ontong Java,Takuu,Nukumanu,Nukuria",m81,old,1,1,1,1,Нукуману,микронезия | полинезия#12,area:1
 "Ontong Java,Takuu,Nukumanu,Nukuria",m81c,old,1,1,1,1,Нукуману,микронезия | полинезия#12,area:1; summary-list:1
 "Ontong Java,Takuu,Nukumanu,Nukuria",m81d,old,1,1,1,1,Нукуману,микронезия | полинезия#12,area:1; summary-list:1
 Opata,a12,old,1,1,1,1,опата,сз мексика#2,area:1
@@ -73376,7 +73376,7 @@ Palau,b9,old,1,1,1,1,Палау,микронезия | полинезия#3,area
 Palau,c34,old,,0,1,1,Палау,микронезия | полинезия#3,area:1; summary-list:1
 Palau,c9,old,,0,1,1,Палау,микронезия | полинезия#3,area:1; summary-list:1
 Palau,d5,old,1,1,1,1,Палау,микронезия | полинезия#3,area:1; summary-list:1
-Palau,e18,old,,0,1,1,Палау,микронезия | полинезия#3,area:1
+Palau,e18,old,0,1,1,1,Палау,микронезия | полинезия#3,area:1
 Palau,e9,old,1,1,1,1,Палау,микронезия | полинезия#3,area:1; summary-list:1
 Palau,e9n,old,,0,1,1,Палау,микронезия | полинезия#3,area:1
 Palau,f18a,old,0,1,1,1,Палау,микронезия | полинезия#3,area:1; summary-list:1
@@ -73431,7 +73431,7 @@ Palaung,b116c,old,,0,1,1,палаунг,бирма | индокитай#14,area:
 Palaung,b6,old,1,1,1,1,палаун; палаунг,бирма | индокитай#14,area:1; summary-list:1
 Palaung,b82,old,0,1,1,2,палаунг,бирма | индокитай#14,area:2
 Palaung,e17,old,1,1,1,1,Палаунг; палаунг,бирма | индокитай#14,area:1; summary-list:1
-Palaung,e18,old,,0,1,1,Палаунг,бирма | индокитай#14,area:1
+Palaung,e18,old,1,1,1,1,Палаунг,бирма | индокитай#14,area:1
 Palaung,e38b,old,1,1,1,1,палаунг,бирма | индокитай#14,area:1; summary-list:1
 Palaung,e5c,old,1,1,1,1,палаунг,бирма | индокитай#14,area:1; summary-list:1
 Palaung,e9,old,1,1,1,1,палаунг,бирма | индокитай#14,area:1; summary-list:1
@@ -73816,7 +73816,7 @@ Paresi,m73,old,1,1,1,1,пареси,южная амазония#10,area:1; summa
 Paresi,m73a,old,,0,1,1,пареси,южная амазония#10,area:1; summary-list:1
 Paresi,m75,old,,0,1,1,пареси,южная амазония#10,area:1; summary-list:1
 Paresi,m8,old,1,1,1,0,,,included-from-m8a:1
-Paresi,m81,old,,0,1,1,Пареси,южная амазония#10,area:1
+Paresi,m81,old,1,1,1,1,Пареси,южная амазония#10,area:1
 Paresi,m8a,old,1,1,1,1,пареси,южная амазония#10,area:1; summary-list:1
 Parintintin,a3,old,1,1,1,1,паринтинтин,центральная амазония#4,area:1
 Parintintin,b17,old,1,1,1,1,паринтинтин,центральная амазония#4,area:1; summary-list:1
@@ -74205,7 +74205,7 @@ Pawnee,m66,old,1,1,1,1,пауни,великие равнины#19,area:1
 Pawnee,m66a,old,,0,1,1,пауни,великие равнины#19,area:1; summary-list:1
 Pawnee,m67,old,1,1,1,1,пауни,великие равнины#19,area:1; summary-list:1
 Pawnee,m75,old,,0,1,1,пауни,великие равнины#19,area:1
-Pawnee,m81,old,,0,1,1,пауни,великие равнины#19,area:1
+Pawnee,m81,old,1,1,1,1,пауни,великие равнины#19,area:1
 Pawnee,m86,old,1,1,1,1,пауни,великие равнины#19,area:1
 Pawnee,m96,old,1,1,1,1,пауни,великие равнины#19,area:1
 "Paya,Sumu,Misquito",a12,old,1,1,1,1,суму,гондурас | панама#3,area:1
@@ -74214,7 +74214,7 @@ Pawnee,m96,old,1,1,1,1,пауни,великие равнины#19,area:1
 "Paya,Sumu,Misquito",a22,old,1,1,1,1,Суму; суму,гондурас | панама#3,area:1; summary-list:1
 "Paya,Sumu,Misquito",a22a,old,1,1,1,1,Суму,гондурас | панама#3,area:1
 "Paya,Sumu,Misquito",a5,old,1,1,1,1,Суму,гондурас | панама#3,area:1
-"Paya,Sumu,Misquito",b28e,old,,0,1,1,Суму; суму,гондурас | панама#3,area:1; summary-list:1
+"Paya,Sumu,Misquito",b28e,old,1,1,1,1,Суму; суму,гондурас | панама#3,area:1; summary-list:1
 "Paya,Sumu,Misquito",c20,old,,0,0,1,Суму,гондурас | панама#3,area:1
 "Paya,Sumu,Misquito",c4a,old,,0,1,1,Мискито; мискито,гондурас | панама#3,area:1; summary-list:1
 "Paya,Sumu,Misquito",c8,old,1,1,1,1,Мискито; мискито,гондурас | панама#3,area:1; summary-list:1
@@ -74304,7 +74304,7 @@ Pemon,d5a,old,1,1,1,1,Таулипан; таулипан,гвиана#2,area:1; 
 Pemon,d7,old,1,1,1,2,пемон; таулипан,гвиана#2,area:2
 Pemon,e1,old,,0,0,1,таулипан,гвиана#2,area:1; summary-list:1
 Pemon,e13a,old,0,1,1,1,Таулипан; таулипан,гвиана#2,area:1; summary-list:1
-Pemon,e15,old,,0,1,1,арекуна,гвиана#2,area:1
+Pemon,e15,old,1,1,1,1,арекуна,гвиана#2,area:1
 Pemon,e1a,old,1,1,1,1,Таулипан; таулипан,гвиана#2,area:1; summary-list:1
 Pemon,e1b,old,1,1,1,2,Пемон; таулипан,гвиана#2,area:2; summary-list:1
 Pemon,e2,old,1,1,1,1,Таулипан; таулипан,гвиана#2,area:1; summary-list:1
@@ -76074,7 +76074,7 @@ Poles,m75b1,old,1,1,1,1,поляки,средняя европа#12,area:1; summ
 Poles,m75b1a,old,1,1,1,1,поляки,средняя европа#12,area:1; summary-list:1
 Poles,m75b4,old,,0,1,1,поляки,средняя европа#12,area:1; summary-list:1
 Poles,m78,old,1,1,1,1,поляки,средняя европа#12,area:1; summary-list:1
-Poles,m81,old,,0,1,1,Поляки,средняя европа#12,area:1
+Poles,m81,old,1,1,1,1,Поляки,средняя европа#12,area:1
 Poles,m81e,old,1,1,1,1,поляки,средняя европа#12,area:1; summary-list:1
 Poles,m81e1,old,0,1,1,1,поляки,средняя европа#12,area:1; summary-list:1
 Poles,m81f,old,1,1,1,1,Поляки; поляки,средняя европа#12,area:1; summary-list:1
@@ -76994,7 +76994,7 @@ Potawatomi,m53c,old,1,1,1,1,потауатоми,средний запад#17,ar
 Potawatomi,m65,old,1,1,1,1,потауатоми,средний запад#17,area:1; summary-list:1
 Potawatomi,m65b,old,1,1,1,1,потауатоми,средний запад#17,area:1
 Potawatomi,m75a,old,1,1,1,1,потауатоми,средний запад#17,area:1; summary-list:1
-Potawatomi,m81,old,,0,1,1,потауатоми,средний запад#17,area:1
+Potawatomi,m81,old,1,1,1,1,потауатоми,средний запад#17,area:1
 Potawatomi,m91a,old,1,1,1,1,потауатоми,средний запад#17,area:1; summary-list:1
 Potawatomi,m93,old,1,1,1,1,потауатоми,средний запад#17,area:1; summary-list:1
 Potawatomi,m93a,old,1,1,1,1,потауатоми,средний запад#17,area:1
@@ -77316,7 +77316,7 @@ Punjabi,m57a3,old,,0,1,1,панджабцы,южная азия#10,area:1; summa
 Punjabi,m57c,old,1,1,1,1,Панджабцы; панджабцы,южная азия#10,area:1; summary-list:1
 Punjabi,m62a,old,,0,0,1,Панджабцы; панджабцы,южная азия#10,area:1; summary-list:1
 Punjabi,m78,old,0,1,1,1,панджабцы,южная азия#10,area:1; summary-list:1
-Punjabi,m81,old,,0,1,1,Панджабцы,южная азия#10,area:1
+Punjabi,m81,old,1,1,1,1,Панджабцы,южная азия#10,area:1
 Punjabi,m81f,old,1,1,1,1,Панджабцы; панджабцы,южная азия#10,area:1; summary-list:1
 Punjabi,m85,old,1,1,1,1,панджабцы,южная азия#10,area:1; summary-list:1
 Punjabi,m90a5,old,,0,1,1,Панджабцы; панджабцы,южная азия#10,area:1; summary-list:1
@@ -78797,7 +78797,7 @@ Romanians,m75b4,old,,0,1,1,румыны,балканы#9,area:1; summary-list:1
 Romanians,m75c,old,1,1,1,1,румыны,балканы#9,area:1; summary-list:1
 Romanians,m78,old,1,1,1,1,румыны,балканы#9,area:1; summary-list:1
 Romanians,m78b,old,,0,1,1,румыны,балканы#9,area:1; summary-list:1
-Romanians,m81,old,,0,1,1,Молдаване,балканы#9,area:1
+Romanians,m81,old,1,1,1,1,Молдаване,балканы#9,area:1
 Romanians,m81e,old,1,1,1,1,румыны,балканы#9,area:1; summary-list:1
 Romanians,m81e1,old,1,1,1,1,румыны,балканы#9,area:1; summary-list:1
 Romanians,m83b,old,1,1,1,2,молдаване; румыны,балканы#9,area:2; summary-list:2
@@ -79161,7 +79161,7 @@ Rotuma,l19a,old,,0,1,2,Ротума,микронезия | полинезия#17
 Rotuma,m183,old,0,1,1,1,Ротума,микронезия | полинезия#17,area:1; summary-list:1
 Rotuma,m187c,old,,0,1,1,Ротума,микронезия | полинезия#17,area:1; summary-list:1
 Rotuma,m44c,old,1,1,1,1,Ротума,микронезия | полинезия#17,area:1; summary-list:1
-Rotuma,m81,old,,0,1,1,Ротума,микронезия | полинезия#17,area:1
+Rotuma,m81,old,0,1,1,1,Ротума,микронезия | полинезия#17,area:1
 Rotuma,m81c,old,1,1,1,1,Ротума,микронезия | полинезия#17,area:1; summary-list:1
 Rotuma,m81d,old,1,1,1,1,Ротума,микронезия | полинезия#17,area:1; summary-list:1
 Russians,a12,old,1,1,1,3,Русские; русские,средняя европа#2,area:1; group:2
@@ -80164,7 +80164,7 @@ Russians,m75c,old,1,1,1,4,русские,средняя европа#1; сред
 Russians,m77,old,1,1,1,2,русская письменная традиция; русские,средняя европа#11; средняя европа#3,area:2; summary-list:2
 Russians,m78,old,1,1,1,8,русские,средняя европа#2; средняя европа#3; средняя европа#5; средняя европа#6,area:5; group:3; summary-list:1
 Russians,m78c,old,,0,1,2,Русские; русские,средняя европа#3; средняя европа#5,area:2; summary-list:1
-Russians,m81,old,,0,1,1,русские,,group:1
+Russians,m81,old,1,1,1,1,русские,,group:1
 Russians,m81e,old,1,1,1,7,Русские; русские,средняя европа#1; средняя европа#2,area:5; group:2; summary-list:1
 Russians,m81e1,old,1,1,1,6,русские,средняя европа#1; средняя европа#2,area:4; group:2; summary-list:1
 Russians,m83,old,0,1,1,1,Русские; русские,средняя европа#5,area:1; summary-list:1
@@ -80707,7 +80707,7 @@ Samoa,l40,old,1,1,1,1,Самоа,микронезия | полинезия#15,ar
 Samoa,l65,old,1,1,1,1,Самоа,микронезия | полинезия#15,area:1
 Samoa,m5a,old,1,1,1,1,Самоа,микронезия | полинезия#15,area:1; summary-list:1
 Samoa,m5b,old,,0,1,1,Самоа,микронезия | полинезия#15,area:1; summary-list:1
-Samoa,m81,old,,0,1,1,Самоа,микронезия | полинезия#15,area:1
+Samoa,m81,old,1,1,1,1,Самоа,микронезия | полинезия#15,area:1
 Samoa,m81d,old,1,1,1,1,Самоа,микронезия | полинезия#15,area:1; summary-list:1
 Sandawe,a3,old,1,1,1,1,сандаве,восточная африка | судан#30,area:1
 Sandawe,c20,old,,0,0,1,Cандаве,восточная африка | судан#30,area:1
@@ -81241,7 +81241,7 @@ Santee,m62b,old,1,1,1,1,санти,великие равнины#10,area:1; summ
 Santee,m66,old,1,1,1,1,санти,великие равнины#10,area:1
 Santee,m67,old,1,1,1,1,санти,великие равнины#10,area:1; summary-list:1
 Santee,m75,old,,0,1,1,санти,великие равнины#10,area:1; summary-list:1
-Santee,m81,old,,0,1,1,санти,великие равнины#10,area:1
+Santee,m81,old,1,1,1,1,санти,великие равнины#10,area:1
 Santee,m83,old,1,1,1,1,санти,великие равнины#10,area:1; summary-list:1
 Santee,m86,old,1,1,1,1,санти,великие равнины#10,area:1
 Santee,m93,old,1,1,1,1,санти,великие равнины#10,area:1; summary-list:1
@@ -84132,7 +84132,7 @@ Sherente,c9,old,,0,1,1,Шеренте; шеренте,восточная бра�
 Sherente,d12,old,1,1,1,1,шеренте,восточная бразилия#10,area:1; summary-list:1
 Sherente,d4a,old,1,1,1,1,шеренте,восточная бразилия#10,area:1
 Sherente,d8,old,1,1,1,1,шеренте,восточная бразилия#10,area:1
-Sherente,e15,old,,0,1,1,Шеренте,восточная бразилия#10,area:1
+Sherente,e15,old,1,1,1,1,Шеренте,восточная бразилия#10,area:1
 Sherente,f3a,old,,0,1,1,Шеренте; шеренте,восточная бразилия#10,area:1; summary-list:1
 Sherente,f46,old,1,1,1,1,шеренте,восточная бразилия#10,area:1; summary-list:1
 Sherente,f46a,old,1,1,1,1,шеренте,восточная бразилия#10,area:1; summary-list:1
@@ -84195,7 +84195,7 @@ Shipaya,d3,old,,0,0,1,Шипая,восточная амазония#1,area:1
 Shipaya,d4a,old,1,1,1,1,Шипая,восточная амазония#1,area:1
 Shipaya,d9,old,1,1,1,1,Шипая; шипая,восточная амазония#1,area:1; summary-list:1
 Shipaya,e17,old,1,1,1,1,Шипая; шипая,восточная амазония#1,area:1; summary-list:1
-Shipaya,e18,old,,0,1,1,Шипая,восточная амазония#1,area:1
+Shipaya,e18,old,1,1,1,1,Шипая,восточная амазония#1,area:1
 Shipaya,e28,old,1,1,1,1,шипая,восточная амазония#1,area:1; summary-list:1
 Shipaya,e5a,old,1,1,1,1,Шипая; шипая,восточная амазония#1,area:1; summary-list:1
 Shipaya,f20,old,1,1,1,1,Шипая,восточная амазония#1,area:1
@@ -84315,10 +84315,10 @@ Shipibo-Conibo,c7,old,1,1,1,1,Шипибо,журуа | монтанья#9,area:
 Shipibo-Conibo,d12,old,1,1,1,1,Шипибо; шипибо,журуа | монтанья#9,area:1; summary-list:1
 Shipibo-Conibo,d4a,old,1,1,1,3,конибо; сетебо; шипибо,журуа | монтанья#9,area:3
 Shipibo-Conibo,d4p,old,1,1,1,2,сетебо; шипибо,журуа | монтанья#9,area:2
-Shipibo-Conibo,e15,old,,0,1,1,Шипибо,журуа | монтанья#9,area:1
+Shipibo-Conibo,e15,old,1,1,1,1,Шипибо,журуа | монтанья#9,area:1
 Shipibo-Conibo,e16,old,1,1,1,1,Шипибо; шипибо,журуа | монтанья#9,area:1; summary-list:1
 Shipibo-Conibo,e17,old,1,1,1,1,Шипибо; шипибо,журуа | монтанья#9,area:1; summary-list:1
-Shipibo-Conibo,e18,old,,0,1,1,Шипибо,журуа | монтанья#9,area:1
+Shipibo-Conibo,e18,old,1,1,1,1,Шипибо,журуа | монтанья#9,area:1
 Shipibo-Conibo,e1b,old,1,1,1,1,Шипибо; шипибо,журуа | монтанья#9,area:1; summary-list:1
 Shipibo-Conibo,e5a,old,1,1,1,2,Конибо; конибо; сетебо,журуа | монтанья#9,area:2; summary-list:2
 Shipibo-Conibo,e6,old,1,1,1,1,Шипибо; шипибо,журуа | монтанья#9,area:1; summary-list:1
@@ -85258,7 +85258,7 @@ Shuswap,m73,old,1,1,1,1,Шусвап; шусвап,плато | побережь
 Shuswap,m74,old,1,1,1,1,шусвап,плато | побережье#3,area:1; summary-list:1
 Shuswap,m8,old,1,1,1,0,,,included-from-m8a:1
 Shuswap,m80,old,1,1,1,1,Шусвап,плато | побережье#3,area:1; summary-list:1
-Shuswap,m81,old,,0,1,1,шусвап,плато | побережье#3,area:1
+Shuswap,m81,old,0,1,1,1,шусвап,плато | побережье#3,area:1
 Shuswap,m81b,old,1,1,1,1,шусвап,плато | побережье#3,area:1; summary-list:1
 Shuswap,m81d,old,1,1,1,1,шусвап,плато | побережье#3,area:1; summary-list:1
 Shuswap,m82,old,1,1,1,1,Шусвап; шусвап,плато | побережье#3,area:1; summary-list:1
@@ -85779,7 +85779,7 @@ Sicuani,d4a1,old,,0,1,1,Сикуани,льяносы#2,area:1
 Sicuani,d4p,old,1,1,1,1,Сикуани,льяносы#2,area:1
 Sicuani,d6a,old,1,1,1,1,Сикуани,льяносы#2,area:1
 Sicuani,d7,old,1,1,1,1,сикуани,льяносы#2,area:1
-Sicuani,e15,old,,0,1,1,Сикуани,льяносы#2,area:1
+Sicuani,e15,old,1,1,1,1,Сикуани,льяносы#2,area:1
 Sicuani,e1b,old,1,1,1,2,гуахибо; сикуани,льяносы#2,area:1; manual:1; summary-list:1
 Sicuani,e2,old,1,1,1,2,гуахибо; сикуани,льяносы#2,area:1; manual:1; summary-list:1
 Sicuani,e26,old,1,1,1,1,Гуахибо; гуахибо,льяносы#2,manual:1; summary-list:1
@@ -86410,7 +86410,7 @@ Sinhalese,m99,old,1,1,1,1,сингалы,южная азия#20,area:1; summary-
 "Siona,Coreguaje",b24,old,1,1,1,1,Секоя,западная амазония#1,area:1; summary-list:1
 "Siona,Coreguaje",b26,old,1,1,1,1,Секоя; секоя,западная амазония#1,area:1; summary-list:1
 "Siona,Coreguaje",b28,old,1,1,1,3,Сиона; корегуахе; секоя; сиона,западная амазония#1,area:3; summary-list:3
-"Siona,Coreguaje",b28e,old,,0,1,3,Сиона; корегуахе; секоя; сиона,западная амазония#1,area:3; summary-list:3
+"Siona,Coreguaje",b28e,old,1,1,1,3,Сиона; корегуахе; секоя; сиона,западная амазония#1,area:3; summary-list:3
 "Siona,Coreguaje",b29,old,1,1,1,1,секоя,западная амазония#1,area:1; summary-list:1
 "Siona,Coreguaje",b3a,old,1,1,1,2,Сиона; секоя; сиона и секоя,западная амазония#1,area:2; summary-list:1
 "Siona,Coreguaje",b3b,old,1,1,1,2,Сиона; секоя; сиона,западная амазония#1,area:2; summary-list:2
@@ -86556,7 +86556,7 @@ Siriono,a35,old,0,1,1,1,сирионо,боливия | гуапоре#7,area:1;
 Siriono,a5,old,1,1,1,1,сирионо,боливия | гуапоре#7,area:1
 Siriono,b14a,old,,0,0,1,сирионо,боливия | гуапоре#7,area:1; summary-list:1
 Siriono,b28,old,1,1,1,1,сирионо,боливия | гуапоре#7,area:1; summary-list:1
-Siriono,b28e,old,,0,1,1,Сирионо; сирионо,боливия | гуапоре#7,area:1; summary-list:1
+Siriono,b28e,old,1,1,1,1,Сирионо; сирионо,боливия | гуапоре#7,area:1; summary-list:1
 Siriono,b29,old,1,1,1,1,Сирионо; сирионо,боливия | гуапоре#7,area:1; summary-list:1
 Siriono,c19,old,1,1,1,1,сирионо,боливия | гуапоре#7,area:1
 Siriono,i2,old,1,1,1,1,Сирионо; сирионо,боливия | гуапоре#7,area:1; summary-list:1
@@ -86647,7 +86647,7 @@ Siriono,l16b,old,,0,0,1,Сирионо,боливия | гуапоре#7,area:1
 "Slavey, Dogrib",m29f,old,1,1,1,1,слеви,субарктика#19,area:1
 "Slavey, Dogrib",m62a,old,,0,0,1,Слеви; слеви,субарктика#19,area:1; summary-list:1
 "Slavey, Dogrib",m62b,old,1,1,1,1,Догриб; догриб,субарктика#19,area:1; summary-list:1
-"Slavey, Dogrib",m81,old,,0,1,1,догриб,субарктика#19,area:1
+"Slavey, Dogrib",m81,old,1,1,1,1,догриб,субарктика#19,area:1
 "Slavey, Dogrib",m81b,old,1,1,1,1,догриб,субарктика#19,area:1; summary-list:1
 "Slavey, Dogrib",m81c,old,1,1,1,1,Догриб; догриб,субарктика#19,area:1; summary-list:1
 "Slavey, Dogrib",m94,old,1,1,1,1,слеви,субарктика#19,area:1
@@ -87916,7 +87916,7 @@ Sora,h35,old,1,1,1,2,паренга; сора,южная азия#28,area:2
 Sora,h36,old,1,1,1,3,паренга; сора,южная азия#28,area:3; summary-list:2
 Sora,h36a,old,1,1,1,1,Сора; сора,южная азия#28,area:1; summary-list:1
 Sora,h36g,old,1,1,1,2,паренга; сора,южная азия#28,area:2; summary-list:2
-Sora,h36g1,old,,0,1,2,паренга; сора,южная азия#28,area:2; summary-list:2
+Sora,h36g1,old,1,1,1,2,паренга; сора,южная азия#28,area:2; summary-list:2
 Sora,h5,old,1,1,1,1,сора,южная азия#28,area:1; summary-list:1
 Sora,h6bb,old,1,1,1,1,Сора; сора,южная азия#28,area:1; summary-list:1
 Sora,i110,old,,0,1,1,сора,южная азия#28,area:1; summary-list:1
@@ -88630,7 +88630,7 @@ Southern Sel'kup,m38a,old,1,1,1,1,селькупы; южные селькупы,
 Southern Sel'kup,m38d,old,0,1,1,1,селькупы; южные селькупы,западная сибирь#8,summary:1; summary-list:1
 Southern Sel'kup,m38d2,old,1,1,1,1,селькупы; южные селькупы,западная сибирь#8,summary:1; summary-list:1
 Southern Sel'kup,m38d6,old,1,1,1,1,селькупы; южные селькупы,западная сибирь#8,summary:1; summary-list:1
-Southern Sel'kup,m81,old,,0,1,1,селькупы,,source:1
+Southern Sel'kup,m81,old,1,1,1,1,селькупы,,source:1
 Southern Sel'kup,m81e2,old,0,1,1,1,селькупы; южные селькупы,западная сибирь#8,summary:1; summary-list:1
 Southern Sel'kup,m91c1,old,1,1,1,2,селькупы; южные и северные селькупы,,source+old-table:2; summary-list:1
 Southern Sel'kup,m98,old,1,1,1,1,селькупы; южные селькупы,западная сибирь#8,summary:1; summary-list:1
@@ -88736,7 +88736,7 @@ Southern Vanuatu,k25e,old,,0,1,1,Танна,меланезия#17,area:1
 Southern Vanuatu,k26,old,1,1,1,1,Танна,меланезия#17,area:1; summary-list:1
 Southern Vanuatu,l110,old,1,1,1,1,Танна,меланезия#17,area:1; summary-list:1
 Southern Vanuatu,l40,old,1,1,1,1,Танна,меланезия#17,area:1; summary-list:1
-Southern Vanuatu,m81,old,,0,1,1,Танна,меланезия#17,area:1
+Southern Vanuatu,m81,old,1,1,1,1,Танна,меланезия#17,area:1
 Southern Vanuatu,m81c,old,1,1,1,1,Танна,меланезия#17,area:1; summary-list:1
 Southern Vanuatu,m81d,old,1,1,1,1,Танна,меланезия#17,area:1; summary-list:1
 Spanish,a23a,old,1,1,1,2,испанцы,южная европа#1,area:2; summary-list:1
@@ -89281,7 +89281,7 @@ Spanish,m75b4,old,,0,1,1,испанцы,южная европа#1,area:1; summar
 Spanish,m75c,old,1,1,1,1,Испанцы; испанцы,южная европа#1,area:1; summary-list:1
 Spanish,m78,old,1,1,1,1,Испанцы; испанцы,южная европа#1,area:1; summary-list:1
 Spanish,m78d,old,,0,1,1,Испанцы; испанцы,южная европа#1,area:1; summary-list:1
-Spanish,m81,old,,0,1,1,Испанцы,южная европа#1,area:1
+Spanish,m81,old,1,1,1,1,Испанцы,южная европа#1,area:1
 Spanish,m83b,old,1,1,1,1,испанцы,южная европа#1,area:1; summary-list:1
 Spanish,m85,old,1,1,1,2,испанцы,южная европа#1,area:2; summary-list:1
 Spanish,m90,old,1,1,1,1,испанцы,южная европа#1,area:1; summary-list:1
@@ -90262,7 +90262,7 @@ Swampy Cree (Western),m68,old,1,1,1,2,болотные; кри,,old-table:1; sou
 Swampy Cree (Western),m69,old,1,1,1,1,западные болотные кри; кри,средний запад#10,summary:1; summary-list:1
 Swampy Cree (Western),m75a,old,1,1,1,1,западные болотные кри; кри,средний запад#10,area:1; summary-list:1
 Swampy Cree (Western),m80,old,1,1,1,2,западные болотные кри; кри,средний запад#10,summary:2; summary-list:1
-Swampy Cree (Western),m81,old,,0,1,1,кри,,source:1
+Swampy Cree (Western),m81,old,1,1,1,1,кри,,source:1
 Swampy Cree (Western),m90,old,1,1,1,1,западные болотные кри; кри,средний запад#10,area:1; summary-list:1
 Swampy Cree (Western),m90a,old,1,1,1,1,западные болотные кри; кри,средний запад#10,area:1; summary-list:1
 Swampy Cree (Western),m93,old,1,1,1,3,болотные; западные болотные кри; кри,средний запад#10,area:1; summary:2; summary-list:1
@@ -91312,7 +91312,7 @@ Tagish,m94a1,old,,0,1,1,тагиш,субарктика#11,area:1
 "Tahiti, Society islands",k19,old,,0,0,0,Таити,микронезия | полинезия#24,summary-list:1
 "Tahiti, Society islands",k19a,old,1,1,1,1,Таити,микронезия | полинезия#24,area:1; summary-list:1
 "Tahiti, Society islands",k25,old,1,1,1,1,Таити,микронезия | полинезия#24,area:1; summary-list:1
-"Tahiti, Society islands",m81,old,,0,1,1,Таити,микронезия | полинезия#24,area:1
+"Tahiti, Society islands",m81,old,1,1,1,1,Таити,микронезия | полинезия#24,area:1
 Tahltan,a13a1,old,1,1,1,1,талтан,субарктика#13,area:1
 Tahltan,a21,old,0,1,1,1,талтан,субарктика#13,area:1
 Tahltan,a32,old,1,1,1,0,,,included-from-a32d:1
@@ -92121,7 +92121,7 @@ Takelma,m49,old,1,1,1,1,такелма,плато | побережье#27,area:1
 Takelma,m49a,old,1,1,1,1,такелма,плато | побережье#27,area:1; summary-list:1
 Takelma,m62a,old,,0,0,1,такелма,плато | побережье#27,area:1; summary-list:1
 Takelma,m8,old,1,1,1,0,,,included-from-m8a:1
-Takelma,m81,old,,0,1,1,такелма,плато | побережье#27,area:1
+Takelma,m81,old,1,1,1,1,такелма,плато | побережье#27,area:1
 Takelma,m81d,old,1,1,1,1,такелма,плато | побережье#27,area:1; summary-list:1
 Takelma,m87,old,1,1,1,1,такелма,плато | побережье#27,area:1
 Takelma,m8a,old,1,1,1,1,такелма,плато | побережье#27,area:1; summary-list:1
@@ -92418,9 +92418,9 @@ Tanana,c6b,old,0,1,1,1,танана,,source:1
 Tanana,c6d,old,0,1,1,1,танана,,source+old-table:1
 Tanana,d4a,old,0,1,1,1,танана,,source+old-table:1
 Tanana,d9,old,1,1,1,1,танана,,old-table:1; summary-list:1
-Tanana,e15,old,,0,1,1,танана,,source:1
-Tanana,e15a,old,,0,1,1,танана,,source:1
-Tanana,e15b,old,,0,1,1,танана,,source:1
+Tanana,e15,old,1,1,1,1,танана,,source:1
+Tanana,e15a,old,1,1,1,1,танана,,source:1
+Tanana,e15b,old,1,1,1,1,танана,,source:1
 Tanana,f1,old,1,1,1,1,танана,,source+old-table:1; summary-list:1
 Tanana,f49,old,1,1,1,1,танана,,source+old-table:1; summary-list:1
 Tanana,f65,old,0,1,1,2,танана,,source:2
@@ -92827,7 +92827,7 @@ Tats,n7,old,1,1,1,1,таты,кавказ | передняя азия#23,area:1;
 "Tawang,Miji,Aka,Sherdukpen",h3,old,1,1,1,1,мидзи,северо-восток индии | тибет#16,area:1; summary-list:1
 "Tawang,Miji,Aka,Sherdukpen",h36,old,1,1,1,1,шердукпен,северо-восток индии | тибет#16,area:1; summary-list:1
 "Tawang,Miji,Aka,Sherdukpen",h36g,old,1,1,1,1,Шердукпен,северо-восток индии | тибет#16,area:1; summary-list:1
-"Tawang,Miji,Aka,Sherdukpen",h36g1,old,,0,1,1,Шердукпен; шердукпен,северо-восток индии | тибет#16,area:1; summary-list:1
+"Tawang,Miji,Aka,Sherdukpen",h36g1,old,1,1,1,1,Шердукпен; шердукпен,северо-восток индии | тибет#16,area:1; summary-list:1
 "Tawang,Miji,Aka,Sherdukpen",i119a,old,,0,1,1,ака,северо-восток индии | тибет#16,area-weak:1; summary-list:1
 "Tawang,Miji,Aka,Sherdukpen",i12,old,1,1,1,1,Таванг,северо-восток индии | тибет#16,area:1; summary-list:1
 "Tawang,Miji,Aka,Sherdukpen",i3,old,1,1,1,1,мидзи,северо-восток индии | тибет#16,area:1
@@ -92952,7 +92952,7 @@ Tehuelche,m44b,old,1,1,1,1,теуэльче; южные теуэльче,южн�
 "Telugu, Chenchu",g6a,old,0,1,1,1,Телугу,южная азия#36,area:1
 "Telugu, Chenchu",h36,old,1,1,1,1,телугу,южная азия#36,area:1; summary-list:1
 "Telugu, Chenchu",h36g,old,1,1,1,1,телугу,южная азия#36,area:1; summary-list:1
-"Telugu, Chenchu",h36g1,old,,0,1,1,телугу,южная азия#36,area:1; summary-list:1
+"Telugu, Chenchu",h36g1,old,1,1,1,1,телугу,южная азия#36,area:1; summary-list:1
 "Telugu, Chenchu",h49b,old,1,1,1,1,телугу,южная азия#36,area:1; summary-list:1
 "Telugu, Chenchu",h7,old,1,1,1,1,телугу,южная азия#36,area:1; summary-list:1
 "Telugu, Chenchu",h7c,old,1,1,1,1,телугу,южная азия#36,area:1
@@ -93962,7 +93962,7 @@ Thompson,m71,old,1,1,1,1,томпсон,плато | побережье#5,area:1
 Thompson,m73,old,1,1,1,1,томпсон,плато | побережье#5,area:1; summary-list:1
 Thompson,m74,old,1,1,1,1,томпсон,плато | побережье#5,area:1; summary-list:1
 Thompson,m8,old,1,1,1,0,,,included-from-m8a:1
-Thompson,m81,old,,0,1,1,томпсон,плато | побережье#5,area:1
+Thompson,m81,old,1,1,1,1,томпсон,плато | побережье#5,area:1
 Thompson,m81a,old,1,1,1,1,томпсон,плато | побережье#5,area:1; summary-list:1
 Thompson,m81c,old,1,1,1,1,томпсон,плато | побережье#5,area:1; summary-list:1
 Thompson,m82,old,1,1,1,1,томпсон,плато | побережье#5,area:1; summary-list:1
@@ -94315,7 +94315,7 @@ Tibetans (U-Tsang),m78,old,1,1,1,2,Бутан; Тибетцы; тибетцы,с
 Tibetans (U-Tsang),m78a,old,0,1,1,1,Бутан,северо-восток индии | тибет#13,area:1
 Tibetans (U-Tsang),m78f,old,,0,1,1,Тибетцы,,default:1; summary-list:1
 Tibetans (U-Tsang),m78g,old,,0,1,1,Тибетцы,,default:1; summary-list:1
-Tibetans (U-Tsang),m81,old,,0,1,1,Бутан,северо-восток индии | тибет#13,area:1
+Tibetans (U-Tsang),m81,old,0,1,1,1,Бутан,северо-восток индии | тибет#13,area:1
 Tibetans (U-Tsang),m81e,old,0,1,1,1,Бутан,северо-восток индии | тибет#13,area:1; summary-list:1
 Tibetans (U-Tsang),m90a,old,0,1,1,1,Тибетцы; тибетцы,,default:1; summary-list:1
 Tibetans (U-Tsang),m90a4,old,,0,1,2,Тибетцы; тибетцы,,default:1; source:1; summary-list:1
@@ -94747,7 +94747,7 @@ Ticuna,m7,old,1,1,1,1,тикуна,сз амазония#15,area:1; summary-list
 Ticuna,m70,old,1,1,1,1,Тикуна; тикуна,сз амазония#15,area:1; summary-list:1
 Ticuna,m75,old,,0,1,1,тикуна,сз амазония#15,area:1; summary-list:1
 Ticuna,m8,old,1,1,1,1,тикуна,сз амазония#15,area:1
-Ticuna,m81,old,,0,1,1,Тикуна,сз амазония#15,area:1
+Ticuna,m81,old,1,1,1,1,Тикуна,сз амазония#15,area:1
 Ticuna,m84,old,1,1,1,1,Тикуна; тикуна,сз амазония#15,area:1; summary-list:1
 "Tigre, Tigrigna",a4,old,0,1,1,1,тигринья,восточная африка | судан#32,area-weak:1; summary-list:1
 "Tigre, Tigrigna",b46,old,1,1,1,1,Тигре,восточная африка | судан#32,area:1; summary-list:1
@@ -95253,7 +95253,7 @@ Tillamook,m97b,old,,0,0,1,тилламук,плато | побережье#23,ar
 "Tiv,Jukun,Mbete,Wute,Ekoi",m57c,old,0,1,1,1,мунгака,западная африка#25,area:1; summary-list:1
 "Tiv,Jukun,Mbete,Wute,Ekoi",m57d,old,1,1,1,2,вуте; тив; экои,западная африка#25,area:2; summary-list:3
 "Tiv,Jukun,Mbete,Wute,Ekoi",m62f,old,1,1,1,1,вуте,западная африка#25,area:1; summary-list:1
-"Tiv,Jukun,Mbete,Wute,Ekoi",m81,old,,0,1,1,вуте,западная африка#25,area:1
+"Tiv,Jukun,Mbete,Wute,Ekoi",m81,old,1,1,1,1,вуте,западная африка#25,area:1
 "Tiv,Jukun,Mbete,Wute,Ekoi",m90a,old,0,1,1,1,мунгака,западная африка#25,area:1; summary-list:1
 "Tiv,Jukun,Mbete,Wute,Ekoi",m91,old,1,1,1,1,Вуте; вуте,западная африка#25,area:1; summary-list:1
 "Tiv,Jukun,Mbete,Wute,Ekoi",m91c1,old,0,1,1,1,мунгака,западная африка#25,area:1; summary-list:1
@@ -95791,7 +95791,7 @@ Tlingit,m61a,old,1,1,1,1,Тлинкиты; тлинкиты,сз побереж�
 Tlingit,m61a1,old,1,1,1,1,Тлинкиты; тлинкиты,сз побережье#2,area:1; summary-list:1
 Tlingit,m77,old,1,1,1,1,Тлинкиты; тлинкиты,сз побережье#2,area:1; summary-list:1
 Tlingit,m8,old,1,1,1,0,,,included-from-m8a:1
-Tlingit,m81,old,,0,1,1,Тлинкиты,сз побережье#2,area:1
+Tlingit,m81,old,1,1,1,1,Тлинкиты,сз побережье#2,area:1
 Tlingit,m81a,old,1,1,1,1,Тлинкиты,сз побережье#2,area:1; summary-list:1
 Tlingit,m81c,old,1,1,1,1,Тлинкиты; тлинкиты,сз побережье#2,area:1; summary-list:1
 Tlingit,m81d,old,1,1,1,1,Тлинкиты; тлинкиты,сз побережье#2,area:1; summary-list:1
@@ -95968,7 +95968,7 @@ Toba,m44b,old,1,1,1,1,Тоба; тоба,чако#6,area:1; summary-list:1
 Toba,m5,old,1,1,1,1,тоба,чако#6,area:1
 Toba,m62a,old,,0,0,1,Тоба; тоба,чако#6,area:1; summary-list:1
 Toba,m8,old,1,1,1,0,,,included-from-m8c:1
-Toba,m81,old,,0,1,1,тоба,чако#6,area:1
+Toba,m81,old,1,1,1,1,тоба,чако#6,area:1
 Toba,m87,old,1,1,1,1,тоба,чако#6,area:1
 Toba,m89,old,1,1,1,1,тоба,чако#6,area:1; summary-list:1
 Toba,m8c,old,1,1,1,1,тоба,чако#6,area:1
@@ -96069,7 +96069,7 @@ Tofa,b74,old,1,1,1,1,тофалары,монголия | южная сибирь
 Tofa,b79,old,1,1,1,1,тофалары,монголия | южная сибирь#3,area:1; summary-list:1
 Tofa,b79a,old,1,1,1,1,тофалары,монголия | южная сибирь#3,area:1; summary-list:1
 Tofa,d13,old,,0,0,1,тофалары,монголия | южная сибирь#3,area:1
-Tofa,d4aa,old,,0,1,1,тофалары,монголия | южная сибирь#3,area:1; summary-list:1
+Tofa,d4aa,old,1,1,1,1,тофалары,монголия | южная сибирь#3,area:1; summary-list:1
 Tofa,e1,old,,0,0,1,тофалары,монголия | южная сибирь#3,area:1
 Tofa,f39,old,1,1,1,1,Тофалары; тофалары,монголия | южная сибирь#3,area:1; summary-list:1
 Tofa,h18,old,1,1,1,1,тофалары,монголия | южная сибирь#3,area:1
@@ -96655,7 +96655,7 @@ Torricelli Papuans,m46,old,,0,1,1,Монумбо,меланезия#3,area:1
 Torricelli Papuans,m46a,old,1,1,1,1,Монумбо,меланезия#3,area:1; summary-list:1
 Torricelli Papuans,m46d,old,1,1,1,1,Валман,меланезия#3,area:1; summary-list:1
 Torricelli Papuans,m60a,old,1,1,1,1,Валман; валман,меланезия#3,area:1; summary-list:1
-Torricelli Papuans,m81,old,,0,1,1,арапеш,меланезия#3,area:1
+Torricelli Papuans,m81,old,1,1,1,1,арапеш,меланезия#3,area:1
 Toto; Rabha,b11,new,,0,0,1,Тото,северо-восток индии | тибет#12,area:1
 Toto; Rabha,c8,new,0,1,1,1,тото,северо-восток индии | тибет#12,area:1; summary-list:1
 Toto; Rabha,c8aa,new,,0,1,1,тото,северо-восток индии | тибет#12,area:1; summary-list:1
@@ -97044,7 +97044,7 @@ Trans New Guinea East,m42,old,1,1,1,1,Киваи; киваи,меланезия#
 Trans New Guinea East,m44a,old,1,1,1,1,киваи,меланезия#2c,area:1; summary-list:1
 Trans New Guinea East,m60a,old,1,1,1,1,Кутубу; оз. Кутубу,меланезия#2a,area:1; summary-list:1
 Trans New Guinea East,m8,old,1,1,1,0,,,included-from-m8a:1
-Trans New Guinea East,m81,old,,0,1,1,кева,меланезия#2a,area:1
+Trans New Guinea East,m81,old,1,1,1,1,кева,меланезия#2a,area:1
 Trans New Guinea East,m8a,old,1,1,1,1,Киваи; киваи,меланезия#2c,area:1; summary-list:1
 Trans New Guinea West,a21a,old,,0,1,1,Сентани,меланезия#1,manual:1; summary-list:1
 Trans New Guinea West,a22,old,1,1,1,1,Маринд-аним; маринд-аним,меланезия#1,area:1; summary-list:1
@@ -97075,7 +97075,7 @@ Trans New Guinea West,d10,old,1,1,1,1,Маринд-аним,меланезия#1
 Trans New Guinea West,d12,old,0,1,1,1,Меджпрат; меджпрат,меланезия#1,area:1; summary-list:1
 Trans New Guinea West,d4a,old,1,1,1,2,Инанватан-берау; сави,меланезия#1,area:2
 Trans New Guinea West,d4e1,old,1,1,1,1,сави,меланезия#1,area:1; summary-list:1
-Trans New Guinea West,e15,old,,0,1,1,Меджпрат,меланезия#1,area:1
+Trans New Guinea West,e15,old,1,1,1,1,Меджпрат,меланезия#1,area:1
 Trans New Guinea West,e32,old,1,1,1,2,Меджпрат; арандаи-бинтуни; меджпрат,меланезия#1,area:2; summary-list:2
 Trans New Guinea West,e34,old,1,1,1,1,Западный Ириан,меланезия#1,area-weak:1
 Trans New Guinea West,e35,old,0,1,1,1,Маринд-аним; маринд-аним,меланезия#1,area:1; summary-list:1
@@ -97394,7 +97394,7 @@ Trio,c2,old,1,1,1,1,трио,гвиана#11,area:1; summary-list:1
 Trio,c5a,old,1,1,1,1,трио,гвиана#11,area:1
 Trio,d7,old,1,1,1,1,трио,гвиана#11,area:1
 Trio,e11,old,1,1,1,2,трио,гвиана#11,area:2
-Trio,e15,old,,0,1,1,трио,гвиана#11,area:1
+Trio,e15,old,1,1,1,1,трио,гвиана#11,area:1
 Trio,e16,old,1,1,1,1,трио,гвиана#11,area:1; summary-list:1
 Trio,e20,old,1,1,1,1,трио,гвиана#11,area:1; summary-list:1
 Trio,e21,old,1,1,1,1,трио,гвиана#11,area:1
@@ -97947,7 +97947,7 @@ Tsimshian,m53d,old,1,1,1,1,цимшиан,сз побережье#4,area:1; summ
 Tsimshian,m60a,old,1,1,1,1,цимшиан,сз побережье#4,area:1; summary-list:1
 Tsimshian,m64,old,1,1,1,1,цимшиан,сз побережье#4,area:1; summary-list:1
 Tsimshian,m77,old,0,1,1,1,цимшиан,сз побережье#4,area:1; summary-list:1
-Tsimshian,m81,old,,0,1,1,цимшиан,сз побережье#4,area:1
+Tsimshian,m81,old,1,1,1,1,цимшиан,сз побережье#4,area:1
 Tsimshian,m81a,old,1,1,1,1,цимшиан,сз побережье#4,area:1; summary-list:1
 Tsimshian,m87,old,1,1,1,1,цимшиан,сз побережье#4,area:1
 Tsimshian,m93,old,1,1,1,1,цимшиан,сз побережье#4,area:1; summary-list:1
@@ -98074,7 +98074,7 @@ Tuamotu,k32,old,1,1,1,1,Туамоту,микронезия | полинезия
 Tuamotu,k32n,old,,0,0,1,Туамоту,микронезия | полинезия#27,area:1
 Tuamotu,k66,old,1,1,1,1,Туамоту,микронезия | полинезия#27,area:1
 Tuamotu,k8a,old,1,1,1,1,Туамоту,микронезия | полинезия#27,area:1
-Tuamotu,m81,old,,0,1,1,Туамоту,микронезия | полинезия#27,area:1
+Tuamotu,m81,old,1,1,1,1,Туамоту,микронезия | полинезия#27,area:1
 Tuareg,a14,old,1,1,1,1,туареги,северная африка#11,area:1; summary-list:1
 Tuareg,a14a,old,,0,1,1,туареги,северная африка#11,area:1; summary-list:1
 Tuareg,b2a,old,1,1,1,1,Туареги; туареги,северная африка#11,area:1; summary-list:1
@@ -98422,7 +98422,7 @@ Tundra Nenets,m63,old,0,1,1,1,Ненцы; ненцы,,source:1; summary-list:1
 Tundra Nenets,m74a,old,1,1,1,1,ненцы; тундровые ненцы,западная сибирь#10,summary:1; summary-list:1
 Tundra Nenets,m74ab,old,1,1,1,1,ненцы,,source:1; summary-list:1
 Tundra Nenets,m77,old,0,1,1,1,ненцы; тундровые ненцы,западная сибирь#10,summary:1; summary-list:1
-Tundra Nenets,m81,old,,0,1,1,Ненцы,,source:1
+Tundra Nenets,m81,old,1,1,1,1,Ненцы,,source:1
 Tundra Nenets,m81e1,old,1,1,1,1,Ненцы; ненцы,,source:1; summary-list:1
 Tundra Nenets,m83,old,1,1,1,1,Ненцы; ненцы,,source:1; summary-list:1
 Tundra Nenets,m85,old,1,1,1,1,Ненцы; ненцы,,source:1; summary-list:1
@@ -100042,7 +100042,7 @@ Tuvinians,c31b,old,,0,1,1,Тувинцы,,source:1
 Tuvinians,c31c,old,,0,1,1,тувинцы,,source:1
 Tuvinians,d13,old,,0,0,1,тувинцы,,source:1
 Tuvinians,d1b,old,1,1,1,1,тувинцы,,source:1; summary-list:1
-Tuvinians,d4aa,old,,0,1,1,Тувинцы,,source:1
+Tuvinians,d4aa,old,1,1,1,1,Тувинцы,,source:1
 Tuvinians,e11,old,1,1,1,1,Тувинцы,,source:1
 Tuvinians,e31a,old,1,1,1,1,Тувинцы; тувинцы,,source:1; summary-list:1
 Tuvinians,e31a1,old,1,1,1,1,Тувинцы; тувинцы,,source:1; summary-list:1
@@ -100741,7 +100741,7 @@ Udihe,d13i,old,1,1,1,1,удэгейцы; удэгэйцы,амур | сахал�
 Udihe,d13i1,old,1,1,1,1,удэгейцы,амур | сахалин#2,area:1; summary-list:2
 Udihe,d1b,old,1,1,1,1,удэгейцы,амур | сахалин#2,area:1; summary-list:1
 Udihe,e11,old,1,1,1,3,удэгейцы,амур | сахалин#2,area:3
-Udihe,e15,old,,0,1,1,Удэгейцы,амур | сахалин#2,area:1
+Udihe,e15,old,1,1,1,1,Удэгейцы,амур | сахалин#2,area:1
 Udihe,e32,old,1,1,1,1,удэгейцы,амур | сахалин#2,area:1; summary-list:1
 Udihe,e39,old,1,1,1,1,удэгейцы,амур | сахалин#2,area:1; summary-list:1
 Udihe,e9,old,1,1,1,1,удэгейцы,амур | сахалин#2,area:1; summary-list:1
@@ -102362,7 +102362,7 @@ Ukrainians,m78,old,1,1,1,3,украинцы,средняя европа#10; ср
 Ukrainians,m78c,old,,0,1,1,украинцы,средняя европа#9,area:1; summary-list:1
 Ukrainians,m78f,old,,0,1,1,Украинцы; украинцы,средняя европа#9,area:1; summary-list:1
 Ukrainians,m78g,old,,0,1,1,Украинцы; украинцы,средняя европа#9,area:1; summary-list:1
-Ukrainians,m81,old,,0,1,1,украинцы,средняя европа#9,area:1
+Ukrainians,m81,old,1,1,1,1,украинцы,средняя европа#9,area:1
 Ukrainians,m81e,old,1,1,1,3,украинцы,средняя европа#9,area:3; summary-list:1
 Ukrainians,m81e1,old,1,1,1,2,Украинцы; украинцы,средняя европа#9,area:2; summary-list:1
 Ukrainians,m81f,old,1,1,1,1,украинцы,,group:1; summary-list:1
@@ -102450,7 +102450,7 @@ Ukrainians,n8,old,1,1,1,4,украинцы,средняя европа#8; сре
 "Ulithi, Ngulu",m29m,old,1,1,1,1,Улити,микронезия | полинезия#5,area:1
 "Ulithi, Ngulu",m5a,old,1,1,1,1,Улити,микронезия | полинезия#5,area:1; summary-list:1
 "Ulithi, Ngulu",m5b,old,,0,1,1,Улити,микронезия | полинезия#5,area:1; summary-list:1
-"Ulithi, Ngulu",m81,old,,0,1,1,Улити,микронезия | полинезия#5,area:1
+"Ulithi, Ngulu",m81,old,1,1,1,1,Улити,микронезия | полинезия#5,area:1
 "Ulithi, Ngulu",m81c,old,1,1,1,1,Улити,микронезия | полинезия#5,area:1; summary-list:1
 "Ulithi, Ngulu",m81d,old,1,1,1,1,Улити,микронезия | полинезия#5,area:1; summary-list:1
 Umotina,a28,old,,0,1,1,умотина,южная амазония#12,area:1; summary-list:1
@@ -102607,7 +102607,7 @@ Umotina,m75,old,,0,1,1,умотина,южная амазония#12,area:1; sum
 "Umpqua,Coquille,Tututni",m49a,old,1,1,1,1,верхние коквил; коквил,плато | побережье#26,area:1; summary-list:1
 "Umpqua,Coquille,Tututni",m63,old,1,1,1,2,верхние коквил; коквил; тутутни,плато | побережье#26,area:2; summary-list:2
 "Umpqua,Coquille,Tututni",m75,old,,0,1,1,коквил,плато | побережье#26,area:1
-"Umpqua,Coquille,Tututni",m81,old,,0,1,1,коквил,плато | побережье#26,area:1
+"Umpqua,Coquille,Tututni",m81,old,1,1,1,1,коквил,плато | побережье#26,area:1
 "Umpqua,Coquille,Tututni",m81a,old,1,1,1,1,верхние коквил; коквил,плато | побережье#26,area:1; summary-list:1
 "Umpqua,Coquille,Tututni",m81d,old,1,1,1,1,верхние коквил; коквил,плато | побережье#26,area:1; summary-list:1
 "Umpqua,Coquille,Tututni",m87,old,1,1,1,1,коквил,плато | побережье#26,area:1
@@ -103134,7 +103134,7 @@ Upper Chinook,m97b,old,,0,0,1,Катламет,плато | побережье#2
 "Upper Tanana,Tanacross",d4a,old,1,1,1,1,танана,,source+old-table:1
 "Upper Tanana,Tanacross",d9,old,1,1,1,2,верхние танана; танана,субарктика#9,area:1; old-table:1; summary-list:2
 "Upper Tanana,Tanacross",e1,old,,0,0,1,верхние танана,субарктика#9,area:1; summary-list:1
-"Upper Tanana,Tanacross",e15a,old,,0,1,0,верхние танана,субарктика#9,summary-list:1
+"Upper Tanana,Tanacross",e15a,old,1,1,1,0,верхние танана,субарктика#9,summary-list:1
 "Upper Tanana,Tanacross",e1a,old,0,1,1,1,Верхние танана; верхние танана,субарктика#9,area:1; summary-list:1
 "Upper Tanana,Tanacross",e1d,old,1,1,1,1,верхние танана,субарктика#9,area:1; summary-list:1
 "Upper Tanana,Tanacross",e2,old,1,1,1,1,верхние танана,субарктика#9,area:1; summary-list:1
@@ -104650,7 +104650,7 @@ Viets,d4l,old,1,1,1,1,мыонги,бирма | индокитай#17,area-weak:
 Viets,d4q1,old,,0,0,1,мыонги,бирма | индокитай#17,area-weak:1
 Viets,e11,old,1,1,1,1,вьеты,бирма | индокитай#17,area:1
 Viets,e17,old,1,1,1,1,мыонги,бирма | индокитай#17,area-weak:1; summary-list:1
-Viets,e18,old,,0,1,1,мыонги,бирма | индокитай#17,area-weak:1
+Viets,e18,old,1,1,1,1,мыонги,бирма | индокитай#17,area-weak:1
 Viets,e31a,old,1,1,1,1,Вьеты; вьеты,бирма | индокитай#17,area:1; summary-list:1
 Viets,e31a1,old,1,1,1,1,Вьеты; вьеты,бирма | индокитай#17,area:1; summary-list:1
 Viets,e31c,old,1,1,1,1,Вьеты; вьеты,бирма | индокитай#17,area:1; summary-list:1
@@ -105587,7 +105587,7 @@ Waiwai,b36,old,1,1,1,1,вайвай,гвиана#8,area:1; summary-list:1
 Waiwai,c19,old,1,1,1,1,вайвай,гвиана#8,area:1
 Waiwai,e13a,old,1,1,1,1,вайвай,гвиана#8,area:1; summary-list:1
 Waiwai,e17,old,1,1,1,1,вайвай,гвиана#8,area:1; summary-list:1
-Waiwai,e18,old,,0,1,1,вайвай,гвиана#8,area:1
+Waiwai,e18,old,1,1,1,1,вайвай,гвиана#8,area:1
 Waiwai,e20,old,1,1,1,1,вайвай,гвиана#8,area:1; summary-list:1
 Waiwai,e22,old,1,1,1,1,Вайвай; вайвай,гвиана#8,area:1; summary-list:1
 Waiwai,f27,old,1,1,1,1,вайвай,гвиана#8,area:1
@@ -106118,9 +106118,9 @@ Wapishana,d5a,old,1,1,1,1,тарума,гвиана#10,area:1; summary-list:1
 Wapishana,d6a,old,1,1,1,1,тарума,гвиана#10,area:1
 Wapishana,e11,old,1,1,1,1,вапишана,гвиана#10,area:1
 Wapishana,e13a,old,1,1,1,1,атарои,гвиана#10,area-weak:1; summary-list:1
-Wapishana,e15,old,,0,1,1,вапишана,гвиана#10,area:1
+Wapishana,e15,old,1,1,1,1,вапишана,гвиана#10,area:1
 Wapishana,e17,old,0,1,1,1,вапишана,гвиана#10,area:1; summary-list:1
-Wapishana,e18,old,,0,1,1,вапишана,гвиана#10,area:1
+Wapishana,e18,old,1,1,1,1,вапишана,гвиана#10,area:1
 Wapishana,e22,old,1,1,1,1,вапишана,гвиана#10,area:1; summary-list:1
 Wapishana,e3,old,1,1,1,1,Вапишана; вапишана,гвиана#10,area:1; summary-list:1
 Wapishana,e9,old,1,1,1,1,вапишана,гвиана#10,area:1; summary-list:1
@@ -106273,7 +106273,7 @@ Warao,d4p,old,1,1,1,1,Варрау,гвиана#1,area:1
 Warao,d5,old,1,1,1,1,Варрау; варрау,гвиана#1,area:1; summary-list:1
 Warao,d7,old,1,1,1,1,Варрау,гвиана#1,area:1
 Warao,e11,old,1,1,1,1,Варрау,гвиана#1,area:1
-Warao,e15,old,,0,1,1,Варрау,гвиана#1,area:1
+Warao,e15,old,1,1,1,1,Варрау,гвиана#1,area:1
 Warao,e16,old,1,1,1,1,Варрау; варрау,гвиана#1,area:1; summary-list:1
 Warao,e1d,old,1,1,1,1,Варрау; варрау,гвиана#1,area:1; summary-list:1
 Warao,e5c,old,1,1,1,1,Варрау; варрау,гвиана#1,area:1; summary-list:1
@@ -106539,7 +106539,7 @@ Washo,m42c,old,1,1,1,1,Вашо,большой бассейн#4,area:1
 "Waura,Mehinaku",d1b,old,1,1,1,1,ваура,южная амазония#4,area:1; summary-list:1
 "Waura,Mehinaku",d4a,old,1,1,1,2,ваура,южная амазония#4,area:2
 "Waura,Mehinaku",d4f,old,1,1,1,1,ваура,южная амазония#4,area:1
-"Waura,Mehinaku",e18,old,,0,1,1,Ваура,южная амазония#4,area:1
+"Waura,Mehinaku",e18,old,1,1,1,1,Ваура,южная амазония#4,area:1
 "Waura,Mehinaku",e1b,old,1,1,1,1,Ваура; ваура,южная амазония#4,area:1; summary-list:1
 "Waura,Mehinaku",e5a,old,1,1,1,3,ваура; мехинаку; яулапити,южная амазония#4,area:3; summary-list:3
 "Waura,Mehinaku",e8,old,1,1,1,2,ваура; мехинаку,южная амазония#4,area:2; summary-list:2
@@ -106824,7 +106824,7 @@ Washo,m42c,old,1,1,1,1,Вашо,большой бассейн#4,area:1
 "Wayana, Aparai",e1,old,,0,0,1,Ояна; ояна,гвиана#15,area:1; summary-list:1
 "Wayana, Aparai",e13a,old,0,1,1,1,ояна,гвиана#15,area:1; summary-list:1
 "Wayana, Aparai",e17,old,0,1,1,2,апараи; ояна,гвиана#15,area:2; summary-list:1
-"Wayana, Aparai",e18,old,,0,1,2,апараи; ояна,гвиана#15,area:2
+"Wayana, Aparai",e18,old,1,1,1,2,апараи; ояна,гвиана#15,area:2
 "Wayana, Aparai",e1b,old,1,1,1,2,апараи; ояна,гвиана#15,area:2; summary-list:2
 "Wayana, Aparai",e20,old,1,1,1,1,ояна,гвиана#15,area:1; summary-list:1
 "Wayana, Aparai",e25,old,1,1,1,1,Апараи; апараи,гвиана#15,area:1; summary-list:1
@@ -108850,7 +108850,7 @@ Wiyot,l58,old,1,1,1,1,вийот,калифорния#2,area:1
 Wiyot,m29b,old,1,1,1,1,вийот,калифорния#2,area:1
 Wiyot,m30,old,1,1,1,1,вийот,калифорния#2,area:1
 Wiyot,m64,old,1,1,1,1,вийот,калифорния#2,area:1; summary-list:1
-Wiyot,m81,old,,0,1,1,вийот,калифорния#2,area:1
+Wiyot,m81,old,1,1,1,1,вийот,калифорния#2,area:1
 Wotians,a32,old,1,1,1,0,,,included-from-a32d:1
 Wotians,a32d,old,1,1,1,1,вожане,балтоскандия#15,area:1
 Wotians,a32e,old,1,1,1,1,вожане,балтоскандия#15,area:1
@@ -111774,7 +111774,7 @@ Yurok,m71,old,1,1,1,1,Юрок,калифорния#1,area:1
 Yurok,m75,old,,0,1,1,Юрок; юрок,калифорния#1,area:1; summary-list:1
 Yurok,m75d,old,1,1,1,1,Юрок; юрок,калифорния#1,area:1; summary-list:1
 Yurok,m8,old,1,1,1,0,,,included-from-m8a:1
-Yurok,m81,old,,0,1,1,Юрок,калифорния#1,area:1
+Yurok,m81,old,1,1,1,1,Юрок,калифорния#1,area:1
 Yurok,m88,old,1,1,1,1,Юрок,калифорния#1,area:1
 Yurok,m8a,old,1,1,1,1,Юрок; юрок,калифорния#1,area:1; summary-list:1
 Zaghawa,d13,old,,0,0,1,Загава,восточная африка | судан#21,area:1
