@@ -21,12 +21,12 @@ The home tab carries the title and a list of the sections. Each of the other tab
 | **Clusters** | LSA, Ward clustering, consensus over resampled motifs | Traditions grouped by their sets of motifs, from 2 to 12 clusters. Coordinates are not part of the calculation. Each cluster has its own colour. |
 | **Tree** | the same hierarchy in full | All 874 traditions on one radial tree. Any branch can be shown on the map together with the motifs that set it apart. |
 | **Axes** | principal components | The main directions of variation, separately for cosmological motifs (sections A–I) and adventure and trickster motifs (J–N). |
-| **Complexes** | NMF | Twelve sets of motifs that share a range. |
+| **Complexes** | NMF | Twelve sets of motifs that share a range. Maps show weights of at least 5 and separately count the subset at 15 or above. |
 | **Atlas** | UMAP of motif ranges | A map of any motif, search by code or word, and motifs with a similar range. |
 | **Correlations** | phi coefficient | Pick a motif to list the motifs most often recorded in the same traditions, or a tradition to list the traditions with the most similar motifs. Two motifs give a three-colour map (only the first, only the second, both); two traditions give the motifs they share. |
 | **Method** | | Data, calculations and caveats. |
 
-A tab can be linked directly, for example `…/comparanda/#tree`. Maps are centred on the Pacific and zoom with the buttons or with Ctrl + mouse wheel. Motif titles and descriptions follow the language of the page; tradition names are in English in both versions. Pointing at a motif shows its description.
+Direct links can open a tab (`…/comparanda/#tree`) or a selected motif in the atlas (`…/comparanda/#motifs/m81`). Maps are centred on the Pacific and zoom with the buttons or with Ctrl + mouse wheel. Motif titles and descriptions follow the language of the page; tradition names are in English in both versions. Pointing at a motif shows its description.
 
 ### Findings
 
@@ -34,7 +34,8 @@ A tab can be linked directly, for example `…/comparanda/#tree`. Maps are centr
 - The first block to split off runs from Europe and the Maghreb to India and Mongolia. Siberia and the Arctic part from North America only when the seventh cluster appears, and Chukchi, Koryak, Kamchadal and Kerek stay in one cluster with Alaska and the Eskimo traditions up to the twelfth step.
 - The upper levels of the tree repeat what the 2021 tables of the catalogue gave. On the 826 traditions present in both analyses, the partitions into two to five clusters agree at 0.89–0.90 on the adjusted Rand index, and all twelve complexes are found again.
 - For cosmological motifs the second principal axis sets the north (Siberia and North America) against the south (Africa, South America, southern Asia, Oceania). This is close to the contrast between the Continental Eurasian and Indo-Pacific complexes in Berezkin's work.
-- Mean similarity of pairs of traditions falls from 0.22 for neighbours within 250 km to 0.023 at 12–14 thousand km. For cosmological motifs it rises again at 16–20 thousand km (0.039 against 0.030 at 10–14 thousand; 95% bootstrap interval of the difference 0.006–0.012). Adventure motifs show no such rise. The figures are in `data/derived/distance_decay.csv`.
+- [Mean similarity](data/derived/distance_decay.csv) falls from 0.22 within 250 km to 0.023 at 12,000–14,000 km. For cosmological motifs, it is higher at distances of at least 16,000 km than at 10,000–14,000 km (0.039 versus 0.030).
+- [Comparing the same 720 traditions](data/derived/distance_sensitivity.csv) gives a far-minus-middle difference of +0.0103 for cosmological motifs and +0.0004 for adventure motifs. All four spatial block bootstrap 95% intervals for the difference between genres lie above zero. The cause of the pattern remains open.
 
 ### Caveats
 
@@ -54,7 +55,7 @@ A tab can be linked directly, for example `…/comparanda/#tree`. Maps are centr
 | [`data/catalogue/`](data/catalogue) | Tables read from the catalogue pages: tradition–motif pairs, motifs, traditions, the units of the authors' list, every name found in the texts, and the names left open. |
 | [`data/source/`](data/source) | The input of the analysis, made from `data/catalogue/`: motifs, tradition–motif pairs, coordinates. |
 | [`data/source_2021/`](data/source_2021) | The 2021 tables behind the first version of this study, exactly as downloaded. They serve as the reference for checking the new tables. |
-| [`data/derived/`](data/derived) | Analysis results as CSV: the 0/1 matrix, clusters and the full tree, complexes, axes, the distance-decay table. |
+| [`data/derived/`](data/derived) | Analysis results as CSV: the 0/1 matrix, clusters and the full tree, complexes, axes, distance decay and sensitivity checks. |
 | [`data/README.md`](data/README.md) | Description of every file and column, and the provenance of the data. |
 | [`analysis/`](analysis) | The scripts that computed everything, and the sources of the page. |
 

@@ -124,7 +124,9 @@ The same cluster membership in long format: `tradition`, `k`, `cluster_id`, `clu
 
 ### `nmf_components.csv` (12 rows)
 
-Motif complexes: `component` (matches the columns `nmf_01` … `nmf_12`), `name_ru`, `name_en`, `n_traditions_weight_ge_15`, `top_motifs`, `top_traditions`.
+Motif complexes: `component` (matches the columns `nmf_01` … `nmf_12`), `name_ru`, `name_en`, `n_traditions_weight_ge_5`, `n_traditions_weight_ge_15`, `top_motifs`, `top_traditions`.
+
+Each weight column in `traditions.csv` is scaled separately with the 99th percentile set to 100. Values are rounded to integers and capped at 100. The map draws `n_traditions_weight_ge_5` points. Of those traditions, `n_traditions_weight_ge_15` have weights of at least 15. For example, Europe has 134 points, of which 84 meet the higher threshold.
 
 ### `axes.csv` (16 rows)
 
@@ -134,9 +136,17 @@ Two rows per axis (the negative and the positive pole): `axis`, `motif_set`, `va
 
 Mean similarity of pairs of traditions by distance band: `km_from`, `km_to`, `mean_similarity_all`, `mean_similarity_cosmology`, `mean_similarity_adventure`, and the number of pairs in each band (`n_pairs_all`, `n_pairs_cosmology`, `n_pairs_adventure`).
 
-### `cluster_tree.csv` (865 rows)
+Bands include the lower bound and exclude the upper bound. The last band ends at 20,100 km so it covers pairs slightly over 20,000 km apart.
 
-The whole consensus hierarchy behind the clusters, one row per merge: `merge` (`#1` … `#865`, in the order of merging), `child_a`, `child_b` (a tradition name or an earlier merge), `height`, `n_traditions`.
+### `distance_sensitivity.csv` (20 rows)
+
+For each genre, `far_minus_mid` is mean cosine similarity at distances of at least 16,000 km minus the mean at 10,000–14,000 km. The `genre` sample includes traditions with at least 10 motifs of the relevant genre. The `both` sample requires that minimum in both genres and uses the same pairs and resamples for both. In that sample, `contrast=cosmology_minus_adventure` gives the paired difference between the two estimates. `n_traditions` records sample size.
+
+The bootstrap resamples occupied geographic cells with replacement. Columns give the cell width and grid offset in degrees (`grid_deg`, `shift_deg`), occupied cells (`n_cells`), repetitions (`n_resamples`) and 2.5th and 97.5th percentiles (`lower_95`, `upper_95`). IDF weights are fixed within each sample and genre. Cell area varies with latitude and adjacent cells may be dependent. These intervals help assess sensitivity to the spatial grid.
+
+### `cluster_tree.csv` (873 rows)
+
+The whole consensus hierarchy behind the clusters, one row per merge: `merge` (`#1` … `#873`, in the order of merging), `child_a`, `child_b` (a tradition name or an earlier merge), `height`, `n_traditions`.
 
 ## Similarity
 
